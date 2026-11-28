@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T20:41:26Z",
-  "generated_at_copenhagen": "2026-11-28T21:41:26+01:00",
+  "generated_at": "2026-11-28T21:29:18Z",
+  "generated_at_copenhagen": "2026-11-28T22:29:18+01:00",
   "newest_rss": "2026-11-28T20:40:13Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 14
+      "count": 15
     },
     {
       "id": "ostjylland",
@@ -178,31 +178,31 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 252,
-    "with_coordinates": 214,
+    "incidents": 253,
+    "with_coordinates": 215,
     "without_coordinates": 38,
     "by_type": {
-      "brand": 38,
+      "brand": 39,
+      "faerdsel": 98,
       "politi": 67,
-      "faerdsel": 97,
-      "redning": 4,
+      "redning": 3,
       "andet": 46
     },
     "by_category": {
-      "politi": 178,
-      "trafik": 51,
       "brand": 20,
+      "trafik": 52,
+      "politi": 178,
       "strom": 1,
       "vejr": 2
     },
-    "elapsed_seconds": 17.7
+    "elapsed_seconds": 7.0
   },
   "sources_status": {
     "politiupdate": {
       "ok": true,
       "count": 178,
       "endpoint": "https://via.ritzau.dk/rss/short-messages/latest?publisherId={id}",
-      "reused": false
+      "reused": true
     },
     "odin": {
       "ok": true,
@@ -212,7 +212,7 @@
     },
     "vejdirektoratet": {
       "ok": true,
-      "count": 51,
+      "count": 52,
       "endpoint": "https://storage.googleapis.com/trafikkort-data/geojson/big-screen-events.json",
       "error": null
     },
@@ -261,6 +261,62 @@
     }
   ],
   "incidents": [
+    {
+      "id": "odin-4be4b9eea64cb639",
+      "category": "brand",
+      "type": "brand",
+      "title": "Skraldespand i det fri-Brand – Herning",
+      "text": "Beredskab: Brand & Redning MidtVest. Station: Herning. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Skraldespand i det fri-Brand.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-11-28T21:04:00Z",
+      "updated_at": "2026-11-28T21:04:00Z",
+      "lat": 56.136562,
+      "lon": 8.968077,
+      "location_text": "Herning (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "midtvestjylland",
+      "district_name": "Midt- og Vestjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Herning",
+      "beredskab": "Brand & Redning MidtVest",
+      "first_message": "Skraldespand i det fri-Brand",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
+    {
+      "id": "vd-5283e99c002d01a4",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Tabt gods - Storebæltsbroen (Vestbroen), retning mod Sjælland",
+      "text": "Storebæltsbroen (Vestbroen), retning mod Sjælland\n Tabt gods\n Vejhjælp er på vej",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-11-28T20:55:00Z",
+      "updated_at": "2026-11-28T20:55:42Z",
+      "lat": 55.298582,
+      "lon": 10.839065,
+      "location_text": "Tabt gods - Storebæltsbroen (Vestbroen), retning mod Sjælland",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "fyn",
+      "district_name": "Fyns Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "tabt gods",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
     {
       "id": "pu-15318324",
       "source": "politiupdate",
@@ -1176,34 +1232,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "odin-9a4c427053ccfb21",
-      "category": "brand",
-      "type": "redning",
-      "title": "Min. forurening-v/FUH – Ringe",
-      "text": "Beredskab: Beredskab Fyn. Station: Ringe. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Min. forurening-v/FUH.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-11-28T16:43:49Z",
-      "updated_at": "2026-11-28T16:43:49Z",
-      "lat": 55.237616,
-      "lon": 10.488793,
-      "location_text": "Ringe (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "fyn",
-      "district_name": "Fyns Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Ringe",
-      "beredskab": "Beredskab Fyn",
-      "first_message": "Min. forurening-v/FUH",
-      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "vd-669bce039398eb7c",
