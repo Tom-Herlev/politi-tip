@@ -4226,5 +4226,12 @@
     "label": "Løgstørgade 1, 2100 København Ø",
     "source": "adressevaelger",
     "query": "Løgstør brandstation"
+  },
+  "ce631f4cf46623facfcbbad8aabae528432c93a5": {
+    "lat": 57.010388,
+    "lon": 10.044161,
+    "label": "Stoholm 1, 9270 Klarup",
+    "source": "adressevaelger",
+    "query": "Stoholm brandstation"
   }
 }
