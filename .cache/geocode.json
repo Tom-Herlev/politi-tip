@@ -4233,5 +4233,12 @@
     "label": "Stoholm 1, 9270 Klarup",
     "source": "adressevaelger",
     "query": "Stoholm brandstation"
+  },
+  "419a4739317004034c15c5ea69ded3bb4dd5a7fd": {
+    "lat": 55.289439,
+    "lon": 9.048996,
+    "label": "Gram Friv. Brandværn, Bakkevej, Gram, Haderslev Kommune, Region Syddanmark, 6510, Danmark",
+    "source": "nominatim",
+    "query": "Gram brandstation"
   }
 }
