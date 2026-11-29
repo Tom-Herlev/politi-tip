@@ -4263,5 +4263,13 @@
     "label": "Station Langå, Kærsangervej, Johannesberg, Langå, Randers Kommune, Region Midtjylland, 8870, Danmark",
     "source": "nominatim",
     "query": "Langå brandstation"
+  },
+  "11f8ab7f9741cca7af602f388164c04c17527567": null,
+  "f049433ee04e31019715fcd98d4aa4c6f7e31d77": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Fårvang"
   }
 }
