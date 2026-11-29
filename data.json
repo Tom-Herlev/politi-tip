@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T06:32:04Z",
-  "generated_at_copenhagen": "2026-11-29T07:32:04+01:00",
+  "generated_at": "2026-11-29T07:53:26Z",
+  "generated_at_copenhagen": "2026-11-29T08:53:26+01:00",
   "newest_rss": "2026-11-29T05:09:37Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 26
+      "count": 27
     },
     {
       "id": "vestegnen",
@@ -101,7 +101,7 @@
       "short": "Nordsjælland",
       "handle": "NSJPoliti",
       "default_on": true,
-      "count": 24
+      "count": 25
     },
     {
       "id": "midtvestsjaelland",
@@ -117,7 +117,7 @@
       "short": "Sydsjælland og Lolland-Falster",
       "handle": "SSJ_LFPoliti",
       "default_on": false,
-      "count": 18
+      "count": 17
     },
     {
       "id": "fyn",
@@ -133,7 +133,7 @@
       "short": "Syd- og Sønderjylland",
       "handle": "SjylPoliti",
       "default_on": false,
-      "count": 19
+      "count": 20
     },
     {
       "id": "sydostjylland",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 27
+      "count": 26
     },
     {
       "id": "midtvestjylland",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 13
+      "count": 12
     },
     {
       "id": "ostjylland",
@@ -182,20 +182,20 @@
     "with_coordinates": 213,
     "without_coordinates": 41,
     "by_type": {
+      "faerdsel": 94,
       "brand": 38,
       "andet": 53,
       "politi": 67,
-      "faerdsel": 94,
       "redning": 2
     },
     "by_category": {
+      "trafik": 47,
       "brand": 20,
       "strom": 9,
       "politi": 176,
-      "trafik": 47,
       "vejr": 2
     },
-    "elapsed_seconds": 8.8
+    "elapsed_seconds": 12.3
   },
   "sources_status": {
     "politiupdate": {
@@ -261,6 +261,62 @@
     }
   ],
   "incidents": [
+    {
+      "id": "vd-e37c8f9ad35406b9",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Havareret køretøj - E47 Motorring 3 fra Avedøre mod Lyngby mellem <24> Roskildevej og Rødovre",
+      "text": "E47 Motorring 3 fra Avedøre mod Lyngby mellem <24> Roskildevej og Rødovre\n Havareret køretøj",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-11-29T07:41:00Z",
+      "updated_at": "2026-11-29T07:41:00Z",
+      "lat": 55.67994,
+      "lon": 12.427536,
+      "location_text": "Havareret køretøj - E47 Motorring 3 fra Avedøre mod Lyngby mellem <24> Roskildevej og Rødovre",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "kø",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
+    {
+      "id": "vd-8935c2f42bf2115a",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Tabt gods - E45 Sønderjyske Motorvej fra Frøslev mod Haderslev mellem <76> (nordfra) Padborg og <75> Bov",
+      "text": "E45 Sønderjyske Motorvej fra Frøslev mod Haderslev mellem <76> (nordfra) Padborg og <75> Bov\n Tabt gods, Spor blokeret, Pas på",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-11-29T06:49:00Z",
+      "updated_at": "2026-11-29T06:49:01Z",
+      "lat": 54.85186,
+      "lon": 9.355124,
+      "location_text": "Tabt gods - E45 Sønderjyske Motorvej fra Frøslev mod Haderslev mellem <76> (nordfra) Padborg og <75> Bov",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "sydsonderjylland",
+      "district_name": "Syd- og Sønderjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "tabt gods",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
     {
       "id": "odin-217c3ff03097defd",
       "category": "brand",
@@ -346,6 +402,36 @@
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
+      "id": "gpd-194990",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud i Fredensborg",
+      "text": "58 kunder berørt. Elselskab: Radius Elnet A/S. Type: Uvarslet. Driftsfejl",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-11-29T06:42:36Z",
+      "updated_at": "2026-11-29T05:43:02Z",
+      "lat": 55.986013,
+      "lon": 12.34759,
+      "location_text": "Fredensborg",
+      "geometry": "circle",
+      "radius_m": 100,
+      "approximate": true,
+      "district": "nordsjaelland",
+      "district_name": "Nordsjællands Politi",
+      "official": true,
+      "nationwide": false,
+      "customers": 58,
+      "utility": "Radius Elnet A/S",
+      "utility_phone": "(+45) 70 20 58 00",
+      "utility_web": "www.radiuselnet.dk",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-11-29T11:00:00",
+      "ongoing": true
+    },
+    {
       "id": "gpd-194989",
       "category": "strom",
       "type": "andet",
@@ -400,36 +486,6 @@
       "approximate": false,
       "routine": false,
       "nationwide": false
-    },
-    {
-      "id": "gpd-194988",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Silkeborg",
-      "text": "44 kunder berørt. Elselskab: Elnetselskabet N1. Type: Uvarslet. Vi er på vej for at lokalisere fejlen. ID 169",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-11-29T06:00:00Z",
-      "updated_at": "2026-11-29T05:04:34Z",
-      "lat": 56.176075,
-      "lon": 9.57847,
-      "location_text": "Silkeborg",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "midtvestjylland",
-      "district_name": "Midt- og Vestjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 44,
-      "utility": "Elnetselskabet N1",
-      "utility_phone": "(+45) 70 23 00 43",
-      "utility_web": "www.n1.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-11-29T10:00:00",
-      "ongoing": true
     },
     {
       "id": "vd-a2dae54c3f774d47",
@@ -729,7 +785,7 @@
       "source_label": "Green Power Denmark / Elnet",
       "source_url": "https://elnet.dk/",
       "url": "https://elnet.dk/",
-      "published_at": "2026-11-29T04:44:45Z",
+      "published_at": "2026-11-29T04:44:00Z",
       "updated_at": "2026-11-29T03:45:05Z",
       "lat": 55.48186,
       "lon": 11.894723,
@@ -746,7 +802,7 @@
       "utility_phone": "(+45) 70 29 20 24",
       "utility_web": "www.cerius.dk",
       "outage_type": "Uvarslet",
-      "expected_back": "2026-11-29T07:44:45.15",
+      "expected_back": "2026-11-29T10:00:00",
       "ongoing": true
     },
     {
@@ -759,7 +815,7 @@
       "source_label": "Green Power Denmark / Elnet",
       "source_url": "https://elnet.dk/",
       "url": "https://elnet.dk/",
-      "published_at": "2026-11-29T03:45:19Z",
+      "published_at": "2026-11-29T03:45:00Z",
       "updated_at": "2026-11-29T02:45:48Z",
       "lat": 55.194451,
       "lon": 11.76073,
@@ -776,7 +832,7 @@
       "utility_phone": "(+45) 70 29 20 24",
       "utility_web": "www.cerius.dk",
       "outage_type": "Uvarslet",
-      "expected_back": "2026-11-29T06:45:19.713",
+      "expected_back": "2026-11-29T10:00:00",
       "ongoing": true
     },
     {
@@ -2558,62 +2614,6 @@
       "approximate": false,
       "routine": false,
       "nationwide": false
-    },
-    {
-      "id": "vd-9427cb26f93a40a3",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Tabt gods - E47 Sydmotorvejen mellem Studehave og <46> Sakskøbing",
-      "text": "E47 Sydmotorvejen mellem Studehave og <46> Sakskøbing\n Tabt gods, Spor blokeret, Pas på\n Vejhjælp er på vej",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-11-28T06:23:00Z",
-      "updated_at": "2026-11-28T06:23:53Z",
-      "lat": 54.80268,
-      "lon": 11.676328,
-      "location_text": "Tabt gods - E47 Sydmotorvejen mellem Studehave og <46> Sakskøbing",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "sydsjaelland",
-      "district_name": "Sydsjællands og Lolland-Falsters Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "tabt gods",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "vd-b2cebab371e40410",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Tabt gods - E45 Østjyske Motorvej mellem <60> Vejle N og Vejlefjordbroen",
-      "text": "E45 Østjyske Motorvej mellem <60> Vejle N og Vejlefjordbroen\n Tabt gods, Spor blokeret, Pas på",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-11-28T06:22:00Z",
-      "updated_at": "2026-11-28T06:22:43Z",
-      "lat": 55.70041,
-      "lon": 9.573092,
-      "location_text": "Tabt gods - E45 Østjyske Motorvej mellem <60> Vejle N og Vejlefjordbroen",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "tabt gods",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
     },
     {
       "id": "pu-15317293",
