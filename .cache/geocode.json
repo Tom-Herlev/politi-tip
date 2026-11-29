@@ -4292,5 +4292,12 @@
     "label": "Lunderskovvej 1, Gesten, 6600 Vejen",
     "source": "adressevaelger",
     "query": "Lunderskovvej Kragelundkrydset"
+  },
+  "b7153e01d05c8168ed98cecd30591ebcf75e3b65": {
+    "lat": 56.891276,
+    "lon": 9.837266,
+    "label": "Støvring Bytorv 1, 9530 Støvring",
+    "source": "adressevaelger",
+    "query": "Støvring brandstation"
   }
 }
