@@ -4299,5 +4299,20 @@
     "label": "Støvring Bytorv 1, 9530 Støvring",
     "source": "adressevaelger",
     "query": "Støvring brandstation"
+  },
+  "fad33a540415a597747ee4c319e02b6bf5a7b1eb": null,
+  "93a068485e7d13ab5db4c3e54dad8acf9395099e": {
+    "lat": 55.651454,
+    "lon": 11.504442,
+    "label": "Mørkøv Brandstation, Holbækvej, Smededal, Ibshuse, Mørkøv, Holbæk Kommune, Region Sjælland, 4440, Danmark",
+    "source": "nominatim",
+    "query": "brandstation Mørkøv/Holbæk"
+  },
+  "84e1f8a8078d6e9ba6156896e375ad4c9f6d380d": {
+    "lat": 56.354791,
+    "lon": 10.571503,
+    "label": "Station Kolind, Frellingvej, Kolindbro, Kolind, Syddjurs Kommune, Region Midtjylland, 8560, Danmark",
+    "source": "nominatim",
+    "query": "Kolind brandstation"
   }
 }
