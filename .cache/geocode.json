@@ -4271,5 +4271,19 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation Fårvang"
+  },
+  "808a94cdf917f9ea1d08bd02e23d62bdc4df1330": {
+    "lat": 56.08692,
+    "lon": 9.778899,
+    "label": "Station Ry, Brunhøjvej, Siim, Ry, Skanderborg Kommune, Region Midtjylland, 8680, Danmark",
+    "source": "nominatim",
+    "query": "Ry brandstation"
+  },
+  "5330068a0928e3ad68c44aee04537143035f477b": {
+    "lat": 54.992507,
+    "lon": 9.279484,
+    "label": "Bolderslev Hovedgade 1, 6392 Bolderslev",
+    "source": "adressevaelger",
+    "query": "Bolderslev brandstation"
   }
 }
