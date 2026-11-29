@@ -4247,5 +4247,21 @@
     "label": "Nibe Brandstation, Søndergade, Nibe, Aalborg Kommune, Region Nordjylland, 9240, Danmark",
     "source": "nominatim",
     "query": "Nibe brandstation"
+  },
+  "3e0d616b4071c32ebd941adf524f674b633e41c6": null,
+  "a7e3a8c83563f7901e346d067ea8f3157d7a5a99": null,
+  "e7dba34479132054acfef689b79b1eab8677929a": {
+    "lat": 55.754744,
+    "lon": 8.322159,
+    "label": "Nymindegabvej 290, 6830 Nørre Nebel",
+    "source": "adressevaelger",
+    "query": "Nymindegabvej"
+  },
+  "cc4872f4f556ea2ff0b1731d8b4c7e0380d80955": {
+    "lat": 56.394764,
+    "lon": 9.899458,
+    "label": "Station Langå, Kærsangervej, Johannesberg, Langå, Randers Kommune, Region Midtjylland, 8870, Danmark",
+    "source": "nominatim",
+    "query": "Langå brandstation"
   }
 }
