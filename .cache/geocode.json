@@ -4285,5 +4285,12 @@
     "label": "Bolderslev Hovedgade 1, 6392 Bolderslev",
     "source": "adressevaelger",
     "query": "Bolderslev brandstation"
+  },
+  "d010614b4dd708ea951217031d0c7e089823d323": {
+    "lat": 55.536352,
+    "lon": 9.246788,
+    "label": "Lunderskovvej 1, Gesten, 6600 Vejen",
+    "source": "adressevaelger",
+    "query": "Lunderskovvej Kragelundkrydset"
   }
 }
