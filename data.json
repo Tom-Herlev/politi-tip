@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T21:41:58Z",
-  "generated_at_copenhagen": "2026-11-29T22:41:58+01:00",
+  "generated_at": "2026-11-29T22:30:29Z",
+  "generated_at_copenhagen": "2026-11-29T23:30:29+01:00",
   "newest_rss": "2026-11-29T20:06:01Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -195,7 +195,7 @@
       "vejr": 9,
       "strom": 3
     },
-    "elapsed_seconds": 12.1
+    "elapsed_seconds": 17.8
   },
   "sources_status": {
     "politiupdate": {
@@ -261,6 +261,34 @@
     }
   ],
   "incidents": [
+    {
+      "id": "odin-5bec98c9ff5efef8",
+      "category": "brand",
+      "type": "brand",
+      "title": "Brandalarm – Tomsgården",
+      "text": "Beredskab: Hovedstadens Beredskab. Station: Tomsgården. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Brandalarm.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-11-29T21:38:35Z",
+      "updated_at": "2026-11-29T21:38:35Z",
+      "lat": 55.607152,
+      "lon": 12.621821,
+      "location_text": "Tomsgården (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Tomsgården",
+      "beredskab": "Hovedstadens Beredskab",
+      "first_message": "Brandalarm",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
     {
       "id": "odin-468c2ec3eebf559f",
       "category": "brand",
@@ -1478,34 +1506,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "odin-9fb24d9aa4b3e1bc",
-      "category": "brand",
-      "type": "brand",
-      "title": "Min. forurening-Oliefilm på va – St. Roskilde",
-      "text": "Beredskab: Roskilde Brandvæsen. Station: St. Roskilde. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Min. forurening-Oliefilm på va.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-11-29T14:41:11Z",
-      "updated_at": "2026-11-29T14:41:11Z",
-      "lat": 55.607152,
-      "lon": 12.621821,
-      "location_text": "St. Roskilde (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "St. Roskilde",
-      "beredskab": "Roskilde Brandvæsen",
-      "first_message": "Min. forurening-Oliefilm på va",
-      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "vd-371daa805eed5043",
