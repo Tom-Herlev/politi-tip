@@ -4240,5 +4240,12 @@
     "label": "Gram Friv. Brandværn, Bakkevej, Gram, Haderslev Kommune, Region Syddanmark, 6510, Danmark",
     "source": "nominatim",
     "query": "Gram brandstation"
+  },
+  "12359df554029a503b911e795f4529d596a84b82": {
+    "lat": 56.978418,
+    "lon": 9.63081,
+    "label": "Nibe Brandstation, Søndergade, Nibe, Aalborg Kommune, Region Nordjylland, 9240, Danmark",
+    "source": "nominatim",
+    "query": "Nibe brandstation"
   }
 }
