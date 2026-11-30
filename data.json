@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T00:17:44Z",
-  "generated_at_copenhagen": "2026-11-30T01:17:44+01:00",
+  "generated_at": "2026-11-30T01:51:00Z",
+  "generated_at_copenhagen": "2026-11-30T02:51:00+01:00",
   "newest_rss": "2026-11-29T20:06:01Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -101,7 +101,7 @@
       "short": "Nordsjælland",
       "handle": "NSJPoliti",
       "default_on": true,
-      "count": 23
+      "count": 22
     },
     {
       "id": "midtvestsjaelland",
@@ -178,13 +178,13 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 242,
-    "with_coordinates": 197,
+    "incidents": 241,
+    "with_coordinates": 196,
     "without_coordinates": 45,
     "by_type": {
       "brand": 35,
       "faerdsel": 81,
-      "andet": 54,
+      "andet": 53,
       "redning": 4,
       "politi": 68
     },
@@ -193,9 +193,9 @@
       "trafik": 33,
       "politi": 177,
       "vejr": 9,
-      "strom": 3
+      "strom": 2
     },
-    "elapsed_seconds": 18.5
+    "elapsed_seconds": 15.4
   },
   "sources_status": {
     "politiupdate": {
@@ -218,7 +218,7 @@
     },
     "elnet": {
       "ok": true,
-      "count": 3,
+      "count": 2,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -1978,36 +1978,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "gpd-194990",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Fredensborg",
-      "text": "58 kunder berørt. Elselskab: Radius Elnet A/S. Type: Uvarslet. Driftsfejl",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-11-29T06:42:36Z",
-      "updated_at": "2026-11-29T05:43:02Z",
-      "lat": 55.986013,
-      "lon": 12.34759,
-      "location_text": "Fredensborg",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "nordsjaelland",
-      "district_name": "Nordsjællands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 58,
-      "utility": "Radius Elnet A/S",
-      "utility_phone": "(+45) 70 20 58 00",
-      "utility_web": "www.radiuselnet.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-11-29T11:00:00",
-      "ongoing": true
     },
     {
       "id": "pu-15317392",
