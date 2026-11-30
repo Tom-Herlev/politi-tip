@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T01:51:00Z",
-  "generated_at_copenhagen": "2026-11-30T02:51:00+01:00",
+  "generated_at": "2026-11-30T02:52:28Z",
+  "generated_at_copenhagen": "2026-11-30T03:52:28+01:00",
   "newest_rss": "2026-11-29T20:06:01Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 27
+      "count": 28
     },
     {
       "id": "vestegnen",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 27
+      "count": 26
     },
     {
       "id": "sydsjaelland",
@@ -133,7 +133,7 @@
       "short": "Syd- og Sønderjylland",
       "handle": "SjylPoliti",
       "default_on": false,
-      "count": 21
+      "count": 20
     },
     {
       "id": "sydostjylland",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 18
+      "count": 17
     },
     {
       "id": "midtvestjylland",
@@ -178,13 +178,13 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 241,
-    "with_coordinates": 196,
+    "incidents": 239,
+    "with_coordinates": 194,
     "without_coordinates": 45,
     "by_type": {
       "brand": 35,
       "faerdsel": 81,
-      "andet": 53,
+      "andet": 51,
       "redning": 4,
       "politi": 68
     },
@@ -192,10 +192,9 @@
       "brand": 20,
       "trafik": 33,
       "politi": 177,
-      "vejr": 9,
-      "strom": 2
+      "vejr": 9
     },
-    "elapsed_seconds": 15.4
+    "elapsed_seconds": 9.0
   },
   "sources_status": {
     "politiupdate": {
@@ -218,7 +217,7 @@
     },
     "elnet": {
       "ok": true,
-      "count": 2,
+      "count": 0,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -261,6 +260,34 @@
     }
   ],
   "incidents": [
+    {
+      "id": "odin-b3d2a8b7a659fed2",
+      "category": "brand",
+      "type": "brand",
+      "title": "ISL-Eftersyn – Hvidovre",
+      "text": "Beredskab: Hovedstadens Beredskab. Station: Hvidovre. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: ISL-Eftersyn.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-11-30T02:01:45Z",
+      "updated_at": "2026-11-30T02:01:45Z",
+      "lat": 55.654317,
+      "lon": 12.456437,
+      "location_text": "Hvidovre (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": true,
+      "station": "Hvidovre",
+      "beredskab": "Hovedstadens Beredskab",
+      "first_message": "ISL-Eftersyn",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
     {
       "id": "odin-27f03aaff9e32af1",
       "category": "brand",
@@ -1366,64 +1393,6 @@
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
-      "id": "odin-4af5c13c3be6e8fc",
-      "category": "brand",
-      "type": "brand",
-      "title": "ISL-Forespørgsel – Bolderslev",
-      "text": "Beredskab: Brand & Redning Sønderjylland. Station: Bolderslev. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: ISL-Forespørgsel.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-11-29T16:10:29Z",
-      "updated_at": "2026-11-29T16:10:29Z",
-      "lat": 54.992507,
-      "lon": 9.279484,
-      "location_text": "Bolderslev (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "sydsonderjylland",
-      "district_name": "Syd- og Sønderjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": true,
-      "station": "Bolderslev",
-      "beredskab": "Brand & Redning Sønderjylland",
-      "first_message": "ISL-Forespørgsel",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "gpd-194996",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Kirke Såby",
-      "text": "12 kunder berørt. Elselskab: Radius Elnet A/S. Type: Uvarslet. Driftsfejl",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-11-29T16:16:10Z",
-      "updated_at": "2026-11-29T15:17:01Z",
-      "lat": 55.645388,
-      "lon": 11.906808,
-      "location_text": "Kirke Såby",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "midtvestsjaelland",
-      "district_name": "Midt- og Vestsjællands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 12,
-      "utility": "Radius Elnet A/S",
-      "utility_phone": "(+45) 70 20 58 00",
-      "utility_web": "www.radiuselnet.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-11-29T21:00:00",
-      "ongoing": true
-    },
-    {
       "id": "vd-3f46ab7eaa14d2b1",
       "category": "trafik",
       "type": "faerdsel",
@@ -1562,36 +1531,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "gpd-194995",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Fredericia",
-      "text": "5 kunder berørt. Elselskab: TREFOR El-net A/S. Type: Uvarslet. Strømafbrydelse 29/11/2026 16:15 Der er en uventet strømafbrydelse på elnettet Vi forventer, at der er strøm igen kl. 18:20 De berørte område er: Fredericia: Vejle Landevej, Vejle Landevej, Hvilestedvej, Vejle Landevej, Vejle Landevej AO 651211",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-11-29T15:20:00Z",
-      "updated_at": "2026-11-29T14:15:36Z",
-      "lat": 55.612289,
-      "lon": 9.614347,
-      "location_text": "Fredericia",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 5,
-      "utility": "TREFOR El-net A/S",
-      "utility_phone": "(+45) 79 33 34 35",
-      "utility_web": "trefor.dk/elnet",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-11-29T18:20:00",
-      "ongoing": true
     },
     {
       "id": "vd-4667e2098b8606d5",
