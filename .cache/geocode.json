@@ -4342,5 +4342,27 @@
     "label": "Falck Bogense, Rosengang, Bogense, Nordfyns Kommune, Region Syddanmark, 5400, Danmark",
     "source": "nominatim",
     "query": "Bogense brandstation"
+  },
+  "857313777ffc566bec760f5b1a08947ff71103d7": {
+    "lat": 55.686917,
+    "lon": 12.566411,
+    "label": "Øster Søgade 8, 1357 København K",
+    "source": "adressevaelger",
+    "query": "Øster Søgade"
+  },
+  "dd54c14f8d800130e44167f7f70689b9e64563b6": null,
+  "77df6399e98f791b4fae6f82b8f9d40aa6027c07": {
+    "lat": 55.4895,
+    "lon": 9.47905,
+    "label": "Kolding, Kolding Kommune, Region Syddanmark, 6000, Danmark",
+    "source": "nominatim",
+    "query": "Kolding"
+  },
+  "d71f1479de8bcb62a897cad6e6b82d536c615ced": {
+    "lat": 55.283511,
+    "lon": 9.45252,
+    "label": "Moltrup Friv. Brandværn, Moltrup Bygade, Moltrup, Haderslev, Haderslev Kommune, Region Syddanmark, 6100, Danmark",
+    "source": "nominatim",
+    "query": "Moltrup brandstation"
   }
 }
