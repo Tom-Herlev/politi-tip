@@ -4314,5 +4314,26 @@
     "label": "Station Kolind, Frellingvej, Kolindbro, Kolind, Syddjurs Kommune, Region Midtjylland, 8560, Danmark",
     "source": "nominatim",
     "query": "Kolind brandstation"
+  },
+  "8b82cd2c52ff295176f48d6c9f87ab5f3f6be933": {
+    "lat": 55.242455,
+    "lon": 9.271508,
+    "label": "Industriparken 1, Skrydstrup, 6500 Vojens",
+    "source": "adressevaelger",
+    "query": "Industriparken Vojens"
+  },
+  "95192e0fa209b83105bf9c0abd557bbe1eb56c7b": {
+    "lat": 56.481435,
+    "lon": 10.04129,
+    "label": "Infanterivej 1, 8930 Randers NØ",
+    "source": "adressevaelger",
+    "query": "Infanterivej Randers NØ"
+  },
+  "91e05261c138d40266b2dbb01d63cbca91a74eea": {
+    "lat": 56.384964,
+    "lon": 8.612087,
+    "label": "Struer Landevej 1, 7500 Holstebro",
+    "source": "adressevaelger",
+    "query": "Struer brandstation"
   }
 }
