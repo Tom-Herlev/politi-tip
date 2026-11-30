@@ -4335,5 +4335,12 @@
     "label": "Struer Landevej 1, 7500 Holstebro",
     "source": "adressevaelger",
     "query": "Struer brandstation"
+  },
+  "952ec1e825f82cbd8babe69b4db5d3359550e1ca": {
+    "lat": 55.564634,
+    "lon": 10.089125,
+    "label": "Falck Bogense, Rosengang, Bogense, Nordfyns Kommune, Region Syddanmark, 5400, Danmark",
+    "source": "nominatim",
+    "query": "Bogense brandstation"
   }
 }
