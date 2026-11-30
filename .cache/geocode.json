@@ -4371,5 +4371,12 @@
     "label": "Sønderjyske Motorvej 50M, 6230 Rødekro",
     "source": "adressevaelger",
     "query": "Sønderjyske Motorvej Haderslev"
+  },
+  "d348da4de91db152e06d55f62dc997584d5c1d0c": {
+    "lat": 55.933448,
+    "lon": 12.275373,
+    "label": "Hillerød Brandstation (Firestation), Heimdalsvej, Ny Ullerød, Ullerød, Hillerød, Hillerød Kommune, Region Hovedstaden, 3400, Danmark",
+    "source": "nominatim",
+    "query": "Hillerød brandstation"
   }
 }
