@@ -4364,5 +4364,12 @@
     "label": "Moltrup Friv. Brandværn, Moltrup Bygade, Moltrup, Haderslev, Haderslev Kommune, Region Syddanmark, 6100, Danmark",
     "source": "nominatim",
     "query": "Moltrup brandstation"
+  },
+  "748c95f74b6caf739b17cd3cfa666c80d52570e7": {
+    "lat": 55.008695,
+    "lon": 9.362738,
+    "label": "Sønderjyske Motorvej 50M, 6230 Rødekro",
+    "source": "adressevaelger",
+    "query": "Sønderjyske Motorvej Haderslev"
   }
 }
