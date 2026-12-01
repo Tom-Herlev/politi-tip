@@ -4441,5 +4441,13 @@
     "label": "Hoptrup Frivillige Brandværn, Hoptrup Hovedgade, Egedal, Hoptrup Kirkeby, Dalager, Hoptrup, Haderslev Kommune, Region Syddanmark, Danmark",
     "source": "nominatim",
     "query": "Hoptrup brandstation"
+  },
+  "c231b4f941c1f3edc1fc20511e4675f2dbbe738f": null,
+  "9adb6fb343f6d784754320260ee3f359a68514de": {
+    "lat": 55.008695,
+    "lon": 9.362738,
+    "label": "Sønderjyske Motorvej 50M, 6230 Rødekro",
+    "source": "adressevaelger",
+    "query": "Sønderjyske Motorvej Skovby"
   }
 }
