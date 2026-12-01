@@ -4434,5 +4434,12 @@
     "label": "Station Tørring, Torvegade, Tørring, Hedensted Kommune, Region Midtjylland, 7160, Danmark",
     "source": "nominatim",
     "query": "Tørring brandstation"
+  },
+  "b7b0fb6cf560bf8ff3bfec33a4185006c14e72ed": {
+    "lat": 55.180268,
+    "lon": 9.456121,
+    "label": "Hoptrup Frivillige Brandværn, Hoptrup Hovedgade, Egedal, Hoptrup Kirkeby, Dalager, Hoptrup, Haderslev Kommune, Region Syddanmark, Danmark",
+    "source": "nominatim",
+    "query": "Hoptrup brandstation"
   }
 }
