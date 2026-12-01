@@ -4449,5 +4449,12 @@
     "label": "Sønderjyske Motorvej 50M, 6230 Rødekro",
     "source": "adressevaelger",
     "query": "Sønderjyske Motorvej Skovby"
+  },
+  "6d33c5392a696890c2a3ca4031616d8f7f6e7baf": {
+    "lat": 55.360356,
+    "lon": 9.360124,
+    "label": "Station Stepping, Christiansfeldvej, Højrup, Stepping, Kolding Kommune, Region Syddanmark, 6560, Danmark",
+    "source": "nominatim",
+    "query": "Stepping brandstation"
   }
 }
