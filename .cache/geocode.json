@@ -4399,5 +4399,40 @@
     "label": "Station Børkop, Industrivej, Elbæk, Børkop, Vejle Kommune, Region Syddanmark, 7080, Danmark",
     "source": "nominatim",
     "query": "Børkop brandstation"
+  },
+  "fbf548fda047648ddab84cb4381ceedc2101a8db": {
+    "lat": 55.680827,
+    "lon": 12.587973,
+    "label": "Nyhavn 1, 1051 København K",
+    "source": "adressevaelger",
+    "query": "Nyhavn København"
+  },
+  "36dc541586bc12475cd0773cfe05644e4a975511": {
+    "lat": 55.419558,
+    "lon": 10.271101,
+    "label": "Korup, Odense, Odense Kommune, Region Syddanmark, 5491, Danmark",
+    "source": "nominatim",
+    "query": "Korup"
+  },
+  "84bca0121ccfcda76f91127d587347b6bc2cfbed": {
+    "lat": 57.158814,
+    "lon": 10.284864,
+    "label": "Falck Dronninglund, Slotsgade, Dronninglund, Brønderslev Kommune, Region Nordjylland, 9330, Danmark",
+    "source": "nominatim",
+    "query": "Dronninglund brandstation"
+  },
+  "fbb529c93cb7c2e3e0a59525fe1b754bf81c2d4c": {
+    "lat": 56.148807,
+    "lon": 9.929545,
+    "label": "Station Galten, Århusvej, Klank, Skovby, Galten, Skanderborg Kommune, Region Midtjylland, 8464, Danmark",
+    "source": "nominatim",
+    "query": "Galten brandstation"
+  },
+  "4bcb143e18a774a221b789c4592926c926dec6b4": {
+    "lat": 55.84851,
+    "lon": 9.495015,
+    "label": "Station Tørring, Torvegade, Tørring, Hedensted Kommune, Region Midtjylland, 7160, Danmark",
+    "source": "nominatim",
+    "query": "Tørring brandstation"
   }
 }
