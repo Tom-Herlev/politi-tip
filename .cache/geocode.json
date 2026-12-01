@@ -4378,5 +4378,12 @@
     "label": "Hillerød Brandstation (Firestation), Heimdalsvej, Ny Ullerød, Ullerød, Hillerød, Hillerød Kommune, Region Hovedstaden, 3400, Danmark",
     "source": "nominatim",
     "query": "Hillerød brandstation"
+  },
+  "a1566a2ed1060b480de89abb92fb8b16725979de": {
+    "lat": 55.610059,
+    "lon": 11.762494,
+    "label": "Tølløse Brandstation, Østergade, Nørre Eskilstrup, Tølløse, Holbæk Kommune, Region Sjælland, 4360, Danmark",
+    "source": "nominatim",
+    "query": "Tølløse brandstation"
   }
 }
