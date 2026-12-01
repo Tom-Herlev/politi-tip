@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T00:50:24Z",
-  "generated_at_copenhagen": "2026-12-01T01:50:24+01:00",
+  "generated_at": "2026-12-01T03:05:20Z",
+  "generated_at_copenhagen": "2026-12-01T04:05:20+01:00",
   "newest_rss": "2026-11-30T17:30:22Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -93,7 +93,7 @@
       "short": "Vestegnen",
       "handle": "VestegnsPoliti",
       "default_on": true,
-      "count": 27
+      "count": 28
     },
     {
       "id": "nordsjaelland",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 34
+      "count": 33
     },
     {
       "id": "midtvestjylland",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 15
+      "count": 12
     },
     {
       "id": "ostjylland",
@@ -157,7 +157,7 @@
       "short": "Østjylland",
       "handle": "OjylPoliti",
       "default_on": false,
-      "count": 28
+      "count": 29
     },
     {
       "id": "nordjylland",
@@ -173,29 +173,29 @@
       "short": "Bornholm",
       "handle": "BornholmsPoliti",
       "default_on": false,
-      "count": 19
+      "count": 18
     }
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 277,
-    "with_coordinates": 233,
+    "incidents": 274,
+    "with_coordinates": 230,
     "without_coordinates": 44,
     "by_type": {
-      "faerdsel": 111,
-      "brand": 35,
-      "andet": 60,
-      "redning": 3,
-      "politi": 68
+      "brand": 36,
+      "faerdsel": 112,
+      "andet": 56,
+      "politi": 68,
+      "redning": 2
     },
     "by_category": {
-      "trafik": 60,
       "brand": 20,
-      "strom": 9,
+      "trafik": 61,
+      "strom": 5,
       "politi": 179,
       "vejr": 9
     },
-    "elapsed_seconds": 17.0
+    "elapsed_seconds": 11.3
   },
   "sources_status": {
     "politiupdate": {
@@ -212,13 +212,13 @@
     },
     "vejdirektoratet": {
       "ok": true,
-      "count": 60,
+      "count": 61,
       "endpoint": "https://storage.googleapis.com/trafikkort-data/geojson/big-screen-events.json",
       "error": null
     },
     "elnet": {
       "ok": true,
-      "count": 9,
+      "count": 5,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -261,6 +261,62 @@
     }
   ],
   "incidents": [
+    {
+      "id": "odin-9666c8b6135fafd2",
+      "category": "brand",
+      "type": "brand",
+      "title": "Brandalarm – Glostrup",
+      "text": "Beredskab: Hovedstadens Beredskab. Station: Glostrup. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Brandalarm.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-01T01:32:56Z",
+      "updated_at": "2026-12-01T01:32:56Z",
+      "lat": 55.664859,
+      "lon": 12.39186,
+      "location_text": "Glostrup (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "vestegnen",
+      "district_name": "Københavns Vestegns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Glostrup",
+      "beredskab": "Hovedstadens Beredskab",
+      "first_message": "Brandalarm",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
+    {
+      "id": "vd-831eba5b08da92c2",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Tabt gods - E45 Østjyske Motorvej fra Horsens mod Aarhus mellem Ejer Bavnehøj og <53> Skanderborg S",
+      "text": "E45 Østjyske Motorvej fra Horsens mod Aarhus mellem Ejer Bavnehøj og <53> Skanderborg S\n Tabt gods, Spor blokeret, Pas på\n Venstre spor blokeret, \nVejhjælp er på vej",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-01T01:04:00Z",
+      "updated_at": "2026-12-01T01:04:28Z",
+      "lat": 56.009354,
+      "lon": 9.879217,
+      "location_text": "Tabt gods - E45 Østjyske Motorvej fra Horsens mod Aarhus mellem Ejer Bavnehøj og <53> Skanderborg S",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "ostjylland",
+      "district_name": "Østjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "tabt gods",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
     {
       "id": "vd-279aeeef92b3a427",
       "category": "trafik",
@@ -568,36 +624,6 @@
       "beredskab": "Hovedstadens Beredskab",
       "first_message": "Brandalarm",
       "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "gpd-195170",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Aabybro",
-      "text": "67 kunder berørt. Elselskab: Elnetselskabet N1. Type: Uvarslet. Vi er på vej for at lokalisere fejlen.",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-01T00:00:00Z",
-      "updated_at": "2026-11-30T22:18:20Z",
-      "lat": 57.164553,
-      "lon": 9.734274,
-      "location_text": "Aabybro",
-      "geometry": "circle",
-      "radius_m": 130.0,
-      "approximate": true,
-      "district": "midtvestjylland",
-      "district_name": "Midt- og Vestjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 67,
-      "utility": "Elnetselskabet N1",
-      "utility_phone": "(+45) 70 23 00 43",
-      "utility_web": "www.n1.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-01T03:00:00",
-      "ongoing": true
     },
     {
       "id": "vd-8d68fdec3a3f6279",
@@ -1416,34 +1442,6 @@
       "ongoing": true
     },
     {
-      "id": "odin-94dc9c3c75812c2e",
-      "category": "brand",
-      "type": "redning",
-      "title": "FUH-Fastklemte – Herning",
-      "text": "Beredskab: Brand & Redning MidtVest. Station: Herning. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: FUH-Fastklemte.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-11-30T16:32:07Z",
-      "updated_at": "2026-11-30T16:32:07Z",
-      "lat": 56.136562,
-      "lon": 8.968077,
-      "location_text": "Herning (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "midtvestjylland",
-      "district_name": "Midt- og Vestjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Herning",
-      "beredskab": "Brand & Redning MidtVest",
-      "first_message": "FUH-Fastklemte",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
       "id": "vd-10fa47c31fc254a2",
       "category": "trafik",
       "type": "faerdsel",
@@ -2058,36 +2056,6 @@
       "layer": "current-queue.point"
     },
     {
-      "id": "gpd-195145",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Nexø",
-      "text": "83 kunder berørt. Elselskab: TREFOR El-net A/S (Øst). Type: Uvarslet. mandag d. 30. november 14:00 strømafbrydelse i Nexø: Gadevejen, Klintebyvejen, Lisegårdsvejen, Plantagevej, Plantagevej, Slamrebjergvej, Slamrebjergvej, Urtehaven, Urtehaven, Urtehaven, Urtehaven, Klintebyvejen, Plantagevej, Slamrebjergvej, Stadionvej, Urtehaven, Urtehaven, Urtehaven, Urtehaven, Paradisvej, Plantagevej, Slamrebjergvej, Slamrebjergvej, Urtehaven, Urtehaven, Urtehaven, Urtehaven, Ur",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-11-30T13:00:00Z",
-      "updated_at": "2026-11-30T12:01:49Z",
-      "lat": 55.073842,
-      "lon": 15.096193,
-      "location_text": "Nexø",
-      "geometry": "circle",
-      "radius_m": 1927.0,
-      "approximate": true,
-      "district": "bornholm",
-      "district_name": "Bornholms Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 83,
-      "utility": "TREFOR El-net A/S (Øst)",
-      "utility_phone": "(+45) 56 930 950",
-      "utility_web": "elnetoest.dk/",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-11-30T16:00:00",
-      "ongoing": true
-    },
-    {
       "id": "pu-15317392",
       "source": "politiupdate",
       "source_label": "POLITI UPDATE",
@@ -2224,36 +2192,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "gpd-195136",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Bækmarksbro",
-      "text": "4 kunder berørt. Elselskab: NOE Net A/S. Type: Uvarslet. Vi beklager ulejligheden. Venlig hilsen NOE NET A/S",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-11-30T11:20:00Z",
-      "updated_at": "2026-11-30T10:25:19Z",
-      "lat": 56.40878,
-      "lon": 8.324257,
-      "location_text": "Bækmarksbro",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "midtvestjylland",
-      "district_name": "Midt- og Vestjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 4,
-      "utility": "NOE Net A/S",
-      "utility_phone": "(+45) 96 11 10 00",
-      "utility_web": "www.noe.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-11-30T14:20:00",
-      "ongoing": true
     },
     {
       "id": "vd-e14dbf35b5a25f5d",
@@ -2478,36 +2416,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "gpd-195119",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Vejle",
-      "text": "96 kunder berørt. Elselskab: TREFOR El-net A/S. Type: Uvarslet. Strømafbrydelse 30/11/2026 10:30 Der er en uventet strømafbrydelse på elnettet Vi forventer, at der er strøm igen kl. 11:30 De berørte område er: Vejle: Skolegade, Skolegade, Skolegade, Skolegade, Skolegade, Skolegade, Skolegade, Skolegade, Skolegade, Skolegade, Skolegade, Skolegade AO 651255",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-11-30T09:30:00Z",
-      "updated_at": "2026-11-30T08:30:59Z",
-      "lat": 55.712984,
-      "lon": 9.523531,
-      "location_text": "Vejle",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 96,
-      "utility": "TREFOR El-net A/S",
-      "utility_phone": "(+45) 79 33 34 35",
-      "utility_web": "trefor.dk/elnet",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-11-30T11:30:00",
-      "ongoing": true
     },
     {
       "id": "pu-15319704",
