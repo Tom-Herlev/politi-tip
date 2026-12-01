@@ -4385,5 +4385,12 @@
     "label": "Tølløse Brandstation, Østergade, Nørre Eskilstrup, Tølløse, Holbæk Kommune, Region Sjælland, 4360, Danmark",
     "source": "nominatim",
     "query": "Tølløse brandstation"
+  },
+  "f548b48b05d3d75b7edd233eee4910de91ae7270": {
+    "lat": 56.038396,
+    "lon": 9.914975,
+    "label": "Station Skanderborg, Vestergade, Skanderborg Bakker, Skanderborg, Skanderborg Kommune, Region Midtjylland, 8660, Danmark",
+    "source": "nominatim",
+    "query": "Skanderborg brandstation"
   }
 }
