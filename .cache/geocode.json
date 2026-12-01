@@ -4392,5 +4392,12 @@
     "label": "Station Skanderborg, Vestergade, Skanderborg Bakker, Skanderborg, Skanderborg Kommune, Region Midtjylland, 8660, Danmark",
     "source": "nominatim",
     "query": "Skanderborg brandstation"
+  },
+  "2f5508e9791420a802ff8747b0fc6ea6007aa2f2": {
+    "lat": 55.640381,
+    "lon": 9.669126,
+    "label": "Station Børkop, Industrivej, Elbæk, Børkop, Vejle Kommune, Region Syddanmark, 7080, Danmark",
+    "source": "nominatim",
+    "query": "Børkop brandstation"
   }
 }
