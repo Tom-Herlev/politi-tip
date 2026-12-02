@@ -4456,5 +4456,12 @@
     "label": "Station Stepping, Christiansfeldvej, Højrup, Stepping, Kolding Kommune, Region Syddanmark, 6560, Danmark",
     "source": "nominatim",
     "query": "Stepping brandstation"
+  },
+  "b7d5e9f90fd61f4a0263fcb3013f2bd1c1f1f507": {
+    "lat": 55.700956,
+    "lon": 9.376847,
+    "label": "Station Bredsten, Industriparken, Balle, Bredsten, Vejle Kommune, Region Syddanmark, 7182, Danmark",
+    "source": "nominatim",
+    "query": "Bredsten brandstation"
   }
 }
