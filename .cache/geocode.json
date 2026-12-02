@@ -4524,5 +4524,12 @@
     "label": "Sydhalevej 1, 7680 Thyborøn",
     "source": "adressevaelger",
     "query": "Sydals brandstation"
+  },
+  "3b82f704195103f37b298bbf8c7f684bf4f95289": {
+    "lat": 56.159582,
+    "lon": 9.537695,
+    "label": "Vestre Allé 1, 8600 Silkeborg",
+    "source": "adressevaelger",
+    "query": "Vestre All"
   }
 }
