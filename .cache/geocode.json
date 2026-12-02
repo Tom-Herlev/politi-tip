@@ -4567,5 +4567,13 @@
     "label": "Nygaard Tværvej 4, Rold, 8300 Odder",
     "source": "adressevaelger",
     "query": "Nyk. F brandstation"
+  },
+  "73ccca6a1d859906303fa9ea9584e91933fb3753": null,
+  "b18b1d7d896d8b095974a51a3239c90603118268": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Ruds Vedby"
   }
 }
