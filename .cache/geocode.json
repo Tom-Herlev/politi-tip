@@ -4494,5 +4494,35 @@
     "label": "Grenaa, Norddjurs Kommune, Region Midtjylland, 8500, Danmark",
     "source": "nominatim",
     "query": "Grenå"
+  },
+  "4fa32bd764dab233bf24de5c3f47b0f1277f5a24": {
+    "lat": 54.938064,
+    "lon": 8.862941,
+    "label": "Tønder, Tønder Kommune, Region Syddanmark, 6270, Danmark",
+    "source": "nominatim",
+    "query": "Tønder"
+  },
+  "0d79b7e7f669c102871f915c815a1a1ac71788f4": null,
+  "8222c24aa36664de423e8643c8d6450be9e604d7": {
+    "lat": 56.123471,
+    "lon": 10.179143,
+    "label": "Midtagervej 20, 8270 Højbjerg",
+    "source": "adressevaelger",
+    "query": "Midt- og Vestjyllands Politi"
+  },
+  "e015854d979648bec23272e3b6adcd5581a1e453": null,
+  "ee93063b5b5eb44e17abae64e7efe3cfa2333d97": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Hadsund+hj.st. Maria"
+  },
+  "5812c721b83214418d548e32f53aea46fc599f22": {
+    "lat": 56.700943,
+    "lon": 8.218265,
+    "label": "Sydhalevej 1, 7680 Thyborøn",
+    "source": "adressevaelger",
+    "query": "Sydals brandstation"
   }
 }
