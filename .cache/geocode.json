@@ -4484,5 +4484,15 @@
     "label": "Nystedvej 1, 7400 Herning",
     "source": "adressevaelger",
     "query": "Nysted brandstation"
+  },
+  "38104033ac830038f0edc149ceb13d7b8e896a43": null,
+  "09f03eb2d42e28fd26122f6a12a56a0e93a3ea71": null,
+  "6f286e0be226bf7f74edc58ac63e7b011b6b9134": null,
+  "c883c410203d332ef2b108957d52704112edfb04": {
+    "lat": 56.413442,
+    "lon": 10.879314,
+    "label": "Grenaa, Norddjurs Kommune, Region Midtjylland, 8500, Danmark",
+    "source": "nominatim",
+    "query": "Grenå"
   }
 }

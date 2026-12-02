@@ -3,14 +3,24 @@
   "items": [
     {
       "id": "15322477",
-      "title": "Udfordringer med pressetelefon",
+      "title": "Udfordringer med pressetelefon (LØST)",
       "body_html": "<p>Vi har problemer med vores pressetelefon. Det er irriterende, og vi arbejder på at fikse den. Indtil da kan du fange os på <a href=\"mailto:nsj-presse@politi.dk\">nsj-presse@politi.dk</a> <br />Vi melder ud, når den virker igen og beklager.<br />// Nordsjællands Politi</p>",
       "body": "Vi har problemer med vores pressetelefon. Det er irriterende, og vi arbejder på at fikse den. Indtil da kan du fange os på nsj-presse@politi.dk  \nVi melder ud, når den virker igen og beklager.\n// Nordsjællands Politi",
       "published_at": "2026-12-01T09:11:48.869Z",
       "publisher_id": "90719",
       "publisher_name": "Nordsjællands Politi",
       "url": "https://via.ritzau.dk/pressemeddelelse/15322477?lang=da"
+    },
+    {
+      "id": "15324833",
+      "title": "Udfordringer med pressetelefon (LØST)",
+      "body_html": "<p>Hurra! Problemerne med vores pressetelefon er løst! Det er vi glade for - og I er igen velkomne til at ringe. God onsdag til jer. //Nordsjællands Politi</p>",
+      "body": "Hurra! Problemerne med vores pressetelefon er løst! Det er vi glade for - og I er igen velkomne til at ringe. God onsdag til jer. //Nordsjællands Politi",
+      "published_at": "2026-12-02T08:31:06.602Z",
+      "publisher_id": "90719",
+      "publisher_name": "Nordsjællands Politi",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15324833?lang=da"
     }
   ],
-  "fetched_at": "2026-12-01T10:19:07.995154+00:00"
+  "fetched_at": "2026-12-02T09:48:29.085841+00:00"
 }
