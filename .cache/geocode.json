@@ -4546,5 +4546,26 @@
     "label": "Ikastvej 2, 7361 Ejstrupholm",
     "source": "adressevaelger",
     "query": "Ikast brandstation"
+  },
+  "fd4e707500b21ffc486adbdc7c902d81acdb0758": {
+    "lat": 55.652578,
+    "lon": 12.539557,
+    "label": "Sydhavnsgade 1, 2450 København SV",
+    "source": "adressevaelger",
+    "query": "Sydhavnsgade Kbh"
+  },
+  "8108e997a975e0150ad4944414dfc5141832bcd5": {
+    "lat": 55.625095,
+    "lon": 12.384696,
+    "label": "Vejlegårdsparken 2, 2665 Vallensbæk Strand",
+    "source": "adressevaelger",
+    "query": "Vejlegårdsparken Vallensbæk Strand"
+  },
+  "9e5ebc14bb49fec2ef793a51e468482c055ccda2": {
+    "lat": 55.995366,
+    "lon": 10.132523,
+    "label": "Nygaard Tværvej 4, Rold, 8300 Odder",
+    "source": "adressevaelger",
+    "query": "Nyk. F brandstation"
   }
 }
