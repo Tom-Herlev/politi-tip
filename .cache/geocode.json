@@ -4532,5 +4532,19 @@
     "source": "adressevaelger",
     "query": "Vestre All"
   },
-  "6b417fff456b397d42f22f27a634cccc781d2687": null
+  "6b417fff456b397d42f22f27a634cccc781d2687": null,
+  "1b819c5c85cfa73894f2ba89ba3217e186c0dff6": {
+    "lat": 55.361998,
+    "lon": 10.276639,
+    "label": "Holmstrup, Odense Kommune, Region Syddanmark, 5491, Danmark",
+    "source": "nominatim",
+    "query": "Holmstrup"
+  },
+  "1ef7568807e08fefbf4a4fdae61c181455aee261": {
+    "lat": 55.994364,
+    "lon": 9.269595,
+    "label": "Ikastvej 2, 7361 Ejstrupholm",
+    "source": "adressevaelger",
+    "query": "Ikast brandstation"
+  }
 }
