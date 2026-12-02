@@ -4470,5 +4470,19 @@
     "label": "Sønderjyske Motorvej 50M, 6230 Rødekro",
     "source": "adressevaelger",
     "query": "Sønderjyske Motorvej Sønderjyske"
+  },
+  "a22590389f532e56e47410407aaac83abe2c452d": {
+    "lat": 55.163769,
+    "lon": 11.95672,
+    "label": "Sydmotorvejen, Brøderup, Tågeskov, Everdrup, Næstved Kommune, Region Sjælland, 4733, Danmark",
+    "source": "nominatim",
+    "query": "Sydmotorvejen Tappernøje Tappernøje"
+  },
+  "35980a889077cb0dd4083af6b9c5a401cf7dba3c": {
+    "lat": 56.156447,
+    "lon": 8.976295,
+    "label": "Nystedvej 1, 7400 Herning",
+    "source": "adressevaelger",
+    "query": "Nysted brandstation"
   }
 }
