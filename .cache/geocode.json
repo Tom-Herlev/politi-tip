@@ -4583,5 +4583,13 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation Frøstrup+Thisted BV"
+  },
+  "4bfd2c05ebf231c0cdc921d4948594e9de7c0662": null,
+  "92b7960d5c29179c06c574dad48e1fb12d192291": {
+    "lat": 55.976785,
+    "lon": 11.913693,
+    "label": "Østerbjerg, Enghaven, Tømmerup, Nødebohuse, Halsnæs Kommune, Region Hovedstaden, 3390, Danmark",
+    "source": "nominatim",
+    "query": "Østerbjerg Station"
   }
 }
