@@ -4591,5 +4591,35 @@
     "label": "Østerbjerg, Enghaven, Tømmerup, Nødebohuse, Halsnæs Kommune, Region Hovedstaden, 3390, Danmark",
     "source": "nominatim",
     "query": "Østerbjerg Station"
+  },
+  "4d1fd1c965b221aa754bada2e5cf758da6307497": {
+    "lat": 55.686724,
+    "lon": 12.570072,
+    "label": "København, Københavns Kommune, Region Hovedstaden, 1357, Danmark",
+    "source": "nominatim",
+    "query": "Kbh"
+  },
+  "0529bf8d89f129e47aa2cebfbb8860026b93fac1": null,
+  "d8d6adfa4548a268dbee045c4076bd8568539414": {
+    "lat": 55.682923,
+    "lon": 12.378247,
+    "label": "NEXT, Fabriksparken, Hersted Industripark, Albertslund Kommune, Region Hovedstaden, 2600, Danmark",
+    "source": "nominatim",
+    "query": "København Albertslund"
+  },
+  "48dc80561152890911ac338611e303f3412df82a": {
+    "lat": 55.608607,
+    "lon": 12.473017,
+    "label": "Avedøre Holme, Hvidovre Kommune, Region Hovedstaden, 2650, Danmark",
+    "source": "nominatim",
+    "query": "Avedøre Holme"
+  },
+  "3519be4959c7d73080842c60eb06ccdbdd5188c4": null,
+  "ab5d679fe01141a385941e0ec4a3218f2cf07305": {
+    "lat": 56.193391,
+    "lon": 10.680813,
+    "label": "Station Ebeltoft, Kirkegade, Ebeltoft, Syddjurs Kommune, Region Midtjylland, 8400, Danmark",
+    "source": "nominatim",
+    "query": "Ebeltoft brandstation"
   }
 }
