@@ -4658,5 +4658,12 @@
     "label": "Sæbyvej 62, Tissø, 4490 Jerslev Sjælland",
     "source": "adressevaelger",
     "query": "Sæby brandstation"
+  },
+  "191a45245b27ef8e3522e41595bfb0c99789ecca": {
+    "lat": 57.456146,
+    "lon": 10.005002,
+    "label": "Falck Hjørring, Frederikshavnsvej, Bistrup, Hjørring, Hjørring Kommune, Region Nordjylland, 9800, Danmark",
+    "source": "nominatim",
+    "query": "Hjørring brandstation"
   }
 }
