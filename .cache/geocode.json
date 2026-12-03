@@ -4643,5 +4643,20 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation St. Nykøbing"
+  },
+  "78cb50fe6b70b495cc42ef2a3da09e02e09eaf57": null,
+  "4e952ac0f3db77563e8b17c54b60776a417f5233": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Falck Terndrup"
+  },
+  "c27512d444d738b22e73ce1c390162ac5917e437": {
+    "lat": 55.592549,
+    "lon": 11.311643,
+    "label": "Sæbyvej 62, Tissø, 4490 Jerslev Sjælland",
+    "source": "adressevaelger",
+    "query": "Sæby brandstation"
   }
 }
