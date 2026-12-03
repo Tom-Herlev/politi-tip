@@ -4621,5 +4621,27 @@
     "label": "Station Ebeltoft, Kirkegade, Ebeltoft, Syddjurs Kommune, Region Midtjylland, 8400, Danmark",
     "source": "nominatim",
     "query": "Ebeltoft brandstation"
+  },
+  "c433aec76360f64c1808b7c9af946c201917b39c": {
+    "lat": 55.923349,
+    "lon": 11.668953,
+    "label": "Nykøbing Sjælland, Odsherred Kommune, Region Sjælland, 4500, Danmark",
+    "source": "nominatim",
+    "query": "Nykøbing Sjælland"
+  },
+  "0721f8baa2c9c1cc385ed30a42e2bd2a2a33b784": {
+    "lat": 54.710532,
+    "lon": 11.412792,
+    "label": "Maribo Landevej 1, 4970 Rødby",
+    "source": "adressevaelger",
+    "query": "Maribo brandstation"
+  },
+  "9b34b6a7192528383c7c47c5456a050d58346c48": null,
+  "80d07bed5355257435167e28243ab7df81a3f21c": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation St. Nykøbing"
   }
 }
