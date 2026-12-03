@@ -4575,5 +4575,13 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation Ruds Vedby"
+  },
+  "0e2fc4971ff6673306b0d9051134e1d4d5d41bbf": null,
+  "0b34a064db3a7567efc3ecf4dfb333ab94d7030a": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Frøstrup+Thisted BV"
   }
 }
