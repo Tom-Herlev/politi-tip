@@ -4699,5 +4699,12 @@
     "label": "Slagelse Gymnasium, Willemoesvej, Landsgrav, Slagelse, Slagelse Kommune, Region Sjælland, 4200, Danmark",
     "source": "nominatim",
     "query": "Slagelse Gymnasium"
+  },
+  "1f5cfb9140e98a75555c5812c53df87a1243e39a": {
+    "lat": 57.0468,
+    "lon": 9.932069,
+    "label": "Kjellerups Torv 1, 9000 Aalborg",
+    "source": "adressevaelger",
+    "query": "Kjellerup + Engesvan brandstation"
   }
 }
