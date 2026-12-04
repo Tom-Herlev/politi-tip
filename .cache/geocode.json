@@ -4685,5 +4685,12 @@
     "label": "Skærbækvej 3, Stoustrup, 7000 Fredericia",
     "source": "adressevaelger",
     "query": "Skærbækvej"
+  },
+  "d16db424ee98fa387ce22f0685671a49a1b1335d": {
+    "lat": 56.861056,
+    "lon": 9.338626,
+    "label": "Flejsborg, Vesthimmerlands Kommune, Region Nordjylland, Danmark",
+    "source": "nominatim",
+    "query": "Flejsborg"
   }
 }
