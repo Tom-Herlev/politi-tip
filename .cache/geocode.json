@@ -4675,5 +4675,15 @@
     "label": "Gørding, Esbjerg Kommune, Region Syddanmark, 6690, Danmark",
     "source": "nominatim",
     "query": "Gørding"
+  },
+  "8a9d1f67eae39cf1e2c34eee815ecb39a80d2a66": null,
+  "1981306963c6f33706367f0ff9885f39c03a4c5a": null,
+  "34a423c5f53d8c479181e36113deae81164dd57d": null,
+  "21530e59030126bed2ae4d2d1afc37de12e386a6": {
+    "lat": 55.564798,
+    "lon": 9.683459,
+    "label": "Skærbækvej 3, Stoustrup, 7000 Fredericia",
+    "source": "adressevaelger",
+    "query": "Skærbækvej"
   }
 }
