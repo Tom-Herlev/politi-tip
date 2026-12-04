@@ -4713,5 +4713,12 @@
     "label": "Ærøskøbing Havn 1, 5970 Ærøskøbing",
     "source": "adressevaelger",
     "query": "Ærøskøbing brandstation"
+  },
+  "e0ab1cad3ff7af1ab1197d406f51e7b3889e837b": {
+    "lat": 56.16959,
+    "lon": 9.351609,
+    "label": "Engesvang Brandvæsen, Birkevej, Moselund, Engesvang, Ikast-Brande Kommune, Region Midtjylland, 7442, Danmark",
+    "source": "nominatim",
+    "query": "Engesvang brandstation"
   }
 }
