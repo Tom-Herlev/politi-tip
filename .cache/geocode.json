@@ -4666,5 +4666,14 @@
     "source": "nominatim",
     "query": "Hjørring brandstation"
   },
-  "bfb393981c06ce0f8256f982d14a7652430aa952": null
+  "bfb393981c06ce0f8256f982d14a7652430aa952": null,
+  "6660445d4a7ea9281cae547c9f294823d15a059f": null,
+  "fb395315e32addf7a2ad5c7377293db04c4c8912": null,
+  "c1796915e2284b3f1440eaabd9e8fcfacd2bffa7": {
+    "lat": 55.473424,
+    "lon": 8.799952,
+    "label": "Gørding, Esbjerg Kommune, Region Syddanmark, 6690, Danmark",
+    "source": "nominatim",
+    "query": "Gørding"
+  }
 }
