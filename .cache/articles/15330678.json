@@ -3,14 +3,24 @@
   "items": [
     {
       "id": "15330678",
-      "title": "Vi efterlyser Mikkel",
-      "body_html": "<p>Vi efterlyser Mikkel på 32 år der er gået fra sit bosted i Flejsborg nær Farsø. Hans familie og venner savner ham. Han beskrives som: Mand, ca. 185 cm høj, normal af bygning, kort brunt hår. Iført sort jakke og sorte joggingbukser. Har man oplysninger i sagen kan man kontakte Nordjyllands Politi på telefonnummer 114. </p><figure class=\"content-figure\"><div><img src=\"https://via.ritzau.dk/data/images/public/13562880/15330678/23bbdb03-a24c-41d6-9aa4-e108c31381f0-w_720.png\" srcset=\"https://via.ritzau.dk/data/images/public/13562880/15330678/23bbdb03-a24c-41d6-9aa4-e108c31381f0-w_360.png 360w, https://via.ritzau.dk/data/images/public/13562880/15330678/23bbdb03-a24c-41d6-9aa4-e108c31381f0-w_720.png 720w, https://via.ritzau.dk/data/images/public/13562880/15330678/23bbdb03-a24c-41d6-9aa4-e108c31381f0-w_960.png 960w\" alt=\"\" /></div></figure>",
-      "body": "Vi efterlyser Mikkel på 32 år der er gået fra sit bosted i Flejsborg nær Farsø. Hans familie og venner savner ham. Han beskrives som: Mand, ca. 185 cm høj, normal af bygning, kort brunt hår. Iført sort jakke og sorte joggingbukser. Har man oplysninger i sagen kan man kontakte Nordjyllands Politi på telefonnummer 114.",
+      "title": "Aflysning af eftersøgt person",
+      "body_html": "<p>Har man oplysninger i sagen kan man kontakte Nordjyllands Politi på telefonnummer 114. </p>",
+      "body": "Har man oplysninger i sagen kan man kontakte Nordjyllands Politi på telefonnummer 114.",
       "published_at": "2026-12-04T09:32:18.760Z",
       "publisher_id": "13562880",
       "publisher_name": "Nordjyllands Politi",
       "url": "https://via.ritzau.dk/pressemeddelelse/15330678?lang=da"
+    },
+    {
+      "id": "15331552",
+      "title": "Aflysning af eftersøgt person",
+      "body_html": "<p>Nordjyllands politi aflyser eftersøgningen af den savnede/bortgåede ved Flejsborg. Borgeren er fundet og bliver tilset af sundhedspersonale. Vi takker for offentlighedens hjælp og henstiller samtidig til, at man sletter foto, signalement og lignede fra de sociale medier. </p>",
+      "body": "Nordjyllands politi aflyser eftersøgningen af den savnede/bortgåede ved Flejsborg. Borgeren er fundet og bliver tilset af sundhedspersonale. Vi takker for offentlighedens hjælp og henstiller samtidig til, at man sletter foto, signalement og lignede fra de sociale medier.",
+      "published_at": "2026-12-04T14:38:03.663Z",
+      "publisher_id": "13562880",
+      "publisher_name": "Nordjyllands Politi",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15331552?lang=da"
     }
   ],
-  "fetched_at": "2026-12-04T09:49:07.456833+00:00"
+  "fetched_at": "2026-12-04T15:32:14.283440+00:00"
 }
