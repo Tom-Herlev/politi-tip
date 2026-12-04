@@ -4706,5 +4706,12 @@
     "label": "Kjellerups Torv 1, 9000 Aalborg",
     "source": "adressevaelger",
     "query": "Kjellerup + Engesvan brandstation"
+  },
+  "40c543849e19ea127b0a3237fe5008ab475dba9f": {
+    "lat": 54.889966,
+    "lon": 10.415137,
+    "label": "Ærøskøbing Havn 1, 5970 Ærøskøbing",
+    "source": "adressevaelger",
+    "query": "Ærøskøbing brandstation"
   }
 }
