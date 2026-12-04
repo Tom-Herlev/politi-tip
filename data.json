@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T20:49:26Z",
-  "generated_at_copenhagen": "2026-12-04T21:49:26+01:00",
+  "generated_at": "2026-12-04T21:42:04Z",
+  "generated_at_copenhagen": "2026-12-04T22:42:04+01:00",
   "newest_rss": "2026-12-04T19:51:10Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 35
+      "count": 36
     },
     {
       "id": "vestegnen",
@@ -125,7 +125,7 @@
       "short": "Fyn",
       "handle": "FynsPoliti",
       "default_on": false,
-      "count": 19
+      "count": 18
     },
     {
       "id": "sydsonderjylland",
@@ -178,24 +178,24 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 253,
-    "with_coordinates": 205,
+    "incidents": 254,
+    "with_coordinates": 206,
     "without_coordinates": 48,
     "by_type": {
       "brand": 32,
       "politi": 67,
       "faerdsel": 94,
       "redning": 4,
-      "andet": 56
+      "andet": 57
     },
     "by_category": {
       "brand": 20,
       "politi": 181,
       "trafik": 47,
       "strom": 4,
-      "vejr": 1
+      "vejr": 2
     },
-    "elapsed_seconds": 14.2
+    "elapsed_seconds": 14.1
   },
   "sources_status": {
     "politiupdate": {
@@ -224,7 +224,7 @@
     },
     "dmi": {
       "ok": true,
-      "count": 1,
+      "count": 2,
       "endpoint": "https://www.dmi.dk/dmidk_byvejrWS/rest/json/Danmark/DK/WarningAreas",
       "error": null,
       "fallback": null
@@ -261,6 +261,34 @@
     }
   ],
   "incidents": [
+    {
+      "id": "odin-b54e755d521e0986",
+      "category": "brand",
+      "type": "brand",
+      "title": "Brandalarm – Vesterbro",
+      "text": "Beredskab: Hovedstadens Beredskab. Station: Vesterbro. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Brandalarm.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-04T21:07:03Z",
+      "updated_at": "2026-12-04T21:07:03Z",
+      "lat": 55.657183,
+      "lon": 12.538031,
+      "location_text": "Vesterbro (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Vesterbro",
+      "beredskab": "Hovedstadens Beredskab",
+      "first_message": "Brandalarm",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
     {
       "id": "odin-e2b63c63240e1b81",
       "category": "brand",
@@ -1377,34 +1405,6 @@
       "station": "Fælledvej",
       "beredskab": "Hovedstadens Beredskab",
       "first_message": "Brandalarm",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "odin-596f6bfa154d3cb3",
-      "category": "brand",
-      "type": "brand",
-      "title": "ISL-Forespørgsel – Åsum - Odense",
-      "text": "Beredskab: Beredskab Fyn. Station: Åsum - Odense. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: ISL-Forespørgsel.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-04T13:13:16Z",
-      "updated_at": "2026-12-04T13:13:16Z",
-      "lat": 55.40013,
-      "lon": 10.417761,
-      "location_text": "Åsum - Odense (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "fyn",
-      "district_name": "Fyns Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": true,
-      "station": "Åsum - Odense",
-      "beredskab": "Beredskab Fyn",
-      "first_message": "ISL-Forespørgsel",
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
@@ -6962,6 +6962,32 @@
       "approximate": false,
       "routine": false,
       "nationwide": false
+    },
+    {
+      "id": "dmi-fac636941cdb4382",
+      "category": "vejr",
+      "type": "andet",
+      "title": "1",
+      "text": "Varsling om tæt tåge eller rimtåge",
+      "source": "dmi",
+      "source_label": "DMI",
+      "source_url": "https://www.dmi.dk/varsler",
+      "url": "https://www.dmi.dk/varsler",
+      "published_at": null,
+      "updated_at": null,
+      "lat": 56.0,
+      "lon": 10.4,
+      "location_text": "Danmark",
+      "geometry": "circle",
+      "radius_m": 180000,
+      "approximate": true,
+      "district": null,
+      "district_name": null,
+      "official": true,
+      "nationwide": true,
+      "warning_category": 1,
+      "valid_to": null,
+      "ongoing": true
     },
     {
       "id": "dmi-5370843e4e4068b7",
