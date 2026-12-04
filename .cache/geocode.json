@@ -4720,5 +4720,12 @@
     "label": "Engesvang Brandvæsen, Birkevej, Moselund, Engesvang, Ikast-Brande Kommune, Region Midtjylland, 7442, Danmark",
     "source": "nominatim",
     "query": "Engesvang brandstation"
+  },
+  "9583f763d26ba8b68524730dfc078d4b5dc8103d": {
+    "lat": 56.977321,
+    "lon": 9.852584,
+    "label": "Svenstrup, Aalborg Kommune, Region Nordjylland, 9230, Danmark",
+    "source": "nominatim",
+    "query": "Svenstrup"
   }
 }
