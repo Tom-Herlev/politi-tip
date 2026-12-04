@@ -4692,5 +4692,12 @@
     "label": "Flejsborg, Vesthimmerlands Kommune, Region Nordjylland, Danmark",
     "source": "nominatim",
     "query": "Flejsborg"
+  },
+  "abf73ed5f888447485177eb629fb84d052c33f19": {
+    "lat": 55.401492,
+    "lon": 11.336377,
+    "label": "Slagelse Gymnasium, Willemoesvej, Landsgrav, Slagelse, Slagelse Kommune, Region Sjælland, 4200, Danmark",
+    "source": "nominatim",
+    "query": "Slagelse Gymnasium"
   }
 }
