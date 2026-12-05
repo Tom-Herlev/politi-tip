@@ -4757,5 +4757,22 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation St. Taastrup"
+  },
+  "202122841f663d46c3bc79a9a18588ab340b0af3": null,
+  "cff9bec4ac99b2da6c0685a78dfa3d727d93c444": null,
+  "f712d39ae7c55164aaefa823c0b5998fdeb082c3": null,
+  "1266630a3693f0a42d0eb7711541a6baa82b751d": {
+    "lat": 54.990777,
+    "lon": 9.865358,
+    "label": "Egen Frivillige Brandværn, Stationen, Egen, Guderup, Sønderborg Kommune, Region Syddanmark, 6440, Danmark",
+    "source": "nominatim",
+    "query": "Egen brandstation"
+  },
+  "a73208d540817ad3e77e9b13d599daa22a669acd": {
+    "lat": 55.710435,
+    "lon": 11.380684,
+    "label": "Snertinge Brandstation, Gartnerstien, Favrbo, Snertinge, Kalundborg Kommune, Region Sjælland, 4460, Danmark",
+    "source": "nominatim",
+    "query": "Snertinge brandstation"
   }
 }
