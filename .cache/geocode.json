@@ -4727,5 +4727,12 @@
     "label": "Svenstrup, Aalborg Kommune, Region Nordjylland, 9230, Danmark",
     "source": "nominatim",
     "query": "Svenstrup"
+  },
+  "6effb8df95699a60e126fa74d2f5389260bcd055": {
+    "lat": 55.835942,
+    "lon": 10.60165,
+    "label": "Station Samsø - Tranebjerg, Torupdal, Tranebjerg, Samsø Kommune, Region Midtjylland, 8305, Danmark",
+    "source": "nominatim",
+    "query": "Samsø brandstation"
   }
 }
