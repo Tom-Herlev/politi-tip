@@ -4774,5 +4774,12 @@
     "label": "Snertinge Brandstation, Gartnerstien, Favrbo, Snertinge, Kalundborg Kommune, Region Sjælland, 4460, Danmark",
     "source": "nominatim",
     "query": "Snertinge brandstation"
+  },
+  "5fb6008bf3448db0aa5ddba15d663b025a66fe48": {
+    "lat": 57.159214,
+    "lon": 9.734234,
+    "label": "Aabybro Centret 1, 9440 Aabybro",
+    "source": "adressevaelger",
+    "query": "Aabybro brandstation"
   }
 }
