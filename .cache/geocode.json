@@ -4734,5 +4734,20 @@
     "label": "Station Samsø - Tranebjerg, Torupdal, Tranebjerg, Samsø Kommune, Region Midtjylland, 8305, Danmark",
     "source": "nominatim",
     "query": "Samsø brandstation"
+  },
+  "90f131f0fda1ae2b8b45ceb1814e91dbeaf34ead": {
+    "lat": 55.541331,
+    "lon": 12.221091,
+    "label": "Boghvedemarken 1, 2680 Solrød Strand",
+    "source": "adressevaelger",
+    "query": "Boghvedemarken Solrød Strand"
+  },
+  "72b466912d85dbc59a9c624a51c68d1125ea9c12": null,
+  "fbd1f988cedbc79526f9152489515ee58ba182f0": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation St. Greve"
   }
 }
