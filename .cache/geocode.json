@@ -4788,5 +4788,12 @@
     "label": "Station Hornsyld, Søndergade, Nebsager, Bråskov, Hornsyld, Hedensted Kommune, Region Midtjylland, 8783, Danmark",
     "source": "nominatim",
     "query": "Hornsyld brandstation"
+  },
+  "2217a2dda8ae2b656e5998191b79799851b82674": {
+    "lat": 55.360267,
+    "lon": 10.590405,
+    "label": "Langeskov Centret 1, 5550 Langeskov",
+    "source": "adressevaelger",
+    "query": "Langeskov brandstation"
   }
 }
