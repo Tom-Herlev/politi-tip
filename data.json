@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T17:23:42Z",
-  "generated_at_copenhagen": "2026-12-05T18:23:42+01:00",
+  "generated_at": "2026-12-05T18:15:38Z",
+  "generated_at_copenhagen": "2026-12-05T19:15:38+01:00",
   "newest_rss": "2026-12-05T11:06:38Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -117,7 +117,7 @@
       "short": "Sydsjælland og Lolland-Falster",
       "handle": "SSJ_LFPoliti",
       "default_on": false,
-      "count": 21
+      "count": 22
     },
     {
       "id": "fyn",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 28
+      "count": 27
     },
     {
       "id": "midtvestjylland",
@@ -182,20 +182,20 @@
     "with_coordinates": 213,
     "without_coordinates": 50,
     "by_type": {
-      "brand": 32,
       "faerdsel": 77,
+      "brand": 32,
       "redning": 4,
       "andet": 84,
       "politi": 66
     },
     "by_category": {
-      "brand": 20,
       "trafik": 30,
+      "brand": 20,
       "strom": 4,
       "politi": 181,
       "vejr": 28
     },
-    "elapsed_seconds": 14.8
+    "elapsed_seconds": 16.1
   },
   "sources_status": {
     "politiupdate": {
@@ -261,6 +261,34 @@
     }
   ],
   "incidents": [
+    {
+      "id": "vd-bb96813e7111c2fc",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Redningsarbejde - E47 Sydmotorvejen fra Farø mod Køge mellem <39> Bårse og <38> Tappernøje",
+      "text": "E47 Sydmotorvejen fra Farø mod Køge mellem <39> Bårse og <38> Tappernøje\n Redningsarbejde, Oprydningsarbejde, Havareret køretøj, Spor spærret\n Vejhjælp er på stedet og spærrer højre spor",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-05T17:31:00Z",
+      "updated_at": "2026-12-05T17:31:51Z",
+      "lat": 55.136456,
+      "lon": 11.935942,
+      "location_text": "Redningsarbejde - E47 Sydmotorvejen fra Farø mod Køge mellem <39> Bårse og <38> Tappernøje",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "sydsjaelland",
+      "district_name": "Sydsjællands og Lolland-Falsters Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "kø",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
     {
       "id": "odin-2b54b32af8734c5e",
       "category": "brand",
@@ -1818,7 +1846,7 @@
       "utility_phone": "(+45) 70 20 58 00",
       "utility_web": "www.radiuselnet.dk",
       "outage_type": "Uvarslet",
-      "expected_back": "2026-12-05T19:00:00",
+      "expected_back": "2026-12-05T20:00:00",
       "ongoing": true
     },
     {
@@ -2138,34 +2166,6 @@
       "official": true,
       "nationwide": false,
       "subtype": "spærring",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "vd-81a300d78530b692",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Tabt gods - Rute 18 Midtjyske Motorvej fra Vejle mod Herning mellem Vejle og <2> Grejs",
-      "text": "Rute 18 Midtjyske Motorvej fra Vejle mod Herning mellem Vejle og <2> Grejs\n Tabt gods, Spor blokeret, Pas på\n Metalobjekt i venstre spor, \nVejhjælp er på vej",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-04T17:06:00Z",
-      "updated_at": "2026-12-04T17:06:22Z",
-      "lat": 55.74142,
-      "lon": 9.580211,
-      "location_text": "Tabt gods - Rute 18 Midtjyske Motorvej fra Vejle mod Herning mellem Vejle og <2> Grejs",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "tabt gods",
       "reopening": null,
       "reopening_at": null,
       "ongoing": true,
