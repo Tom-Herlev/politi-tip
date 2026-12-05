@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T22:04:23Z",
-  "generated_at_copenhagen": "2026-12-05T23:04:23+01:00",
+  "generated_at": "2026-12-05T22:52:05Z",
+  "generated_at_copenhagen": "2026-12-05T23:52:05+01:00",
   "newest_rss": "2026-12-05T11:06:38Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 27
+      "count": 28
     },
     {
       "id": "vestegnen",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 26
+      "count": 25
     },
     {
       "id": "midtvestjylland",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 22
+      "count": 23
     },
     {
       "id": "ostjylland",
@@ -157,7 +157,7 @@
       "short": "Østjylland",
       "handle": "OjylPoliti",
       "default_on": false,
-      "count": 17
+      "count": 18
     },
     {
       "id": "nordjylland",
@@ -178,24 +178,24 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 265,
-    "with_coordinates": 214,
+    "incidents": 267,
+    "with_coordinates": 216,
     "without_coordinates": 51,
     "by_type": {
       "brand": 32,
       "redning": 4,
       "faerdsel": 78,
-      "andet": 85,
+      "andet": 87,
       "politi": 66
     },
     "by_category": {
       "brand": 20,
       "trafik": 31,
-      "strom": 5,
+      "strom": 7,
       "politi": 181,
       "vejr": 28
     },
-    "elapsed_seconds": 11.2
+    "elapsed_seconds": 12.3
   },
   "sources_status": {
     "politiupdate": {
@@ -218,7 +218,7 @@
     },
     "elnet": {
       "ok": true,
-      "count": 5,
+      "count": 7,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -261,6 +261,62 @@
     }
   ],
   "incidents": [
+    {
+      "id": "odin-d1ff12183adc6d1a",
+      "category": "brand",
+      "type": "brand",
+      "title": "Bygn.brand-Lejlighed – Frederiksberg",
+      "text": "Beredskab: Hovedstadens Beredskab. Station: Frederiksberg. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Bygn.brand-Lejlighed.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-05T22:42:41Z",
+      "updated_at": "2026-12-05T22:42:41Z",
+      "lat": 55.679956,
+      "lon": 12.529901,
+      "location_text": "Frederiksberg (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Frederiksberg",
+      "beredskab": "Hovedstadens Beredskab",
+      "first_message": "Bygn.brand-Lejlighed",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
+    {
+      "id": "odin-9370c1cee053eb01",
+      "category": "brand",
+      "type": "brand",
+      "title": "Bygn.brand-Villa/Rækkehus – Hornsyld",
+      "text": "Beredskab: Sydøstjyllands Brandvæsen. Station: Hornsyld. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Bygn.brand-Villa/Rækkehus.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-05T22:34:55Z",
+      "updated_at": "2026-12-05T22:34:55Z",
+      "lat": 55.754904,
+      "lon": 9.850157,
+      "location_text": "Hornsyld (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "sydostjylland",
+      "district_name": "Sydøstjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Hornsyld",
+      "beredskab": "Sydøstjyllands Brandvæsen",
+      "first_message": "Bygn.brand-Villa/Rækkehus",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
     {
       "id": "odin-e960039e20f0558a",
       "category": "brand",
@@ -372,6 +428,66 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
+    },
+    {
+      "id": "gpd-195457",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud i Trige",
+      "text": "8 kunder berørt. Elselskab: KONSTANT Net A/S. Type: Uvarslet. Der er i øjeblikket strømafbrydelse i Trige: Bærmosehøjen, Bærmosehøjen, Bærmosehøjen, Bærmosehøjen, Bærmosehøjen, Bærmosehøjen, Bærmosehøjen, Bærmosehøjen Vi arbejder på at lokalisere og udbedre fejlen og forventer normal forsyning kl. 23:50",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-12-05T22:10:00Z",
+      "updated_at": "2026-12-05T21:15:15Z",
+      "lat": 56.255716,
+      "lon": 10.139543,
+      "location_text": "Trige",
+      "geometry": "circle",
+      "radius_m": 100,
+      "approximate": true,
+      "district": "ostjylland",
+      "district_name": "Østjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "customers": 8,
+      "utility": "KONSTANT Net A/S",
+      "utility_phone": "(+45) 70 11 45 09",
+      "utility_web": "www.konstant.dk",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-12-05T23:40:00",
+      "ongoing": true
+    },
+    {
+      "id": "gpd-195456",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud i Silkeborg",
+      "text": "19 kunder berørt. Elselskab: Elnetselskabet N1. Type: Uvarslet. Vi er på vej for at lokalisere fejlen. ID 470",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-12-05T22:10:00Z",
+      "updated_at": "2026-12-05T21:15:03Z",
+      "lat": 56.189394,
+      "lon": 9.534249,
+      "location_text": "Silkeborg",
+      "geometry": "circle",
+      "radius_m": 100,
+      "approximate": true,
+      "district": "midtvestjylland",
+      "district_name": "Midt- og Vestjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "customers": 19,
+      "utility": "Elnetselskabet N1",
+      "utility_phone": "(+45) 70 23 00 43",
+      "utility_web": "www.n1.dk",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-12-06T01:10:00",
+      "ongoing": true
     },
     {
       "id": "odin-0647e82b0e9bc7f2",
@@ -910,34 +1026,6 @@
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
-      "id": "odin-63665c0144ff22f5",
-      "category": "brand",
-      "type": "brand",
-      "title": "Bygn.brand-Villa/Rækkehus – Ejby",
-      "text": "Beredskab: TrekantBrand. Station: Ejby. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Bygn.brand-Villa/Rækkehus.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-05T16:42:58Z",
-      "updated_at": "2026-12-05T16:42:58Z",
-      "lat": 55.432352,
-      "lon": 9.933305,
-      "location_text": "Ejby (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Ejby",
-      "beredskab": "TrekantBrand",
-      "first_message": "Bygn.brand-Villa/Rækkehus",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
       "id": "vd-0dca809b88c4768c",
       "category": "trafik",
       "type": "faerdsel",
@@ -964,34 +1052,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "odin-03de8511dc502bd6",
-      "category": "brand",
-      "type": "brand",
-      "title": "Bygn.brand-Lejlighed – Kolding",
-      "text": "Beredskab: TrekantBrand. Station: Kolding. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Bygn.brand-Lejlighed.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-05T16:34:25Z",
-      "updated_at": "2026-12-05T16:34:25Z",
-      "lat": 55.469977,
-      "lon": 9.483551,
-      "location_text": "Kolding (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Kolding",
-      "beredskab": "TrekantBrand",
-      "first_message": "Bygn.brand-Lejlighed",
-      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "vd-603a4e4686cd1f7c",

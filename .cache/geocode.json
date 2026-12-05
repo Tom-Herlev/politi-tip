@@ -4781,5 +4781,12 @@
     "label": "Aabybro Centret 1, 9440 Aabybro",
     "source": "adressevaelger",
     "query": "Aabybro brandstation"
+  },
+  "25c6ec2f374de7f1a89864ad115d9f1470d7e284": {
+    "lat": 55.754904,
+    "lon": 9.850157,
+    "label": "Station Hornsyld, Søndergade, Nebsager, Bråskov, Hornsyld, Hedensted Kommune, Region Midtjylland, 8783, Danmark",
+    "source": "nominatim",
+    "query": "Hornsyld brandstation"
   }
 }
