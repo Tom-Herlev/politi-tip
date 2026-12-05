@@ -4749,5 +4749,13 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation St. Greve"
+  },
+  "df36c73ae37104532cebbf4999b991b13bfc60d9": null,
+  "3ca083e25284f0fcec365cbae81343fa05423ebe": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation St. Taastrup"
   }
 }
