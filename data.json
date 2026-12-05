@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T04:37:22Z",
-  "generated_at_copenhagen": "2026-12-05T05:37:22+01:00",
+  "generated_at": "2026-12-05T05:39:32Z",
+  "generated_at_copenhagen": "2026-12-05T06:39:32+01:00",
   "newest_rss": "2026-12-04T19:51:10Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 21
+      "count": 22
     },
     {
       "id": "sydsjaelland",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 16
+      "count": 17
     },
     {
       "id": "ostjylland",
@@ -178,24 +178,24 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 252,
-    "with_coordinates": 203,
+    "incidents": 254,
+    "with_coordinates": 205,
     "without_coordinates": 49,
     "by_type": {
+      "faerdsel": 95,
       "brand": 31,
       "andet": 56,
-      "faerdsel": 93,
       "redning": 5,
       "politi": 67
     },
     "by_category": {
+      "trafik": 48,
       "brand": 20,
       "strom": 4,
-      "trafik": 46,
       "politi": 181,
       "vejr": 1
     },
-    "elapsed_seconds": 11.4
+    "elapsed_seconds": 11.2
   },
   "sources_status": {
     "politiupdate": {
@@ -212,7 +212,7 @@
     },
     "vejdirektoratet": {
       "ok": true,
-      "count": 46,
+      "count": 48,
       "endpoint": "https://storage.googleapis.com/trafikkort-data/geojson/big-screen-events.json",
       "error": null
     },
@@ -261,6 +261,90 @@
     }
   ],
   "incidents": [
+    {
+      "id": "vd-40da8908e7dbc1d7",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Redningsarbejde - E20ø Østjyske Motorvej fra Fredericia mod Skærup mellem <60b> Taulov N og MVX Skærup",
+      "text": "E20ø Østjyske Motorvej fra Fredericia mod Skærup mellem <60b> Taulov N og MVX Skærup\n Redningsarbejde, Havareret køretøj, Spor spærret\n Højre spor er spærret",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-05T05:32:00Z",
+      "updated_at": "2026-12-05T05:32:39Z",
+      "lat": 55.57618,
+      "lon": 9.614535,
+      "location_text": "Redningsarbejde - E20ø Østjyske Motorvej fra Fredericia mod Skærup mellem <60b> Taulov N og MVX Skærup",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "sydostjylland",
+      "district_name": "Sydøstjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "kø",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
+    {
+      "id": "odin-030ac17752f5959d",
+      "category": "brand",
+      "type": "brand",
+      "title": "Bygn.brand-Gård – Holbæk",
+      "text": "Beredskab: Vestsjællands Brandvæsen. Station: Holbæk. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Bygn.brand-Gård.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-05T05:26:26Z",
+      "updated_at": "2026-12-05T05:26:26Z",
+      "lat": 55.704278,
+      "lon": 11.716084,
+      "location_text": "Holbæk (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "midtvestsjaelland",
+      "district_name": "Midt- og Vestsjællands Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Holbæk",
+      "beredskab": "Vestsjællands Brandvæsen",
+      "first_message": "Bygn.brand-Gård",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
+    {
+      "id": "vd-6bdf5bc0e3ee98ae",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Uheld - Rute 13 fra Viborg mod Støvring mellem Binderup og Aars (Roldvej)",
+      "text": "Rute 13 fra Viborg mod Støvring mellem Binderup og Aars (Roldvej)\n Uheld, Spor blokeret, Uheldsstedet er ikke sikret\n Politi og redning er på vej\n Forventes at vare indtil 05. dec. 2026 kl. 06:49.",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-05T04:49:00Z",
+      "updated_at": "2026-12-05T04:49:26Z",
+      "lat": 56.777447,
+      "lon": 9.578518,
+      "location_text": "Uheld - Rute 13 fra Viborg mod Støvring mellem Binderup og Aars (Roldvej)",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "midtvestjylland",
+      "district_name": "Midt- og Vestjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "uheld",
+      "reopening": "05-12-2026 kl. 06:49",
+      "reopening_at": "2026-12-05T05:49:00Z",
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
     {
       "id": "odin-900356cc1350a416",
       "category": "brand",
@@ -516,7 +600,7 @@
       "utility_phone": "(+45) 70 20 58 00",
       "utility_web": "www.radiuselnet.dk",
       "outage_type": "Uvarslet",
-      "expected_back": "2026-12-05T07:00:00",
+      "expected_back": "2026-12-05T09:00:00",
       "ongoing": true
     },
     {
@@ -993,34 +1077,6 @@
       "station": "Gladsaxe",
       "beredskab": "Beredskab Øst",
       "first_message": "Brandalarm",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "odin-0f73875dcdc979c6",
-      "category": "brand",
-      "type": "brand",
-      "title": "Eftersyn – Horsens",
-      "text": "Beredskab: Sydøstjyllands Brandvæsen. Station: Horsens. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Eftersyn.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-04T18:07:25Z",
-      "updated_at": "2026-12-04T18:07:25Z",
-      "lat": 55.852979,
-      "lon": 9.854561,
-      "location_text": "Horsens (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": true,
-      "station": "Horsens",
-      "beredskab": "Sydøstjyllands Brandvæsen",
-      "first_message": "Eftersyn",
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
