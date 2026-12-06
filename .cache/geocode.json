@@ -4795,5 +4795,12 @@
     "label": "Langeskov Centret 1, 5550 Langeskov",
     "source": "adressevaelger",
     "query": "Langeskov brandstation"
+  },
+  "41c466252be5aa0b4842cefb15c88b1908508c44": {
+    "lat": 56.156587,
+    "lon": 10.105647,
+    "label": "Brabrand, Tilst, Aarhus Kommune, Region Midtjylland, 8220, Danmark",
+    "source": "nominatim",
+    "query": "Brabrand"
   }
 }
