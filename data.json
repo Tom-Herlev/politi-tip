@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T01:51:52Z",
-  "generated_at_copenhagen": "2026-12-06T02:51:52+01:00",
+  "generated_at": "2026-12-06T02:46:35Z",
+  "generated_at_copenhagen": "2026-12-06T03:46:35+01:00",
   "newest_rss": "2026-12-05T23:44:17Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -125,7 +125,7 @@
       "short": "Fyn",
       "handle": "FynsPoliti",
       "default_on": false,
-      "count": 22
+      "count": 21
     },
     {
       "id": "sydsonderjylland",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 25
+      "count": 24
     },
     {
       "id": "midtvestjylland",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 24
+      "count": 23
     },
     {
       "id": "ostjylland",
@@ -157,7 +157,7 @@
       "short": "Østjylland",
       "handle": "OjylPoliti",
       "default_on": false,
-      "count": 18
+      "count": 17
     },
     {
       "id": "nordjylland",
@@ -165,7 +165,7 @@
       "short": "Nordjylland",
       "handle": "NjylPoliti",
       "default_on": false,
-      "count": 18
+      "count": 17
     },
     {
       "id": "bornholm",
@@ -178,24 +178,24 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 269,
-    "with_coordinates": 218,
+    "incidents": 264,
+    "with_coordinates": 213,
     "without_coordinates": 51,
     "by_type": {
       "brand": 31,
-      "andet": 88,
+      "andet": 85,
       "politi": 67,
       "redning": 5,
-      "faerdsel": 78
+      "faerdsel": 76
     },
     "by_category": {
       "brand": 20,
-      "strom": 8,
+      "strom": 5,
       "politi": 182,
-      "trafik": 31,
+      "trafik": 29,
       "vejr": 28
     },
-    "elapsed_seconds": 18.4
+    "elapsed_seconds": 9.7
   },
   "sources_status": {
     "politiupdate": {
@@ -212,13 +212,13 @@
     },
     "vejdirektoratet": {
       "ok": true,
-      "count": 31,
+      "count": 29,
       "endpoint": "https://storage.googleapis.com/trafikkort-data/geojson/big-screen-events.json",
       "error": null
     },
     "elnet": {
       "ok": true,
-      "count": 8,
+      "count": 5,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -884,36 +884,6 @@
       "layer": "current-other-traffic-announcements.point"
     },
     {
-      "id": "gpd-195457",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Trige",
-      "text": "8 kunder berørt. Elselskab: KONSTANT Net A/S. Type: Uvarslet. Der er i øjeblikket strømafbrydelse i Trige: Bærmosehøjen, Bærmosehøjen, Bærmosehøjen, Bærmosehøjen, Bærmosehøjen, Bærmosehøjen, Bærmosehøjen, Bærmosehøjen Vi arbejder på at lokalisere og udbedre fejlen og forventer normal forsyning kl. 23:50",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-05T22:10:00Z",
-      "updated_at": "2026-12-05T21:15:15Z",
-      "lat": 56.255716,
-      "lon": 10.139543,
-      "location_text": "Trige",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "ostjylland",
-      "district_name": "Østjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 8,
-      "utility": "KONSTANT Net A/S",
-      "utility_phone": "(+45) 70 11 45 09",
-      "utility_web": "www.konstant.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-05T23:40:00",
-      "ongoing": true
-    },
-    {
       "id": "odin-0647e82b0e9bc7f2",
       "category": "brand",
       "type": "brand",
@@ -1052,36 +1022,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "gpd-195454",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Hjørring",
-      "text": "32 kunder berørt. Elselskab: Nord Energi Net A/S. Type: Uvarslet. Driftsforstyrrelse",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-05T18:50:00Z",
-      "updated_at": "2026-12-05T18:30:13Z",
-      "lat": 57.447415,
-      "lon": 10.005881,
-      "location_text": "Hjørring",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "nordjylland",
-      "district_name": "Nordjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 32,
-      "utility": "Nord Energi Net A/S",
-      "utility_phone": "(+45) 99 24 56 56",
-      "utility_web": "www.nordenerginet.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-05T23:00:00",
-      "ongoing": true
     },
     {
       "id": "vd-bb96813e7111c2fc",
@@ -1938,36 +1878,6 @@
       "layer": "current-other-traffic-announcements.point"
     },
     {
-      "id": "gpd-195445",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Vejle",
-      "text": "5 kunder berørt. Elselskab: TREFOR El-net A/S. Type: Uvarslet. Strømafbrydelse 05/12/2026 09:19 Der er en uventet strømafbrydelse på elnettet Vi forventer, at der er strøm igen kl. 11:00 De berørte område er: Vejle: Karensdalvej, Jerlevvej, Jerlevvej, Jerlevvej, Karensdalvej AO 651672",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-05T08:10:00Z",
-      "updated_at": "2026-12-05T07:19:48Z",
-      "lat": 55.689027,
-      "lon": 9.44289,
-      "location_text": "Vejle",
-      "geometry": "circle",
-      "radius_m": 152.0,
-      "approximate": true,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 5,
-      "utility": "TREFOR El-net A/S",
-      "utility_phone": "(+45) 79 33 34 35",
-      "utility_web": "trefor.dk/elnet",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-05T11:00:00",
-      "ongoing": true
-    },
-    {
       "id": "vd-f02773f207c6843f",
       "category": "trafik",
       "type": "faerdsel",
@@ -2104,62 +2014,6 @@
       "subtype": "uheld",
       "reopening": "05-12-2026 kl. 06:49",
       "reopening_at": "2026-12-05T05:49:00Z",
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "vd-bb22e91436d9151c",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Redningsarbejde - E20 Fynske Motorvej fra Odense mod Middelfart mellem <52> Odense SV og <53> Odense V",
-      "text": "E20 Fynske Motorvej fra Odense mod Middelfart mellem <52> Odense SV og <53> Odense V\n Redningsarbejde, Oprydningsarbejde, Spor spærret\n Højre spor spærret, \nVejhjælp er på stedet",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-05T02:15:00Z",
-      "updated_at": "2026-12-05T02:15:27Z",
-      "lat": 55.3689,
-      "lon": 10.308672,
-      "location_text": "Redningsarbejde - E20 Fynske Motorvej fra Odense mod Middelfart mellem <52> Odense SV og <53> Odense V",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "fyn",
-      "district_name": "Fyns Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "spærring",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "vd-8edbbde040b30ea6",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Uheld - Rute 26 mellem Viborg S og Viborg V",
-      "text": "Rute 26 mellem Viborg S og Viborg V\n Uheld, Uheldsstedet er ikke sikret\n Politi og redning er på vej \n Forventes at vare indtil 05. dec. 2026 kl. 02:16.",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-05T00:16:00Z",
-      "updated_at": "2026-12-05T00:16:14Z",
-      "lat": 56.44179,
-      "lon": 9.374976,
-      "location_text": "Uheld - Rute 26 mellem Viborg S og Viborg V",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "midtvestjylland",
-      "district_name": "Midt- og Vestjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "uheld",
-      "reopening": "05-12-2026 kl. 02:16",
-      "reopening_at": "2026-12-05T01:16:00Z",
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
     },
