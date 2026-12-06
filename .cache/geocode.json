@@ -4832,5 +4832,12 @@
     "label": "Toftlund frivillige Brandværn, Løkken, Toftlund, Tønder Kommune, Region Syddanmark, 6520, Danmark",
     "source": "nominatim",
     "query": "Toftlund brandstation"
+  },
+  "61319f8433cad804b7c43aae42c05e89dc5b290d": {
+    "lat": 54.997484,
+    "lon": 9.583333,
+    "label": "Bovrup brandstation, Bytoften, Bovrup, Aabenraa Kommune, Region Syddanmark, Danmark",
+    "source": "nominatim",
+    "query": "Bovrup brandstation"
   }
 }

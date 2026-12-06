@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T17:38:39Z",
-  "generated_at_copenhagen": "2026-12-06T18:38:39+01:00",
+  "generated_at": "2026-12-06T18:26:42Z",
+  "generated_at_copenhagen": "2026-12-06T19:26:42+01:00",
   "newest_rss": "2026-12-06T14:44:00Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 26
+      "count": 25
     },
     {
       "id": "vestegnen",
@@ -133,7 +133,7 @@
       "short": "Syd- og Sønderjylland",
       "handle": "SjylPoliti",
       "default_on": false,
-      "count": 21
+      "count": 22
     },
     {
       "id": "sydostjylland",
@@ -195,7 +195,7 @@
       "strom": 2,
       "vejr": 28
     },
-    "elapsed_seconds": 13.1
+    "elapsed_seconds": 14.8
   },
   "sources_status": {
     "politiupdate": {
@@ -261,6 +261,34 @@
     }
   ],
   "incidents": [
+    {
+      "id": "odin-07dd6cbf5dd7a973",
+      "category": "brand",
+      "type": "brand",
+      "title": "Skorst.brand-Hårdt tag – Bovrup",
+      "text": "Beredskab: Brand & Redning Sønderjylland. Station: Bovrup. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Skorst.brand-Hårdt tag.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-06T17:49:46Z",
+      "updated_at": "2026-12-06T17:49:46Z",
+      "lat": 54.997484,
+      "lon": 9.583333,
+      "location_text": "Bovrup (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "sydsonderjylland",
+      "district_name": "Syd- og Sønderjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Bovrup",
+      "beredskab": "Brand & Redning Sønderjylland",
+      "first_message": "Skorst.brand-Hårdt tag",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
     {
       "id": "odin-38bea337e23bee67",
       "category": "brand",
@@ -1488,34 +1516,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "odin-e97999fb9947de55",
-      "category": "brand",
-      "type": "brand",
-      "title": "Gas-Gaslugt i bygning – Christianshavn",
-      "text": "Beredskab: Hovedstadens Beredskab. Station: Christianshavn. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Gas-Gaslugt i bygning.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-06T08:49:22Z",
-      "updated_at": "2026-12-06T08:49:22Z",
-      "lat": 55.67543,
-      "lon": 12.592625,
-      "location_text": "Christianshavn (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Christianshavn",
-      "beredskab": "Hovedstadens Beredskab",
-      "first_message": "Gas-Gaslugt i bygning",
-      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "vd-9d1b72bce51a4548",
