@@ -4825,5 +4825,12 @@
     "label": "Assensvej, Dyrup, Odense, Odense Kommune, Region Syddanmark, 5250, Danmark",
     "source": "nominatim",
     "query": "Assensvej"
+  },
+  "23ff3eb136c1ccb9a92558221dd75360c954d767": {
+    "lat": 55.188225,
+    "lon": 9.065789,
+    "label": "Toftlund frivillige Brandværn, Løkken, Toftlund, Tønder Kommune, Region Syddanmark, 6520, Danmark",
+    "source": "nominatim",
+    "query": "Toftlund brandstation"
   }
 }
