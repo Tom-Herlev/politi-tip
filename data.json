@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T11:13:15Z",
-  "generated_at_copenhagen": "2026-12-06T12:13:15+01:00",
+  "generated_at": "2026-12-06T12:07:14Z",
+  "generated_at_copenhagen": "2026-12-06T13:07:14+01:00",
   "newest_rss": "2026-12-06T10:43:15Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 28
+      "count": 27
     },
     {
       "id": "vestegnen",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 28
+      "count": 27
     },
     {
       "id": "sydsjaelland",
@@ -117,7 +117,7 @@
       "short": "Sydsjælland og Lolland-Falster",
       "handle": "SSJ_LFPoliti",
       "default_on": false,
-      "count": 20
+      "count": 19
     },
     {
       "id": "fyn",
@@ -125,7 +125,7 @@
       "short": "Fyn",
       "handle": "FynsPoliti",
       "default_on": false,
-      "count": 22
+      "count": 21
     },
     {
       "id": "sydsonderjylland",
@@ -133,7 +133,7 @@
       "short": "Syd- og Sønderjylland",
       "handle": "SjylPoliti",
       "default_on": false,
-      "count": 18
+      "count": 19
     },
     {
       "id": "sydostjylland",
@@ -165,7 +165,7 @@
       "short": "Nordjylland",
       "handle": "NjylPoliti",
       "default_on": false,
-      "count": 16
+      "count": 17
     },
     {
       "id": "bornholm",
@@ -178,32 +178,31 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 260,
-    "with_coordinates": 209,
-    "without_coordinates": 51,
+    "incidents": 257,
+    "with_coordinates": 207,
+    "without_coordinates": 50,
     "by_type": {
-      "redning": 5,
-      "faerdsel": 72,
-      "brand": 32,
-      "andet": 84,
-      "politi": 67
+      "brand": 33,
+      "faerdsel": 71,
+      "andet": 83,
+      "politi": 67,
+      "redning": 3
     },
     "by_category": {
-      "helikopter": 1,
-      "trafik": 25,
       "brand": 20,
+      "trafik": 24,
       "politi": 182,
-      "strom": 4,
+      "strom": 3,
       "vejr": 28
     },
-    "elapsed_seconds": 12.3
+    "elapsed_seconds": 10.8
   },
   "sources_status": {
     "politiupdate": {
       "ok": true,
       "count": 182,
       "endpoint": "https://via.ritzau.dk/rss/short-messages/latest?publisherId={id}",
-      "reused": false
+      "reused": true
     },
     "odin": {
       "ok": true,
@@ -213,13 +212,13 @@
     },
     "vejdirektoratet": {
       "ok": true,
-      "count": 25,
+      "count": 24,
       "endpoint": "https://storage.googleapis.com/trafikkort-data/geojson/big-screen-events.json",
       "error": null
     },
     "elnet": {
       "ok": true,
-      "count": 4,
+      "count": 3,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -232,26 +231,13 @@
     },
     "adsb": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "endpoint": "https://api.adsb.lol/v2/lat/56.0/lon/10.0/dist/250",
       "error": null,
       "cors": false
     }
   },
-  "hems": [
-    {
-      "registration": "LN-OTS",
-      "callsign": "DOC03",
-      "lat": 55.384323,
-      "lon": 10.365197,
-      "track": 276.01,
-      "altitude_ft": -500,
-      "speed_kt": 19.1,
-      "airborne": true,
-      "type": "EC45",
-      "updated_at": "2026-12-06T11:13:15Z"
-    }
-  ],
+  "hems": [],
   "hems_bases": [
     {
       "name": "Skive",
@@ -276,36 +262,32 @@
   ],
   "incidents": [
     {
-      "id": "hems-LN-OTS",
-      "category": "helikopter",
-      "type": "redning",
-      "title": "Akutlægehelikopter LN-OTS (DOC03)",
-      "text": "I luften. Type: EC45. Højde: -500 ft. Fart: 19.1 kt. Kurs: 276.01°.",
-      "source": "adsb",
-      "source_label": "adsb.lol",
-      "source_url": "https://adsb.lol/",
-      "url": "https://adsb.lol/",
-      "published_at": "2026-12-06T11:13:15Z",
-      "updated_at": "2026-12-06T11:13:15Z",
-      "lat": 55.384323,
-      "lon": 10.365197,
-      "location_text": "Live position",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "fyn",
-      "district_name": "Fyns Politi",
+      "id": "odin-237e19947b6267e1",
+      "category": "brand",
+      "type": "brand",
+      "title": "ISL-Forespørgsel – Skive",
+      "text": "Beredskab: Nordvestjyllands Brandvæsen. Station: Skive. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: ISL-Forespørgsel.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-06T11:34:30Z",
+      "updated_at": "2026-12-06T11:34:30Z",
+      "lat": 57.453305,
+      "lon": 10.51413,
+      "location_text": "Skive (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "nordjylland",
+      "district_name": "Nordjyllands Politi",
       "official": true,
       "nationwide": false,
-      "registration": "LN-OTS",
-      "callsign": "DOC03",
-      "aircraft_type": "EC45",
-      "track": 276.01,
-      "altitude_ft": -500,
-      "speed_kt": 19.1,
-      "airborne": true,
-      "hex": "478cc8",
-      "ongoing": true
+      "routine": true,
+      "station": "Skive",
+      "beredskab": "Nordvestjyllands Brandvæsen",
+      "first_message": "ISL-Forespørgsel",
+      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "vd-c07d0e57f34b8c3e",
@@ -334,6 +316,34 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
+    },
+    {
+      "id": "odin-d85b9a5732159082",
+      "category": "brand",
+      "type": "brand",
+      "title": "Bygn.brand-Villa/Rækkehus – Esbjerg",
+      "text": "Beredskab: Sydvestjysk Brandvæsen. Station: Esbjerg. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Bygn.brand-Villa/Rækkehus.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-06T10:55:25Z",
+      "updated_at": "2026-12-06T10:55:25Z",
+      "lat": 55.486298,
+      "lon": 8.465046,
+      "location_text": "Esbjerg (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "sydsonderjylland",
+      "district_name": "Syd- og Sønderjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Esbjerg",
+      "beredskab": "Sydvestjysk Brandvæsen",
+      "first_message": "Bygn.brand-Villa/Rækkehus",
+      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "vd-6cd1015389133aba",
@@ -444,36 +454,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "gpd-195472",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Solrød Strand",
-      "text": "80 kunder berørt. Elselskab: Cerius A/S. Type: Uvarslet. Årsag endnu ukendt",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-06T06:00:00Z",
-      "updated_at": "2026-12-06T10:08:48Z",
-      "lat": 55.531036,
-      "lon": 12.22106,
-      "location_text": "Solrød Strand",
-      "geometry": "circle",
-      "radius_m": 500.0,
-      "approximate": true,
-      "district": "midtvestsjaelland",
-      "district_name": "Midt- og Vestsjællands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 80,
-      "utility": "Cerius A/S",
-      "utility_phone": "(+45) 70 29 20 24",
-      "utility_web": "www.cerius.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-06T13:30:00",
-      "ongoing": true
     },
     {
       "id": "vd-253121898d14735e",
@@ -1264,62 +1244,6 @@
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
-      "id": "odin-e4a36f4f44c058da",
-      "category": "brand",
-      "type": "redning",
-      "title": "Min. forurening-v/FUH",
-      "text": "Beredskab: Beredskab 4K. Første melding: Min. forurening-v/FUH.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-05T23:10:08Z",
-      "updated_at": "2026-12-05T23:10:08Z",
-      "lat": null,
-      "lon": null,
-      "location_text": "Beredskab 4K",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": true,
-      "district": null,
-      "district_name": null,
-      "official": true,
-      "nationwide": true,
-      "routine": false,
-      "station": "",
-      "beredskab": "Beredskab 4K",
-      "first_message": "Min. forurening-v/FUH",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "odin-0ff67d0df17469a2",
-      "category": "brand",
-      "type": "brand",
-      "title": "Brandalarm – Østerbro",
-      "text": "Beredskab: Hovedstadens Beredskab. Station: Østerbro. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Brandalarm.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-05T22:56:02Z",
-      "updated_at": "2026-12-05T22:56:02Z",
-      "lat": 55.70155,
-      "lon": 12.590904,
-      "location_text": "Østerbro (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Østerbro",
-      "beredskab": "Hovedstadens Beredskab",
-      "first_message": "Brandalarm",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
       "id": "vd-52982c4813f4e110",
       "category": "trafik",
       "type": "faerdsel",
@@ -1708,34 +1632,6 @@
       "subtype": "uheld",
       "reopening": null,
       "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "vd-07d06588b9450dc7",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Advarsel - E47 Sydmotorvejen fra Rødby mod Sakskøbing mellem Lysmose og <47> Våbensted",
-      "text": "E47 Sydmotorvejen fra Rødby mod Sakskøbing mellem Lysmose og <47> Våbensted\n Havareret køretøj, Spor spærret\n Højre spor, \nVejhjælp er på stedet\n Forventes at vare indtil 05. dec. 2026 kl. 12:45.",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-05T11:05:00Z",
-      "updated_at": "2026-12-05T11:37:39Z",
-      "lat": 54.78377,
-      "lon": 11.500517,
-      "location_text": "Advarsel - E47 Sydmotorvejen fra Rødby mod Sakskøbing mellem Lysmose og <47> Våbensted",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "sydsjaelland",
-      "district_name": "Sydsjællands og Lolland-Falsters Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "kø",
-      "reopening": "05-12-2026 kl. 12:45",
-      "reopening_at": "2026-12-05T11:45:00Z",
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
     },
