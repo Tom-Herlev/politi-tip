@@ -4816,5 +4816,14 @@
     "label": "Station Rønde, Bækkelundsvej, Følle, Rønde, Syddjurs Kommune, Region Midtjylland, 8410, Danmark",
     "source": "nominatim",
     "query": "Rønde brandstation"
+  },
+  "1133eb5239ab57fe1da8b1fc6d364bff419c4b60": null,
+  "6ca9589bbc63eb7a6f2b2ca927198217694bdf96": null,
+  "20fd0ddb90f10b0ab78e49eabdc388dffcd91667": {
+    "lat": 55.353886,
+    "lon": 10.336732,
+    "label": "Assensvej, Dyrup, Odense, Odense Kommune, Region Syddanmark, 5250, Danmark",
+    "source": "nominatim",
+    "query": "Assensvej"
   }
 }
