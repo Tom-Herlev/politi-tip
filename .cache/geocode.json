@@ -4809,5 +4809,12 @@
     "label": "Helsingevej 1, 2830 Virum",
     "source": "adressevaelger",
     "query": "Helsinge brandstation"
+  },
+  "ebdba8a58f2b8ffe752e69c9b6c8ccdd7ea25ee7": {
+    "lat": 56.302901,
+    "lon": 10.463821,
+    "label": "Station Rønde, Bækkelundsvej, Følle, Rønde, Syddjurs Kommune, Region Midtjylland, 8410, Danmark",
+    "source": "nominatim",
+    "query": "Rønde brandstation"
   }
 }
