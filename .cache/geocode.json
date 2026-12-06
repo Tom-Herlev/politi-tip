@@ -4802,5 +4802,12 @@
     "label": "Brabrand, Tilst, Aarhus Kommune, Region Midtjylland, 8220, Danmark",
     "source": "nominatim",
     "query": "Brabrand"
+  },
+  "7276fcd34e2a6655b8ec54521c41267c8d5e0e24": {
+    "lat": 55.797536,
+    "lon": 12.453918,
+    "label": "Helsingevej 1, 2830 Virum",
+    "source": "adressevaelger",
+    "query": "Helsinge brandstation"
   }
 }
