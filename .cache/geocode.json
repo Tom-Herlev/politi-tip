@@ -4839,5 +4839,12 @@
     "label": "Bovrup brandstation, Bytoften, Bovrup, Aabenraa Kommune, Region Syddanmark, Danmark",
     "source": "nominatim",
     "query": "Bovrup brandstation"
+  },
+  "a1212e35e86ed4f70d872236b2f4c7676bfd1078": {
+    "lat": 54.913822,
+    "lon": 9.898095,
+    "label": "Hørup Frivillige Brandværn, Hørup Bygade, Tangmose, Hørup, Høruphav, Sønderborg Kommune, Region Syddanmark, 6470, Danmark",
+    "source": "nominatim",
+    "query": "Hørup brandstation"
   }
 }
