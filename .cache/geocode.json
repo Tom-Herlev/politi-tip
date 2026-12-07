@@ -4846,5 +4846,21 @@
     "label": "Hørup Frivillige Brandværn, Hørup Bygade, Tangmose, Hørup, Høruphav, Sønderborg Kommune, Region Syddanmark, 6470, Danmark",
     "source": "nominatim",
     "query": "Hørup brandstation"
+  },
+  "d85f67a5855e7af61940e33efd39f8507b790507": null,
+  "0a86d93d4df4326caaed79e76329867a45b5a9a4": null,
+  "022b4d2a3ab12b52fb12a7ceed7990c9866b0d55": {
+    "lat": 55.312948,
+    "lon": 8.793061,
+    "label": "Toftlundvej 1, 6760 Ribe",
+    "source": "adressevaelger",
+    "query": "Toftlund"
+  },
+  "5711096705b5336415a535b2ae95aad032283d27": {
+    "lat": 57.0468,
+    "lon": 9.932069,
+    "label": "Kjellerups Torv 1, 9000 Aalborg",
+    "source": "adressevaelger",
+    "query": "Kjellerup brandstation"
   }
 }
