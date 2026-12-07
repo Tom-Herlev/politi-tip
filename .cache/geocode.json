@@ -4921,5 +4921,13 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation Ringkøbing/Lem"
+  },
+  "4485f5b90a23236f97254317b34b53332a0cca84": null,
+  "64a5b348230af511154948d2c57bcabf20dbae24": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Rudkøbing/Lohals"
   }
 }
