@@ -4929,5 +4929,12 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation Rudkøbing/Lohals"
+  },
+  "f16bf62fa25d80b0b8e7401527b6d1dbed39f4e1": {
+    "lat": 55.321639,
+    "lon": 11.909644,
+    "label": "Videbæksvej 1, Teestrup, 4690 Haslev",
+    "source": "adressevaelger",
+    "query": "Videbæk brandstation"
   }
 }
