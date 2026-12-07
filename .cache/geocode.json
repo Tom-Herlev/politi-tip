@@ -4862,5 +4862,21 @@
     "label": "Kjellerups Torv 1, 9000 Aalborg",
     "source": "adressevaelger",
     "query": "Kjellerup brandstation"
+  },
+  "38106253071f22462e7dcaa49444f6988ea5318b": null,
+  "a7d14e99229dd5279232cfb6e30e3557955a20e0": null,
+  "f38fdefa99c6f1b510637b6c395ce09c102b5df6": {
+    "lat": 55.82747,
+    "lon": 12.074629,
+    "label": "Vangedevej 1, 3600 Frederikssund",
+    "source": "adressevaelger",
+    "query": "Vangedevej"
+  },
+  "89a521c51262bf5938ef11bf624cadf35a9688cb": {
+    "lat": 55.429756,
+    "lon": 10.411623,
+    "label": "Fynsværket, Skibhusene, Odense, Odense Kommune, Region Syddanmark, Danmark",
+    "source": "nominatim",
+    "query": "Fyns"
   }
 }
