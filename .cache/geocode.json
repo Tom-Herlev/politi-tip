@@ -4878,5 +4878,12 @@
     "label": "Fynsværket, Skibhusene, Odense, Odense Kommune, Region Syddanmark, Danmark",
     "source": "nominatim",
     "query": "Fyns"
+  },
+  "76491bf52b13d070d57e0f02b77e4949ab10b60b": {
+    "lat": 55.679629,
+    "lon": 12.591298,
+    "label": "Nyhavnsbroen, Gammelholm, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1051, Danmark",
+    "source": "nominatim",
+    "query": "Nyhavnsbroen København"
   }
 }
