@@ -4936,5 +4936,12 @@
     "label": "Videbæksvej 1, Teestrup, 4690 Haslev",
     "source": "adressevaelger",
     "query": "Videbæk brandstation"
+  },
+  "1e936f2a3e297a1e831aff22052e1a8efbdb0502": {
+    "lat": 55.850072,
+    "lon": 12.424683,
+    "label": "Nordsjællands Brandvæsen Birkerød, Lindehøjvej, Kajerød, Birkerød, Rudersdal Kommune, Region Hovedstaden, 3460, Danmark",
+    "source": "nominatim",
+    "query": "Birkerød brandstation"
   }
 }
