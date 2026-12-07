@@ -4885,5 +4885,26 @@
     "label": "Nyhavnsbroen, Gammelholm, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1051, Danmark",
     "source": "nominatim",
     "query": "Nyhavnsbroen København"
+  },
+  "6e75def05463810b9f47bfbf7ae5a463749456ec": {
+    "lat": 55.666033,
+    "lon": 12.552312,
+    "label": "Vesterbro, København, Københavns Kommune, Region Hovedstaden, 1721, Danmark",
+    "source": "nominatim",
+    "query": "Vesterbro"
+  },
+  "5be29010b5636ebcf5bc86b227829947e56f664b": {
+    "lat": 55.848683,
+    "lon": 12.388674,
+    "label": "Kattehalevej 1, 3460 Birkerød",
+    "source": "adressevaelger",
+    "query": "Kate er fundet i god behold i København Allerød"
+  },
+  "7043f9e1a636c1ed49080a6f4ffc247ca97e8b6e": {
+    "lat": 56.25761,
+    "lon": 9.859099,
+    "label": "Station Hammel, Ny Tilemannsvej, Hammel, Favrskov Kommune, Region Midtjylland, 8450, Danmark",
+    "source": "nominatim",
+    "query": "Hammel brandstation"
   }
 }
