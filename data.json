@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T23:13:14Z",
-  "generated_at_copenhagen": "2026-12-07T00:13:14+01:00",
+  "generated_at": "2026-12-07T00:03:30Z",
+  "generated_at_copenhagen": "2026-12-07T01:03:30+01:00",
   "newest_rss": "2026-12-06T14:44:00Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 27
+      "count": 28
     },
     {
       "id": "sydsjaelland",
@@ -117,7 +117,7 @@
       "short": "Sydsjælland og Lolland-Falster",
       "handle": "SSJ_LFPoliti",
       "default_on": false,
-      "count": 21
+      "count": 20
     },
     {
       "id": "fyn",
@@ -133,7 +133,7 @@
       "short": "Syd- og Sønderjylland",
       "handle": "SjylPoliti",
       "default_on": false,
-      "count": 22
+      "count": 23
     },
     {
       "id": "sydostjylland",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 22
+      "count": 21
     },
     {
       "id": "ostjylland",
@@ -157,7 +157,7 @@
       "short": "Østjylland",
       "handle": "OjylPoliti",
       "default_on": false,
-      "count": 23
+      "count": 22
     },
     {
       "id": "nordjylland",
@@ -178,24 +178,24 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 271,
-    "with_coordinates": 222,
+    "incidents": 270,
+    "with_coordinates": 221,
     "without_coordinates": 49,
     "by_type": {
-      "faerdsel": 84,
       "brand": 32,
-      "andet": 85,
+      "faerdsel": 84,
+      "andet": 84,
       "redning": 4,
       "politi": 66
     },
     "by_category": {
-      "trafik": 36,
       "brand": 20,
-      "strom": 5,
+      "trafik": 36,
+      "strom": 4,
       "politi": 182,
       "vejr": 28
     },
-    "elapsed_seconds": 14.1
+    "elapsed_seconds": 10.5
   },
   "sources_status": {
     "politiupdate": {
@@ -218,7 +218,7 @@
     },
     "elnet": {
       "ok": true,
-      "count": 5,
+      "count": 4,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -262,6 +262,34 @@
   ],
   "incidents": [
     {
+      "id": "odin-1208ad872db21e18",
+      "category": "brand",
+      "type": "brand",
+      "title": "Bygn.brand-Villa/Rækkehus – Ribe",
+      "text": "Beredskab: Sydvestjysk Brandvæsen. Station: Ribe. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Bygn.brand-Villa/Rækkehus.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-06T23:26:22Z",
+      "updated_at": "2026-12-06T23:26:22Z",
+      "lat": 55.328342,
+      "lon": 8.769847,
+      "location_text": "Ribe (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "sydsonderjylland",
+      "district_name": "Syd- og Sønderjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Ribe",
+      "beredskab": "Sydvestjysk Brandvæsen",
+      "first_message": "Bygn.brand-Villa/Rækkehus",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
+    {
       "id": "vd-32ed514952715881",
       "category": "trafik",
       "type": "faerdsel",
@@ -288,6 +316,34 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
+    },
+    {
+      "id": "odin-9170a65b02a6d037",
+      "category": "brand",
+      "type": "brand",
+      "title": "Eftersyn – Fuglebjerg",
+      "text": "Beredskab: Midt- og Sydsjællands Brand & Redning. Station: Fuglebjerg. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Eftersyn.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-06T22:56:55Z",
+      "updated_at": "2026-12-06T22:56:55Z",
+      "lat": 55.318991,
+      "lon": 11.55606,
+      "location_text": "Fuglebjerg (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "midtvestsjaelland",
+      "district_name": "Midt- og Vestsjællands Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": true,
+      "station": "Fuglebjerg",
+      "beredskab": "Midt- og Sydsjællands Brand & Redning",
+      "first_message": "Eftersyn",
+      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "odin-6192e3fafbcd469b",
@@ -1138,62 +1194,6 @@
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
-      "id": "odin-3fd6408aa30d3bdc",
-      "category": "brand",
-      "type": "brand",
-      "title": "Bygn.brand-Udhus/skur o.lign., fritlig. – Aarhus Syd",
-      "text": "Beredskab: Østjyllands Brandvæsen. Station: Aarhus Syd. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Bygn.brand-Udhus/skur o.lign., fritlig..",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-06T16:32:35Z",
-      "updated_at": "2026-12-06T16:32:35Z",
-      "lat": 56.108325,
-      "lon": 10.153385,
-      "location_text": "Aarhus Syd (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "ostjylland",
-      "district_name": "Østjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Aarhus Syd",
-      "beredskab": "Østjyllands Brandvæsen",
-      "first_message": "Bygn.brand-Udhus/skur o.lign., fritlig.",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "odin-de1f5c8f853485c1",
-      "category": "brand",
-      "type": "brand",
-      "title": "ISL-Forespørgsel – Vordingborg",
-      "text": "Beredskab: Midt- og Sydsjællands Brand & Redning. Station: Vordingborg. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: ISL-Forespørgsel.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-06T16:27:11Z",
-      "updated_at": "2026-12-06T16:27:11Z",
-      "lat": 55.013171,
-      "lon": 11.918549,
-      "location_text": "Vordingborg (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "sydsjaelland",
-      "district_name": "Sydsjællands og Lolland-Falsters Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": true,
-      "station": "Vordingborg",
-      "beredskab": "Midt- og Sydsjællands Brand & Redning",
-      "first_message": "ISL-Forespørgsel",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
       "id": "vd-c98a6b73db0858ca",
       "category": "trafik",
       "type": "faerdsel",
@@ -2000,36 +2000,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "gpd-195464",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Holstebro",
-      "text": "22 kunder berørt. Elselskab: NOE Net A/S. Type: Uvarslet. Vi beklager ulejligheden. Venlig hilsen NOE NET A/S",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-06T05:30:00Z",
-      "updated_at": "2026-12-06T04:31:56Z",
-      "lat": 56.335488,
-      "lon": 8.653609,
-      "location_text": "Holstebro",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "midtvestjylland",
-      "district_name": "Midt- og Vestjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 22,
-      "utility": "NOE Net A/S",
-      "utility_phone": "(+45) 96 11 10 00",
-      "utility_web": "www.noe.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-06T08:30:00",
-      "ongoing": true
     },
     {
       "id": "pu-15332341",
