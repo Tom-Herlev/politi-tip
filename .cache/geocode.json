@@ -4913,5 +4913,13 @@
     "label": "Birkerød, Rudersdal Kommune, Region Hovedstaden, 3460, Danmark",
     "source": "nominatim",
     "query": "Birkerød"
+  },
+  "04a304c877728ff665d03b3197dbb2c934376c49": null,
+  "0e31b37a870ef17017a2c0138b3e778833ed9d48": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Ringkøbing/Lem"
   }
 }
