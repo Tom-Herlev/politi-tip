@@ -4906,5 +4906,12 @@
     "label": "Station Hammel, Ny Tilemannsvej, Hammel, Favrskov Kommune, Region Midtjylland, 8450, Danmark",
     "source": "nominatim",
     "query": "Hammel brandstation"
+  },
+  "f9672d3b1848711297689d280cb97b406a96ac89": {
+    "lat": 55.840337,
+    "lon": 12.42878,
+    "label": "Birkerød, Rudersdal Kommune, Region Hovedstaden, 3460, Danmark",
+    "source": "nominatim",
+    "query": "Birkerød"
   }
 }
