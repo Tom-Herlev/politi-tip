@@ -4943,5 +4943,12 @@
     "label": "Nordsjællands Brandvæsen Birkerød, Lindehøjvej, Kajerød, Birkerød, Rudersdal Kommune, Region Hovedstaden, 3460, Danmark",
     "source": "nominatim",
     "query": "Birkerød brandstation"
+  },
+  "171c4f0a8429292c921d6e65289205cb58659f73": {
+    "lat": 56.244389,
+    "lon": 9.891202,
+    "label": "Nygårdsvej 1, Voldby, 8450 Hammel",
+    "source": "adressevaelger",
+    "query": "Nygårdsvej Højbjerg"
   }
 }
