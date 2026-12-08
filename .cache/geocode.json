@@ -4950,5 +4950,13 @@
     "label": "Nygårdsvej 1, Voldby, 8450 Hammel",
     "source": "adressevaelger",
     "query": "Nygårdsvej Højbjerg"
+  },
+  "c174a3086480cde045b0addd285a5625a966a817": null,
+  "98d7b282ee21acf427a42b69d87079579db37b9d": {
+    "lat": 55.673721,
+    "lon": 12.553347,
+    "label": "Gammel Kongevej, Frederiksberg, Frederiksberg Kommune, Region Hovedstaden, 1908, Danmark",
+    "source": "nominatim",
+    "query": "Kongevej"
   }
 }
