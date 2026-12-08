@@ -4997,5 +4997,12 @@
     "source": "nominatim",
     "query": "Vestegnen"
   },
-  "267362bd12d7804a923a0eaa2465a3f659fd82dd": null
+  "267362bd12d7804a923a0eaa2465a3f659fd82dd": null,
+  "dee73777ad0a7170b3ddf5ae72e846590fe644fe": {
+    "lat": 55.486654,
+    "lon": 9.289917,
+    "label": "1.Lunderskov Brandvæsen, Kongsbjerg, Lunderskov, Kolding Kommune, Region Syddanmark, 6640, Danmark",
+    "source": "nominatim",
+    "query": "Lunderskov brandstation"
+  }
 }
