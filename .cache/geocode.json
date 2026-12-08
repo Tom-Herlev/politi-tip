@@ -4958,5 +4958,22 @@
     "label": "Gammel Kongevej, Frederiksberg, Frederiksberg Kommune, Region Hovedstaden, 1908, Danmark",
     "source": "nominatim",
     "query": "Kongevej"
+  },
+  "25ddcdd7e78fe5451ff39614eab0fe60698c77b1": null,
+  "b26b1cd9ee6cf21cb029b86375991bbbeef13103": null,
+  "6f3d56d1a24ae2e2d08a145c5682cbc01f979f85": null,
+  "bd3f6eeeb8f30e8f72670710b891ff73bd481590": {
+    "lat": 55.906193,
+    "lon": 12.282998,
+    "label": "Roskildevej, Favrholm Erhvervspark, Favrholm, Hillerød, Hillerød Kommune, Region Hovedstaden, 3400, Danmark",
+    "source": "nominatim",
+    "query": "Roskildevej"
+  },
+  "a9c3aa3647571c4e3714ac398c4cb0aadd11b53a": {
+    "lat": 56.482206,
+    "lon": 9.616854,
+    "label": "Karupgårdsvej 1, Ørum, 8830 Tjele",
+    "source": "adressevaelger",
+    "query": "Karup brandstation"
   }
 }
