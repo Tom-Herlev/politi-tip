@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T22:35:07Z",
-  "generated_at_copenhagen": "2026-12-08T23:35:07+01:00",
+  "generated_at": "2026-12-08T23:39:39Z",
+  "generated_at_copenhagen": "2026-12-09T00:39:39+01:00",
   "newest_rss": "2026-12-08T20:09:15Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 39
+      "count": 40
     },
     {
       "id": "sydsjaelland",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 28
+      "count": 26
     },
     {
       "id": "midtvestjylland",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 21
+      "count": 20
     },
     {
       "id": "ostjylland",
@@ -157,7 +157,7 @@
       "short": "Østjylland",
       "handle": "OjylPoliti",
       "default_on": false,
-      "count": 27
+      "count": 26
     },
     {
       "id": "nordjylland",
@@ -178,24 +178,24 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 309,
-    "with_coordinates": 261,
+    "incidents": 306,
+    "with_coordinates": 258,
     "without_coordinates": 48,
     "by_type": {
+      "andet": 85,
       "brand": 29,
       "politi": 71,
       "faerdsel": 116,
-      "redning": 5,
-      "andet": 88
+      "redning": 5
     },
     "by_category": {
+      "strom": 7,
       "brand": 20,
       "politi": 182,
       "trafik": 69,
-      "strom": 10,
       "vejr": 28
     },
-    "elapsed_seconds": 12.9
+    "elapsed_seconds": 9.6
   },
   "sources_status": {
     "politiupdate": {
@@ -218,7 +218,7 @@
     },
     "elnet": {
       "ok": true,
-      "count": 10,
+      "count": 7,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -261,6 +261,36 @@
     }
   ],
   "incidents": [
+    {
+      "id": "gpd-195646",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud Slagelse",
+      "text": "59 kunder berørt. Elselskab: Cerius A/S. Type: Uvarslet. Årsag endnu ukendt",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-12-08T23:34:55Z",
+      "updated_at": "2026-12-08T22:35:11Z",
+      "lat": 55.417806,
+      "lon": 11.335383,
+      "location_text": "Slagelse",
+      "geometry": "circle",
+      "radius_m": 100,
+      "approximate": true,
+      "district": "midtvestsjaelland",
+      "district_name": "Midt- og Vestsjællands Politi",
+      "official": true,
+      "nationwide": false,
+      "customers": 59,
+      "utility": "Cerius A/S",
+      "utility_phone": "(+45) 70 29 20 24",
+      "utility_web": "www.cerius.dk",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-12-09T02:34:55.91",
+      "ongoing": true
+    },
     {
       "id": "odin-f9c941fd5c23a452",
       "category": "brand",
@@ -2998,66 +3028,6 @@
       "layer": "current-other-traffic-announcements.point"
     },
     {
-      "id": "gpd-195570",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Vejle Øst",
-      "text": "36 kunder berørt. Elselskab: KONSTANT Net A/S. Type: Uvarslet. Der er i øjeblikket strømafbrydelse i Vejle Øst: Moselund, Solvej, Solvej, Udesensvej, Moselund, Moselund, Udesensvej, Udesensvej, Udesensvej, Hældagervej, Udesensvej, Udesensvej, Moselund, Moselund, Solvej, Udesensvej, Udesensvej, Udesensvej, Solvej, Solvej, Svanemosevej, Udesensvej, Moselund, Solvej, Udesensvej, Udesensvej, Solvej, Udesensvej, Udesensvej, Udesensvej, Udesensvej, Hældagervej, Sol",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-08T05:20:00Z",
-      "updated_at": "2026-12-08T05:09:45Z",
-      "lat": 55.709382,
-      "lon": 9.593295,
-      "location_text": "Vejle Øst",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 36,
-      "utility": "KONSTANT Net A/S",
-      "utility_phone": "(+45) 70 11 45 09",
-      "utility_web": "www.konstant.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-08T09:00:00",
-      "ongoing": true
-    },
-    {
-      "id": "gpd-195569",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Åbyhøj, Aarhus V",
-      "text": "52 kunder berørt. Elselskab: KONSTANT Net A/S. Type: Uvarslet. Der er i øjeblikket strømafbrydelse i Åbyhøj: C.A. Thyregods Vej, Harald Kiddes Vej, Harald Kiddes Vej, Harald Kiddes Vej, Sophus Bauditz Vej, Sophus Bauditz Vej, C.A. Thyregods Vej, Harald Kiddes Vej, Harald Kiddes Vej, Sophus Bauditz Vej, Sophus Bauditz Vej, Harald Kiddes Vej, Harald Kiddes Vej, Sophus Bauditz Vej, Sophus Bauditz Vej, Sophus Bauditz Vej, C.A. Thyregods Vej, Harald Kiddes Vej, Ha",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-08T05:30:00Z",
-      "updated_at": "2026-12-08T04:53:32Z",
-      "lat": 56.159865,
-      "lon": 10.16021,
-      "location_text": "Åbyhøj, Aarhus V",
-      "geometry": "circle",
-      "radius_m": 160.0,
-      "approximate": true,
-      "district": "ostjylland",
-      "district_name": "Østjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 52,
-      "utility": "KONSTANT Net A/S",
-      "utility_phone": "(+45) 70 11 45 09",
-      "utility_web": "www.konstant.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-08T10:30:00",
-      "ongoing": true
-    },
-    {
       "id": "vd-7d352a0f8fd06bb3",
       "category": "trafik",
       "type": "faerdsel",
@@ -3112,66 +3082,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "gpd-195559",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Thyborøn",
-      "text": "41 kunder berørt. Elselskab: NOE Net A/S. Type: Uvarslet. Vi beklager ulejligheden. Venlig hilsen NOE NET A/S",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-08T04:40:00Z",
-      "updated_at": "2026-12-08T03:57:43Z",
-      "lat": 56.700519,
-      "lon": 8.212349,
-      "location_text": "Thyborøn",
-      "geometry": "circle",
-      "radius_m": 137.0,
-      "approximate": true,
-      "district": "midtvestjylland",
-      "district_name": "Midt- og Vestjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 41,
-      "utility": "NOE Net A/S",
-      "utility_phone": "(+45) 96 11 10 00",
-      "utility_web": "www.noe.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-08T09:00:00",
-      "ongoing": true
-    },
-    {
-      "id": "gpd-195557",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Sønder Stenderup",
-      "text": "3 kunder berørt. Elselskab: TREFOR El-net A/S. Type: Uvarslet. Strømafbrydelse 08/12/2026 05:47 Der er en uventet strømafbrydelse på elnettet Vi forventer, at der er strøm igen kl. 08:00 De berørte område er: Sønder Stenderup: Mørkholtvej, Mørkholtvej, Mørkholtvej AO 651779",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-08T04:40:00Z",
-      "updated_at": "2026-12-08T03:47:40Z",
-      "lat": 55.466299,
-      "lon": 9.629543,
-      "location_text": "Sønder Stenderup",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 3,
-      "utility": "TREFOR El-net A/S",
-      "utility_phone": "(+45) 79 33 34 35",
-      "utility_web": "trefor.dk/elnet",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-08T08:00:00",
-      "ongoing": true
     },
     {
       "id": "vd-f2e8a4352e6cacae",
