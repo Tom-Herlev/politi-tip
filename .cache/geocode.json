@@ -5004,5 +5004,12 @@
     "label": "1.Lunderskov Brandvæsen, Kongsbjerg, Lunderskov, Kolding Kommune, Region Syddanmark, 6640, Danmark",
     "source": "nominatim",
     "query": "Lunderskov brandstation"
+  },
+  "243ee94afe4ab7681427330f321fd82259758b9c": {
+    "lat": 55.399723,
+    "lon": 10.38521,
+    "label": "Odense, Odense Kommune, Region Syddanmark, 5000, Danmark",
+    "source": "nominatim",
+    "query": "Odense"
   }
 }
