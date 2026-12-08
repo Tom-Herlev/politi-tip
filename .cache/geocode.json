@@ -4975,5 +4975,19 @@
     "label": "Karupgårdsvej 1, Ørum, 8830 Tjele",
     "source": "adressevaelger",
     "query": "Karup brandstation"
+  },
+  "efcb6b1f6605482a7c6f1fd8c57488a7edaeec31": {
+    "lat": 55.667914,
+    "lon": 11.739094,
+    "label": "Vipperød, Holbæk Kommune, Region Sjælland, 4390, Danmark",
+    "source": "nominatim",
+    "query": "Vipperød"
+  },
+  "8d99b00c981be661660c4dfa749adad5b2669995": {
+    "lat": 55.32253,
+    "lon": 9.560652,
+    "label": "Fjelstrup Frivillige Brandværn, Stadion Alle, Fjelstrup, Haderslev Kommune, Region Syddanmark, Danmark",
+    "source": "nominatim",
+    "query": "Fjelstrup brandstation"
   }
 }
