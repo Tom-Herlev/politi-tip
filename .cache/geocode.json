@@ -4989,5 +4989,13 @@
     "label": "Fjelstrup Frivillige Brandværn, Stadion Alle, Fjelstrup, Haderslev Kommune, Region Syddanmark, Danmark",
     "source": "nominatim",
     "query": "Fjelstrup brandstation"
-  }
+  },
+  "28b27b51794de16e5d7500bf106ce14e62611273": {
+    "lat": 55.632405,
+    "lon": 12.449493,
+    "label": "Afdeling hvidovre FGU Vestegnen, Alarmpladsen, Avedørelejren, Avedøre, Hvidovre Kommune, Region Hovedstaden, 2650, Danmark",
+    "source": "nominatim",
+    "query": "Vestegnen"
+  },
+  "267362bd12d7804a923a0eaa2465a3f659fd82dd": null
 }
