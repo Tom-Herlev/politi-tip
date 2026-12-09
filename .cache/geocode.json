@@ -5104,5 +5104,12 @@
     "label": "Bredebro Friv. Brandværn, Visbyvej, Brede, Bredebro, Tønder Kommune, Region Syddanmark, 6261, Danmark",
     "source": "nominatim",
     "query": "Bredebro brandstation"
+  },
+  "8b243f8ada1c63057b54b1179525609ae89f85bb": {
+    "lat": 55.718612,
+    "lon": 11.713547,
+    "label": "Holbæk, Holbæk Kommune, Region Sjælland, 4300, Danmark",
+    "source": "nominatim",
+    "query": "Holbæk"
   }
 }
