@@ -5055,5 +5055,33 @@
     "label": "Ørbæk Skovvej 6, Ørbæk, 8586 Ørum Djurs",
     "source": "adressevaelger",
     "query": "Ørbæk brandstation"
+  },
+  "bcc80b16468226d0bbc0ea90e2b3660eaa3e0c6c": {
+    "lat": 55.253833,
+    "lon": 9.486084,
+    "label": "Skolegade 5, 6100 Haderslev",
+    "source": "adressevaelger",
+    "query": "Skolegade Brørup"
+  },
+  "c0990b49eb672cfa7a6b8bd780cebd5f70b3267d": {
+    "lat": 55.468144,
+    "lon": 8.430268,
+    "label": "Esbjerg Havn, D. Lauritzens Vej, Strandby, Esbjerg, Esbjerg Kommune, Region Syddanmark, 6700, Danmark",
+    "source": "nominatim",
+    "query": "Esbjerg Havn"
+  },
+  "5be269acea8712350a40e902315ce4fe02869818": {
+    "lat": 55.57159,
+    "lon": 9.714914,
+    "label": "Daginstitutionen Korskærparken, Korskærvej, Hannerup, Ullerup, Fredericia Kommune, Region Syddanmark, 7000, Danmark",
+    "source": "nominatim",
+    "query": "Korskærparken Fredericia"
+  },
+  "0ed2e9b4bee962700a4d806d948e916330953149": {
+    "lat": 55.849963,
+    "lon": 9.483801,
+    "label": "Tørring, Hedensted Kommune, Region Midtjylland, 7160, Danmark",
+    "source": "nominatim",
+    "query": "Tørring"
   }
 }
