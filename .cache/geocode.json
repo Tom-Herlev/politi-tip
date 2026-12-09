@@ -5083,5 +5083,12 @@
     "label": "Tørring, Hedensted Kommune, Region Midtjylland, 7160, Danmark",
     "source": "nominatim",
     "query": "Tørring"
+  },
+  "3645199bee8a8b1efe9f1334ab5588711a57d758": {
+    "lat": 56.563649,
+    "lon": 8.222562,
+    "label": "Thyborønvej 1, Klinkby, 7620 Lemvig",
+    "source": "adressevaelger",
+    "query": "Thyborøn brandstation"
   }
 }
