@@ -5090,5 +5090,19 @@
     "label": "Thyborønvej 1, Klinkby, 7620 Lemvig",
     "source": "adressevaelger",
     "query": "Thyborøn brandstation"
+  },
+  "065c48879a411b37831b16dbb860e6c99ceb8dd4": {
+    "lat": 55.039118,
+    "lon": 9.755195,
+    "label": "Oksbøl Nørregade 1, 6430 Nordborg",
+    "source": "adressevaelger",
+    "query": "Oksbøl brandstation"
+  },
+  "a7f88fe1d6e98c488cb3dcbf165228671c5e0e96": {
+    "lat": 55.058261,
+    "lon": 8.814856,
+    "label": "Bredebro Friv. Brandværn, Visbyvej, Brede, Bredebro, Tønder Kommune, Region Syddanmark, 6261, Danmark",
+    "source": "nominatim",
+    "query": "Bredebro brandstation"
   }
 }
