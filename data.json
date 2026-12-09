@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T23:39:39Z",
-  "generated_at_copenhagen": "2026-12-09T00:39:39+01:00",
+  "generated_at": "2026-12-09T00:42:36Z",
+  "generated_at_copenhagen": "2026-12-09T01:42:36+01:00",
   "newest_rss": "2026-12-08T20:09:15Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 34
+      "count": 33
     },
     {
       "id": "vestegnen",
@@ -101,7 +101,7 @@
       "short": "Nordsjælland",
       "handle": "NSJPoliti",
       "default_on": true,
-      "count": 30
+      "count": 31
     },
     {
       "id": "midtvestsjaelland",
@@ -182,20 +182,20 @@
     "with_coordinates": 258,
     "without_coordinates": 48,
     "by_type": {
-      "andet": 85,
       "brand": 29,
+      "andet": 85,
       "politi": 71,
       "faerdsel": 116,
       "redning": 5
     },
     "by_category": {
-      "strom": 7,
       "brand": 20,
+      "strom": 7,
       "politi": 182,
       "trafik": 69,
       "vejr": 28
     },
-    "elapsed_seconds": 9.6
+    "elapsed_seconds": 9.5
   },
   "sources_status": {
     "politiupdate": {
@@ -261,6 +261,34 @@
     }
   ],
   "incidents": [
+    {
+      "id": "odin-4f4f277ee6ad0efb",
+      "category": "brand",
+      "type": "brand",
+      "title": "Gas-Gaslugt i det fri – Hillerød",
+      "text": "Beredskab: Frederiksborg Brand og Redning. Station: Hillerød. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Gas-Gaslugt i det fri.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-08T23:33:22Z",
+      "updated_at": "2026-12-08T23:33:22Z",
+      "lat": 55.933448,
+      "lon": 12.275373,
+      "location_text": "Hillerød (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "nordsjaelland",
+      "district_name": "Nordsjællands Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Hillerød",
+      "beredskab": "Frederiksborg Brand og Redning",
+      "first_message": "Gas-Gaslugt i det fri",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
     {
       "id": "gpd-195646",
       "category": "strom",
@@ -1183,34 +1211,6 @@
       "station": "Gladsaxe",
       "beredskab": "Beredskab Øst",
       "first_message": "Min. forurening-v/FUH",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "odin-f34a4900d3a1bccd",
-      "category": "brand",
-      "type": "brand",
-      "title": "Skraldespand i det fri-Brand – Østerbro",
-      "text": "Beredskab: Hovedstadens Beredskab. Station: Østerbro. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Skraldespand i det fri-Brand.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-08T15:55:12Z",
-      "updated_at": "2026-12-08T15:55:12Z",
-      "lat": 55.70155,
-      "lon": 12.590904,
-      "location_text": "Østerbro (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Østerbro",
-      "beredskab": "Hovedstadens Beredskab",
-      "first_message": "Skraldespand i det fri-Brand",
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
