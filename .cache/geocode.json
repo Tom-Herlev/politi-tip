@@ -5034,5 +5034,26 @@
     "label": "Skjern Brandvæsen, Svinget, Vejle, Vrå, Skjern, Ringkøbing-Skjern Kommune, Region Midtjylland, 6900, Danmark",
     "source": "nominatim",
     "query": "Skjern brandstation"
+  },
+  "8af01710145c81c729ab8460e8629499903adfff": {
+    "lat": 54.941557,
+    "lon": 8.801784,
+    "label": "Højervej 1, Møgeltønder, 6270 Tønder",
+    "source": "adressevaelger",
+    "query": "Højer og Bredebro Skærbæk"
+  },
+  "47ce1cbac6bbd5a66c588295eda09bbf552d0a47": {
+    "lat": 55.363467,
+    "lon": 9.486587,
+    "label": "Tyrstrup Frivillig Brandværn, Allervej, Christiansfeld, Kolding Kommune, Region Syddanmark, 6070, Danmark",
+    "source": "nominatim",
+    "query": "Tyrstrup brandstation"
+  },
+  "b9b3ad12f392e9f8bc671beeac99760ec6768fb2": {
+    "lat": 56.427783,
+    "lon": 10.669098,
+    "label": "Ørbæk Skovvej 6, Ørbæk, 8586 Ørum Djurs",
+    "source": "adressevaelger",
+    "query": "Ørbæk brandstation"
   }
 }
