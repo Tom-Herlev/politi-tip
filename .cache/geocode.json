@@ -5027,5 +5027,12 @@
     "label": "Pedersker Hovedgade 1, Pedersker, 3720 Aakirkeby",
     "source": "adressevaelger",
     "query": "Pedersker brandstation"
+  },
+  "bc857e0f0a2937c5545011967070e0b93f28a387": {
+    "lat": 55.953754,
+    "lon": 8.493611,
+    "label": "Skjern Brandvæsen, Svinget, Vejle, Vrå, Skjern, Ringkøbing-Skjern Kommune, Region Midtjylland, 6900, Danmark",
+    "source": "nominatim",
+    "query": "Skjern brandstation"
   }
 }
