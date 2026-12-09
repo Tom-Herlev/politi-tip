@@ -5011,5 +5011,21 @@
     "label": "Odense, Odense Kommune, Region Syddanmark, 5000, Danmark",
     "source": "nominatim",
     "query": "Odense"
+  },
+  "268c188767352ac45f39568c12746ddb268b6f31": null,
+  "52b791a20c0910edfbc614cd49d64921395f3d57": null,
+  "a79441743d702594e8f45114ad6c268d71e1d1f7": {
+    "lat": 55.750445,
+    "lon": 9.493591,
+    "label": "Vejlevej 125, Hørup, 7100 Vejle",
+    "source": "adressevaelger",
+    "query": "Vejlevej"
+  },
+  "c133f17cfed4a4328b45391ef5c1dcb441442f8d": {
+    "lat": 55.026111,
+    "lon": 14.99129,
+    "label": "Pedersker Hovedgade 1, Pedersker, 3720 Aakirkeby",
+    "source": "adressevaelger",
+    "query": "Pedersker brandstation"
   }
 }
