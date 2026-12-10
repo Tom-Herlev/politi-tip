@@ -5113,5 +5113,21 @@
     "query": "Holbæk"
   },
   "acb06cbadfbb63169dc50c9d565408c186c9c7f2": null,
-  "c5e775feced67cc60779b4bb6d7c1cfbb45d2156": null
+  "c5e775feced67cc60779b4bb6d7c1cfbb45d2156": null,
+  "e0bef3f0d501ab8f8f412815009478b931fd1209": null,
+  "50848bfffbb8cd7180811d10a1a91932926b36a4": null,
+  "96839014db6d4ca528b715290dfc20df47e6b3fe": {
+    "lat": 54.941022,
+    "lon": 8.802405,
+    "label": "Sønderbyvej 1A, Møgeltønder, 6270 Tønder",
+    "source": "adressevaelger",
+    "query": "Sønderbyvej"
+  },
+  "b776e0c6a22d46d256816572b049d1965d21b97c": {
+    "lat": 55.733041,
+    "lon": 9.600019,
+    "label": "Aarhusvej 4, 7120 Vejle Øst",
+    "source": "adressevaelger",
+    "query": "Aarhus Midtby"
+  }
 }
