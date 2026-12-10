@@ -5129,5 +5129,26 @@
     "label": "Aarhusvej 4, 7120 Vejle Øst",
     "source": "adressevaelger",
     "query": "Aarhus Midtby"
+  },
+  "cce2b6859a4c7d4e462aa96c5854c55906816828": {
+    "lat": 55.709217,
+    "lon": 12.534242,
+    "label": "Tagensbo Skole, Bogtrykkervej, Bispebjerg, København, Københavns Kommune, Region Hovedstaden, 2400, Danmark",
+    "source": "nominatim",
+    "query": "Tagensbo Skole København"
+  },
+  "ae60d4e3e787f387cfedc354ece68a32f9865468": {
+    "lat": 55.112942,
+    "lon": 9.496006,
+    "label": "Løjt Bellevue 3, Løjt Nørresk, 6200 Aabenraa",
+    "source": "adressevaelger",
+    "query": "Løjt + Barsmark brandstation"
+  },
+  "df907e67cc4edc659bb5d6f89a3ba7001d1a0526": {
+    "lat": 55.457767,
+    "lon": 10.09989,
+    "label": "Assens Landevej 4, Hindevad, 5471 Søndersø",
+    "source": "adressevaelger",
+    "query": "Assens brandstation"
   }
 }
