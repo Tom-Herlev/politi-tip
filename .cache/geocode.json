@@ -5172,5 +5172,13 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation Øster Højst"
+  },
+  "fa822fcb63a8d902bf9005ca82dd9c362ec5eb16": null,
+  "a7afd885e23496bd470217514e16928b5594ea52": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Hadsund+hj.st. Als"
   }
 }
