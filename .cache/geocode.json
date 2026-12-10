@@ -5150,5 +5150,12 @@
     "label": "Assens Landevej 4, Hindevad, 5471 Søndersø",
     "source": "adressevaelger",
     "query": "Assens brandstation"
+  },
+  "843adc8c370e2abb761851b7067813e223e4c108": {
+    "lat": 55.995366,
+    "lon": 10.132523,
+    "label": "Nygaard Tværvej 4, Rold, 8300 Odder",
+    "source": "adressevaelger",
+    "query": "Nyk. Falster brandstation"
   }
 }
