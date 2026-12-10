@@ -5157,5 +5157,20 @@
     "label": "Nygaard Tværvej 4, Rold, 8300 Odder",
     "source": "adressevaelger",
     "query": "Nyk. Falster brandstation"
+  },
+  "c2c0c925db2b699eb794b4ba2b8b301ef86c9bb7": {
+    "lat": 56.961757,
+    "lon": 9.859532,
+    "label": "Svenstrup Bane Alle 1, 9230 Svenstrup J",
+    "source": "adressevaelger",
+    "query": "Svenstrup brandstation"
+  },
+  "6cb4526c04113ee9554b970b48d82ed0a1cc17ee": null,
+  "4e3e74aa45a3b6546dbb5ab9cc415ba86ba9d6be": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Øster Højst"
   }
 }
