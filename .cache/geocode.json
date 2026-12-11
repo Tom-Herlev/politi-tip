@@ -5216,5 +5216,12 @@
     "label": "Bagsværd, Gladsaxe Kommune, Region Hovedstaden, 2880, Danmark",
     "source": "nominatim",
     "query": "Bagsværd"
+  },
+  "60be2b41b746142047c66d706239721056cbcc47": {
+    "lat": 55.686404,
+    "lon": 12.55706,
+    "label": "Blågårds Plads, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 1635, Danmark",
+    "source": "nominatim",
+    "query": "Blågårds Plads"
   }
 }
