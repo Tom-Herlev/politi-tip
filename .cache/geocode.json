@@ -5224,5 +5224,12 @@
     "source": "nominatim",
     "query": "Blågårds Plads"
   },
-  "42808822dd38132cd6fbccac6b383433cebf8324": null
+  "42808822dd38132cd6fbccac6b383433cebf8324": null,
+  "3d320646844ea47d4dc30afd8feac29027446777": {
+    "lat": 55.482936,
+    "lon": 8.485792,
+    "label": "University College Syddanmark, Campus Esbjerg, Degnevej, Jerne, Esbjerg, Esbjerg Kommune, Region Syddanmark, 6705, Danmark",
+    "source": "nominatim",
+    "query": "Syd"
+  }
 }
