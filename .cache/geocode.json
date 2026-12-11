@@ -5180,5 +5180,12 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation Hadsund+hj.st. Als"
+  },
+  "85f3027555282e307e799df0d824d9054b786238": {
+    "lat": 55.758394,
+    "lon": 12.457311,
+    "label": "Bagsværd, Gladsaxe Kommune, Region Hovedstaden, 2880, Danmark",
+    "source": "nominatim",
+    "query": "Bagsværd"
   }
 }
