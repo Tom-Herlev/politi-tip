@@ -5187,5 +5187,12 @@
     "label": "Bagsværd, Gladsaxe Kommune, Region Hovedstaden, 2880, Danmark",
     "source": "nominatim",
     "query": "Bagsværd"
+  },
+  "cea87bda22f71560e284ae8e545bed509dd07955": {
+    "lat": 55.86117,
+    "lon": 9.844477,
+    "label": "Horsens, Horsens Kommune, Region Midtjylland, 8700, Danmark",
+    "source": "nominatim",
+    "query": "Horsens"
   }
 }
