@@ -5208,5 +5208,13 @@
     "label": "Slotsvej, Rønge, Ulstrup, Favrskov Kommune, Region Midtjylland, 8860, Danmark",
     "source": "nominatim",
     "query": "Slotsvej Ulstrup"
+  },
+  "51e872e758d400775b07f659b8128cd67f92f6db": null,
+  "b4f613fa56576ae6bb6411b10a796ff780cc8b8e": {
+    "lat": 55.758394,
+    "lon": 12.457311,
+    "label": "Bagsværd, Gladsaxe Kommune, Region Hovedstaden, 2880, Danmark",
+    "source": "nominatim",
+    "query": "Bagsværd"
   }
 }
