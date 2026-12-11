@@ -5194,5 +5194,19 @@
     "label": "Horsens, Horsens Kommune, Region Midtjylland, 8700, Danmark",
     "source": "nominatim",
     "query": "Horsens"
+  },
+  "5adaf6ae8086391e37c8243f2f84c28273d78db8": {
+    "lat": 55.703019,
+    "lon": 9.790043,
+    "label": "Stouby, Hedensted Kommune, Region Midtjylland, 7140, Danmark",
+    "source": "nominatim",
+    "query": "Stouby"
+  },
+  "8ff19dc04119ba293ead6a05bc961906e819b8be": {
+    "lat": 56.395977,
+    "lon": 9.777206,
+    "label": "Slotsvej, Rønge, Ulstrup, Favrskov Kommune, Region Midtjylland, 8860, Danmark",
+    "source": "nominatim",
+    "query": "Slotsvej Ulstrup"
   }
 }
