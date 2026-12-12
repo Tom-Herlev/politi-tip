@@ -5273,5 +5273,12 @@
     "label": "Augustenborg, Sønderborg Kommune, Region Syddanmark, 6440, Danmark",
     "source": "nominatim",
     "query": "Augustenborg"
+  },
+  "587cc11b1518fa9055d5ae6efc661efab941c0d3": {
+    "lat": 56.113385,
+    "lon": 10.206361,
+    "label": "Højbjerg, Aarhus, Aarhus Kommune, Region Midtjylland, 8270, Danmark",
+    "source": "nominatim",
+    "query": "Højbjerg"
   }
 }
