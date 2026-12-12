@@ -5280,5 +5280,19 @@
     "label": "Højbjerg, Aarhus, Aarhus Kommune, Region Midtjylland, 8270, Danmark",
     "source": "nominatim",
     "query": "Højbjerg"
+  },
+  "048ee9e79e23504469d46ad0d168a0e90646c45c": {
+    "lat": 55.837912,
+    "lon": 12.067805,
+    "label": "Kirkebakken 1, 3600 Frederikssund",
+    "source": "adressevaelger",
+    "query": "Kirkebakken Hundested"
+  },
+  "7ff2e023742a91a3743fb44dc7f426b3c6be3faf": {
+    "lat": 56.464644,
+    "lon": 10.325882,
+    "label": "Station Allingåbro, A.L. Pedersens Vej, Vejlby, Mamrelund, Allingåbro, Norddjurs Kommune, Region Midtjylland, 8963, Danmark",
+    "source": "nominatim",
+    "query": "Allingåbro brandstation"
   }
 }
