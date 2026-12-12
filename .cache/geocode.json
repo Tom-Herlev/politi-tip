@@ -5238,5 +5238,12 @@
     "label": "Katmosevej 31, 8800 Viborg",
     "source": "adressevaelger",
     "query": "Katmosevej 31 Viborg"
+  },
+  "264b63270390130c9e65518a506928754f624314": {
+    "lat": 56.195862,
+    "lon": 10.249649,
+    "label": "Themsvej 1, 8240 Risskov",
+    "source": "adressevaelger",
+    "query": "Them + Nr. Snede brandstation"
   }
 }
