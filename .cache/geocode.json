@@ -5266,5 +5266,12 @@
     "label": "Station Hinnerup, Samsøvej, Damsbro, Hinnerup, Favrskov Kommune, Region Midtjylland, 8382, Danmark",
     "source": "nominatim",
     "query": "Hinnerup brandstation"
+  },
+  "f04e7c9b79a8749d0f975629c638d56c86dcc744": {
+    "lat": 54.950672,
+    "lon": 9.87432,
+    "label": "Augustenborg, Sønderborg Kommune, Region Syddanmark, 6440, Danmark",
+    "source": "nominatim",
+    "query": "Augustenborg"
   }
 }
