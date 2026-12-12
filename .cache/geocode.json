@@ -5231,5 +5231,12 @@
     "label": "University College Syddanmark, Campus Esbjerg, Degnevej, Jerne, Esbjerg, Esbjerg Kommune, Region Syddanmark, 6705, Danmark",
     "source": "nominatim",
     "query": "Syd"
+  },
+  "1f71748872e16df99189e84899db26cc6c58c970": {
+    "lat": 56.453533,
+    "lon": 9.376035,
+    "label": "Katmosevej 31, 8800 Viborg",
+    "source": "adressevaelger",
+    "query": "Katmosevej 31 Viborg"
   }
 }
