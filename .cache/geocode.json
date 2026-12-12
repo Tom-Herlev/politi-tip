@@ -5252,5 +5252,19 @@
     "label": "Brørup, Vejen Kommune, Region Syddanmark, 6650, Danmark",
     "source": "nominatim",
     "query": "Brørup"
+  },
+  "fbb92d0a4f771172356301fc6605f2849491f1e2": {
+    "lat": 55.985302,
+    "lon": 12.421212,
+    "label": "Fredensborg Brandstation, Davidsvænge, Veksebo, Fredensborg, Fredensborg Kommune, Region Hovedstaden, 3480, Danmark",
+    "source": "nominatim",
+    "query": "Fredensborg brandstation"
+  },
+  "ef772930eeef99374ae72f1270889f0a269b3185": {
+    "lat": 56.253075,
+    "lon": 10.069571,
+    "label": "Station Hinnerup, Samsøvej, Damsbro, Hinnerup, Favrskov Kommune, Region Midtjylland, 8382, Danmark",
+    "source": "nominatim",
+    "query": "Hinnerup brandstation"
   }
 }
