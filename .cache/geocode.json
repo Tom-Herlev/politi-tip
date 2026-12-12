@@ -5245,5 +5245,12 @@
     "label": "Themsvej 1, 8240 Risskov",
     "source": "adressevaelger",
     "query": "Them + Nr. Snede brandstation"
+  },
+  "c76336b1c44b9c892ec7196298a7c218f7e30b91": {
+    "lat": 55.484611,
+    "lon": 9.015548,
+    "label": "Brørup, Vejen Kommune, Region Syddanmark, 6650, Danmark",
+    "source": "nominatim",
+    "query": "Brørup"
   }
 }
