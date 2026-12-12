@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T20:12:49Z",
-  "generated_at_copenhagen": "2026-12-12T21:12:49+01:00",
+  "generated_at": "2026-12-12T21:30:34Z",
+  "generated_at_copenhagen": "2026-12-12T22:30:34+01:00",
   "newest_rss": "2026-12-12T18:48:54Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 29
+      "count": 31
     },
     {
       "id": "vestegnen",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 18
+      "count": 19
     },
     {
       "id": "sydsjaelland",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 20
+      "count": 19
     },
     {
       "id": "ostjylland",
@@ -157,7 +157,7 @@
       "short": "Østjylland",
       "handle": "OjylPoliti",
       "default_on": false,
-      "count": 22
+      "count": 21
     },
     {
       "id": "nordjylland",
@@ -178,23 +178,24 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 237,
-    "with_coordinates": 190,
+    "incidents": 238,
+    "with_coordinates": 191,
     "without_coordinates": 47,
     "by_type": {
+      "redning": 6,
       "faerdsel": 70,
-      "brand": 31,
-      "redning": 4,
+      "brand": 30,
       "politi": 77,
       "andet": 55
     },
     "by_category": {
+      "helikopter": 1,
       "trafik": 29,
       "brand": 20,
       "politi": 186,
       "strom": 2
     },
-    "elapsed_seconds": 10.5
+    "elapsed_seconds": 30.1
   },
   "sources_status": {
     "politiupdate": {
@@ -230,13 +231,26 @@
     },
     "adsb": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "endpoint": "https://api.adsb.lol/v2/lat/56.0/lon/10.0/dist/250",
       "error": null,
       "cors": false
     }
   },
-  "hems": [],
+  "hems": [
+    {
+      "registration": "LN-OUM",
+      "callsign": "DOC02",
+      "lat": 55.695889,
+      "lon": 11.42664,
+      "track": 89.54,
+      "altitude_ft": 1500,
+      "speed_kt": 124.0,
+      "airborne": true,
+      "type": "EC35",
+      "updated_at": "2026-12-12T21:30:34Z"
+    }
+  ],
   "hems_bases": [
     {
       "name": "Skive",
@@ -260,6 +274,38 @@
     }
   ],
   "incidents": [
+    {
+      "id": "hems-LN-OUM",
+      "category": "helikopter",
+      "type": "redning",
+      "title": "Akutlægehelikopter LN-OUM (DOC02)",
+      "text": "I luften. Type: EC35. Højde: 1500 ft. Fart: 124.0 kt. Kurs: 89.54°.",
+      "source": "adsb",
+      "source_label": "adsb.lol",
+      "source_url": "https://adsb.lol/",
+      "url": "https://adsb.lol/",
+      "published_at": "2026-12-12T21:30:34Z",
+      "updated_at": "2026-12-12T21:30:34Z",
+      "lat": 55.695889,
+      "lon": 11.42664,
+      "location_text": "Live position",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "midtvestsjaelland",
+      "district_name": "Midt- og Vestsjællands Politi",
+      "official": true,
+      "nationwide": false,
+      "registration": "LN-OUM",
+      "callsign": "DOC02",
+      "aircraft_type": "EC35",
+      "track": 89.54,
+      "altitude_ft": 1500,
+      "speed_kt": 124.0,
+      "airborne": true,
+      "hex": "47be9c",
+      "ongoing": true
+    },
     {
       "id": "vd-ebebe324328c4f5e",
       "category": "trafik",
@@ -539,6 +585,34 @@
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
+      "id": "odin-8505eefe5a3faa3f",
+      "category": "brand",
+      "type": "brand",
+      "title": "Brandalarm – Vesterbro",
+      "text": "Beredskab: Hovedstadens Beredskab. Station: Vesterbro. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Brandalarm.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-12T17:43:47Z",
+      "updated_at": "2026-12-12T17:43:47Z",
+      "lat": 55.657183,
+      "lon": 12.538031,
+      "location_text": "Vesterbro (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Vesterbro",
+      "beredskab": "Hovedstadens Beredskab",
+      "first_message": "Brandalarm",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
+    {
       "id": "odin-88d92b415fa8f407",
       "category": "brand",
       "type": "brand",
@@ -564,6 +638,34 @@
       "station": "Arden",
       "beredskab": "Nordjyllands Beredskab",
       "first_message": "Naturbrand-Mindre brand",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
+    {
+      "id": "odin-0b0e59c684697c5c",
+      "category": "brand",
+      "type": "redning",
+      "title": "Min. forurening-v/FUH – Christianshavn",
+      "text": "Beredskab: Hovedstadens Beredskab. Station: Christianshavn. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Min. forurening-v/FUH.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-12T17:38:44Z",
+      "updated_at": "2026-12-12T17:38:44Z",
+      "lat": 55.67543,
+      "lon": 12.592625,
+      "location_text": "Christianshavn (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Christianshavn",
+      "beredskab": "Hovedstadens Beredskab",
+      "first_message": "Min. forurening-v/FUH",
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
@@ -875,34 +977,6 @@
       "layer": "current-other-traffic-announcements.point"
     },
     {
-      "id": "odin-cfeef00369e1eba7",
-      "category": "brand",
-      "type": "brand",
-      "title": "Brand-MC/Knallert – Allingåbro",
-      "text": "Beredskab: Beredskab & Sikkerhed. Station: Allingåbro. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Brand-MC/Knallert.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-12T16:11:40Z",
-      "updated_at": "2026-12-12T16:11:40Z",
-      "lat": 56.464644,
-      "lon": 10.325882,
-      "location_text": "Allingåbro (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "ostjylland",
-      "district_name": "Østjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Allingåbro",
-      "beredskab": "Beredskab & Sikkerhed",
-      "first_message": "Brand-MC/Knallert",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
       "id": "pu-15346300",
       "source": "politiupdate",
       "source_label": "POLITI UPDATE",
@@ -955,34 +1029,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "odin-255837304cd5be23",
-      "category": "brand",
-      "type": "brand",
-      "title": "Bygn.brand-Gård – Karup",
-      "text": "Beredskab: Midtjysk Brand & Redning. Station: Karup. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Bygn.brand-Gård.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-12T15:35:09Z",
-      "updated_at": "2026-12-12T15:35:09Z",
-      "lat": 56.482206,
-      "lon": 9.616854,
-      "location_text": "Karup (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "midtvestjylland",
-      "district_name": "Midt- og Vestjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Karup",
-      "beredskab": "Midtjysk Brand & Redning",
-      "first_message": "Bygn.brand-Gård",
-      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "pu-15346168",
