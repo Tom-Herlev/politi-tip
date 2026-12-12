@@ -5294,5 +5294,12 @@
     "label": "Station Allingåbro, A.L. Pedersens Vej, Vejlby, Mamrelund, Allingåbro, Norddjurs Kommune, Region Midtjylland, 8963, Danmark",
     "source": "nominatim",
     "query": "Allingåbro brandstation"
+  },
+  "b161b59a9a35044b72ecff0d9805743bc1b110c0": {
+    "lat": 55.96685,
+    "lon": 11.851549,
+    "label": "Hundested, Halsnæs Kommune, Region Hovedstaden, 3390, Danmark",
+    "source": "nominatim",
+    "query": "Hundested"
   }
 }
