@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T22:25:31Z",
-  "generated_at_copenhagen": "2026-12-13T23:25:31+01:00",
+  "generated_at": "2026-12-13T23:29:42Z",
+  "generated_at_copenhagen": "2026-12-14T00:29:42+01:00",
   "newest_rss": "2026-12-13T19:59:08Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 28
+      "count": 27
     },
     {
       "id": "vestegnen",
@@ -133,7 +133,7 @@
       "short": "Syd- og Sønderjylland",
       "handle": "SjylPoliti",
       "default_on": false,
-      "count": 26
+      "count": 27
     },
     {
       "id": "sydostjylland",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 44
+      "count": 43
     },
     {
       "id": "midtvestjylland",
@@ -165,7 +165,7 @@
       "short": "Nordjylland",
       "handle": "NjylPoliti",
       "default_on": false,
-      "count": 17
+      "count": 19
     },
     {
       "id": "bornholm",
@@ -178,24 +178,25 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 264,
-    "with_coordinates": 216,
+    "incidents": 265,
+    "with_coordinates": 217,
     "without_coordinates": 48,
     "by_type": {
+      "redning": 7,
+      "brand": 32,
       "faerdsel": 95,
-      "brand": 31,
       "politi": 76,
-      "redning": 6,
-      "andet": 56
+      "andet": 55
     },
     "by_category": {
-      "trafik": 50,
+      "helikopter": 2,
       "brand": 20,
+      "trafik": 50,
       "politi": 189,
-      "strom": 3,
+      "strom": 2,
       "vejr": 2
     },
-    "elapsed_seconds": 7.3
+    "elapsed_seconds": 9.1
   },
   "sources_status": {
     "politiupdate": {
@@ -218,7 +219,7 @@
     },
     "elnet": {
       "ok": true,
-      "count": 3,
+      "count": 2,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -231,13 +232,38 @@
     },
     "adsb": {
       "ok": true,
-      "count": 0,
+      "count": 2,
       "endpoint": "https://api.adsb.lol/v2/lat/56.0/lon/10.0/dist/250",
       "error": null,
       "cors": false
     }
   },
-  "hems": [],
+  "hems": [
+    {
+      "registration": "LN-OUN",
+      "callsign": "DOC04",
+      "lat": 57.22108,
+      "lon": 9.668943,
+      "track": 209.68,
+      "altitude_ft": 1150,
+      "speed_kt": 115.1,
+      "airborne": true,
+      "type": "EC35",
+      "updated_at": "2026-12-13T23:29:42Z"
+    },
+    {
+      "registration": "LN-OUL",
+      "callsign": "DOC05",
+      "lat": 57.094894,
+      "lon": 10.058155,
+      "track": 321.95,
+      "altitude_ft": 1375,
+      "speed_kt": 116.8,
+      "airborne": true,
+      "type": "EC35",
+      "updated_at": "2026-12-13T23:29:42Z"
+    }
+  ],
   "hems_bases": [
     {
       "name": "Skive",
@@ -261,6 +287,98 @@
     }
   ],
   "incidents": [
+    {
+      "id": "hems-LN-OUN",
+      "category": "helikopter",
+      "type": "redning",
+      "title": "Akutlægehelikopter LN-OUN (DOC04)",
+      "text": "I luften. Type: EC35. Højde: 1150 ft. Fart: 115.1 kt. Kurs: 209.68°.",
+      "source": "adsb",
+      "source_label": "adsb.lol",
+      "source_url": "https://adsb.lol/",
+      "url": "https://adsb.lol/",
+      "published_at": "2026-12-13T23:29:42Z",
+      "updated_at": "2026-12-13T23:29:42Z",
+      "lat": 57.22108,
+      "lon": 9.668943,
+      "location_text": "Live position",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "nordjylland",
+      "district_name": "Nordjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "registration": "LN-OUN",
+      "callsign": "DOC04",
+      "aircraft_type": "EC35",
+      "track": 209.68,
+      "altitude_ft": 1150,
+      "speed_kt": 115.1,
+      "airborne": true,
+      "hex": "47bdea",
+      "ongoing": true
+    },
+    {
+      "id": "hems-LN-OUL",
+      "category": "helikopter",
+      "type": "redning",
+      "title": "Akutlægehelikopter LN-OUL (DOC05)",
+      "text": "I luften. Type: EC35. Højde: 1375 ft. Fart: 116.8 kt. Kurs: 321.95°.",
+      "source": "adsb",
+      "source_label": "adsb.lol",
+      "source_url": "https://adsb.lol/",
+      "url": "https://adsb.lol/",
+      "published_at": "2026-12-13T23:29:42Z",
+      "updated_at": "2026-12-13T23:29:42Z",
+      "lat": 57.094894,
+      "lon": 10.058155,
+      "location_text": "Live position",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "nordjylland",
+      "district_name": "Nordjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "registration": "LN-OUL",
+      "callsign": "DOC05",
+      "aircraft_type": "EC35",
+      "track": 321.95,
+      "altitude_ft": 1375,
+      "speed_kt": 116.8,
+      "airborne": true,
+      "hex": "47becb",
+      "ongoing": true
+    },
+    {
+      "id": "odin-16f9c85ca1070f4a",
+      "category": "brand",
+      "type": "brand",
+      "title": "Bygn.brand-Villa/Rækkehus – Bramming",
+      "text": "Beredskab: Sydvestjysk Brandvæsen. Station: Bramming. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Bygn.brand-Villa/Rækkehus.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-13T22:43:45Z",
+      "updated_at": "2026-12-13T22:43:45Z",
+      "lat": 55.483082,
+      "lon": 8.772062,
+      "location_text": "Bramming (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "sydsonderjylland",
+      "district_name": "Syd- og Sønderjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Bramming",
+      "beredskab": "Sydvestjysk Brandvæsen",
+      "first_message": "Bygn.brand-Villa/Rækkehus",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
     {
       "id": "vd-c93291ab0554146b",
       "category": "trafik",
@@ -1092,34 +1210,6 @@
       "reopening_at": "2026-12-13T16:20:00Z",
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "odin-0145ea06160535ba",
-      "category": "brand",
-      "type": "redning",
-      "title": "Min. forurening-v/FUH – Hvidovre",
-      "text": "Beredskab: Hovedstadens Beredskab. Station: Hvidovre. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Min. forurening-v/FUH.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-13T15:40:12Z",
-      "updated_at": "2026-12-13T15:40:12Z",
-      "lat": 55.654317,
-      "lon": 12.456437,
-      "location_text": "Hvidovre (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Hvidovre",
-      "beredskab": "Hovedstadens Beredskab",
-      "first_message": "Min. forurening-v/FUH",
-      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "vd-366292e3723bcc0b",
@@ -2485,36 +2575,6 @@
       "utility_web": "www.cerius.dk",
       "outage_type": "Uvarslet",
       "expected_back": "2026-12-13T08:30:28.773",
-      "ongoing": true
-    },
-    {
-      "id": "gpd-196036",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Egtved",
-      "text": "147 kunder berørt. Elselskab: TREFOR El-net A/S. Type: Uvarslet. Strømafbrydelse 13/12/2026 05:32 Der er en uventet strømafbrydelse på elnettet Vi forventer, at der er strøm igen kl. 07:00 De berørte område er: Egtved: Donsvej, Donsvej, Donsvej, Donsvej, Donsvej, Donsvej, Hestehaven, Ingridsvej, Julianesvej, Karensmindevej, Karensmindevej, Karensmindevej, Sandholmvej, Udsigten, Ågårdvej, Nørremosevænget, Donsvej, Donsvej, Donsvej, Donsvej, Hestehaven, Ingridsve",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-13T04:30:00Z",
-      "updated_at": "2026-12-13T03:32:21Z",
-      "lat": 55.566679,
-      "lon": 9.406817,
-      "location_text": "Egtved",
-      "geometry": "circle",
-      "radius_m": 305.0,
-      "approximate": true,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 147,
-      "utility": "TREFOR El-net A/S",
-      "utility_phone": "(+45) 79 33 34 35",
-      "utility_web": "trefor.dk/elnet",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-13T07:00:00",
       "ongoing": true
     },
     {
