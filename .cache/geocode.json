@@ -5315,5 +5315,12 @@
     "label": "Fredericiagade 2, 1310 København K",
     "source": "adressevaelger",
     "query": "Fredericia BV brandstation"
+  },
+  "2a9aa0d82fc3c5555f89b45e0ac91612858a02d3": {
+    "lat": 55.984069,
+    "lon": 12.524859,
+    "label": "Hornbækvej 142, 3060 Espergærde",
+    "source": "adressevaelger",
+    "query": "Hornbæk brandstation"
   }
 }
