@@ -5301,5 +5301,12 @@
     "label": "Hundested, Halsnæs Kommune, Region Hovedstaden, 3390, Danmark",
     "source": "nominatim",
     "query": "Hundested"
+  },
+  "f259f36d50c1a8b09bc283bb8dd15bf6006deb8e": {
+    "lat": 56.064795,
+    "lon": 9.993013,
+    "label": "Damagervej 2, Stilling, 8660 Skanderborg",
+    "source": "adressevaelger",
+    "query": "Dagens uddrag af døgnrapporten FitnessX"
   }
 }
