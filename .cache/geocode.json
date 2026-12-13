@@ -5322,5 +5322,21 @@
     "label": "Hornbækvej 142, 3060 Espergærde",
     "source": "adressevaelger",
     "query": "Hornbæk brandstation"
+  },
+  "35a354a4fc1c37e53705ae1aee9bb82828a6cf1b": null,
+  "52c5a0dbef8637467ca8440793f4dbecc0559fad": null,
+  "716063e651103dbb4ad2664d102137edc727fc3a": {
+    "lat": 55.675205,
+    "lon": 12.586764,
+    "label": "Kayak Bar, Christians Brygge, Gammelholm, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1059, Danmark",
+    "source": "nominatim",
+    "query": "Kayak"
+  },
+  "581626713971c357f493e866da662b3476aa7cac": {
+    "lat": 56.278722,
+    "lon": 9.432202,
+    "label": "Kløvervænget 1, 8620 Kjellerup",
+    "source": "adressevaelger",
+    "query": "Kløvervænget Ringkøbing"
   }
 }
