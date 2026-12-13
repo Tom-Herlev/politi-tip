@@ -5308,5 +5308,12 @@
     "label": "Damagervej 2, Stilling, 8660 Skanderborg",
     "source": "adressevaelger",
     "query": "Dagens uddrag af døgnrapporten FitnessX"
+  },
+  "9c14876318b64d9c1b8e79b3bf5c8bad9ff79ee4": {
+    "lat": 55.685033,
+    "lon": 12.593778,
+    "label": "Fredericiagade 2, 1310 København K",
+    "source": "adressevaelger",
+    "query": "Fredericia BV brandstation"
   }
 }
