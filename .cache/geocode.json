@@ -5338,5 +5338,12 @@
     "label": "Kløvervænget 1, 8620 Kjellerup",
     "source": "adressevaelger",
     "query": "Kløvervænget Ringkøbing"
+  },
+  "290c62abf540599d8c7838d6639e8f6eb84f759c": {
+    "lat": 55.841112,
+    "lon": 11.682425,
+    "label": "Egebjerg Hovedgade 27, Egebjerg, 4500 Nykøbing Sj",
+    "source": "adressevaelger",
+    "query": "Egebjerg Hovedgade 27 Nykøbing Sjælland"
   }
 }
