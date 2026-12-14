@@ -5390,5 +5390,12 @@
     "label": "Svendborgvej 77, 5771 Stenstrup",
     "source": "adressevaelger",
     "query": "Svendborg Sygehus Odense"
+  },
+  "36dcba9213a517d5d0cc24a815c42f4677444c80": {
+    "lat": 55.479783,
+    "lon": 12.1158,
+    "label": "Vestmotorvejen, Lille Salby, Lellinge, Køge Kommune, Region Sjælland, 4623, Danmark",
+    "source": "nominatim",
+    "query": "Vestmotorvejen"
   }
 }
