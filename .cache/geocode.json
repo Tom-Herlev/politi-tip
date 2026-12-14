@@ -5360,5 +5360,13 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation St. Hillerød"
+  },
+  "7d963a81d09b2f444e4a4efd0fe908c6ff24c861": null,
+  "ba0c3f9edfc7cfd7556be625b27b4959a2d4e35e": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Ørnhøj/Ulfborg"
   }
 }
