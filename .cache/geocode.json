@@ -5375,5 +5375,13 @@
     "label": "Vejle Politistation, Skolegade, Uhrhøj, Vejle, Vejle Kommune, Region Syddanmark, 7100, Danmark",
     "source": "nominatim",
     "query": "Sydøstjyllands Politi"
+  },
+  "ca7cd2d50b9827515441abce346dca40667134f0": null,
+  "155efaae96dbe07353378667382b1dc9a57d97b5": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Fjellerup+Allingåbro"
   }
 }
