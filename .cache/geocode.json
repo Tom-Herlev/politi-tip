@@ -5345,5 +5345,20 @@
     "label": "Egebjerg Hovedgade 27, Egebjerg, 4500 Nykøbing Sj",
     "source": "adressevaelger",
     "query": "Egebjerg Hovedgade 27 Nykøbing Sjælland"
+  },
+  "aae7ff64120de5f966dad591bef5c24cf5dd8860": {
+    "lat": 57.227895,
+    "lon": 9.664717,
+    "label": "Pandrup Markvej 2, 9490 Pandrup",
+    "source": "adressevaelger",
+    "query": "Pandrup brandstation"
+  },
+  "e835fe00bd2fa4017aa297c1c9f93f5c6468d048": null,
+  "c8cd26832b5272aab5c5eeb4a28736ad99d3586a": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation St. Hillerød"
   }
 }
