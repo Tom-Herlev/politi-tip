@@ -5368,5 +5368,12 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation Ørnhøj/Ulfborg"
+  },
+  "8df3e25852b2f499877dd4f961a7be928f6f6867": {
+    "lat": 55.711554,
+    "lon": 9.52677,
+    "label": "Vejle Politistation, Skolegade, Uhrhøj, Vejle, Vejle Kommune, Region Syddanmark, 7100, Danmark",
+    "source": "nominatim",
+    "query": "Sydøstjyllands Politi"
   }
 }
