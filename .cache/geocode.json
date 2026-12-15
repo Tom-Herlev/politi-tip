@@ -5450,5 +5450,12 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation St. Herlufmagle + Fu"
+  },
+  "0d8b5f92e54af2338f3d0e42ac658facf52b17ff": {
+    "lat": 55.312948,
+    "lon": 8.793061,
+    "label": "Toftlundvej 1, 6760 Ribe",
+    "source": "adressevaelger",
+    "query": "Toftlund Plejecenter Toftegården"
   }
 }
