@@ -5397,5 +5397,19 @@
     "label": "Vestmotorvejen, Lille Salby, Lellinge, Køge Kommune, Region Sjælland, 4623, Danmark",
     "source": "nominatim",
     "query": "Vestmotorvejen"
+  },
+  "be58f85f739c23d267a0539444bb505d2e6ad6a2": {
+    "lat": 55.063662,
+    "lon": 10.608472,
+    "label": "Svendborg, Svendborg Kommune, Region Syddanmark, 5700, Danmark",
+    "source": "nominatim",
+    "query": "Svendborg"
+  },
+  "19cc005e58f82c2b1c45349866e9b1a64bbea76a": {
+    "lat": 55.131515,
+    "lon": 9.127662,
+    "label": "Agerskov Brandstation, Elvej, Agerskov, Tønder Kommune, Region Syddanmark, 6534, Danmark",
+    "source": "nominatim",
+    "query": "Agerskov brandstation"
   }
 }
