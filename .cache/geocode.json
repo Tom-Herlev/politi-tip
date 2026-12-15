@@ -5411,5 +5411,20 @@
     "label": "Agerskov Brandstation, Elvej, Agerskov, Tønder Kommune, Region Syddanmark, 6534, Danmark",
     "source": "nominatim",
     "query": "Agerskov brandstation"
+  },
+  "0fc4c576510509949e7f09f4549c56e7823a1c60": null,
+  "3d1d8df79654f839295f9123de876b824574003f": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Stokkemarke+Nakskov"
+  },
+  "1191f338e014c28471e95d21594678ec52f871fa": {
+    "lat": 55.705426,
+    "lon": 12.491136,
+    "label": "Hvalsøvej 1, 2700 Brønshøj",
+    "source": "adressevaelger",
+    "query": "Hvalsø brandstation"
   }
 }
