@@ -5464,5 +5464,12 @@
     "label": "Ringstedvej 254A, Brorfelde, 4340 Tølløse",
     "source": "adressevaelger",
     "query": "Ringsted BV brandstation"
+  },
+  "760eb69684013a2301ff98c122eca2a3d9d9c6fe": {
+    "lat": 55.469608,
+    "lon": 12.178939,
+    "label": "Københavnsvej 1, 4600 Køge",
+    "source": "adressevaelger",
+    "query": "Københavnsvej Greve"
   }
 }
