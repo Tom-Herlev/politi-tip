@@ -5435,5 +5435,12 @@
     "label": "Den Serbisk Ortodokse Kirke - Sankt Georg, Tranehavevej, Frederiksholm, Carlsberg Byen, København, Københavns Kommune, Region Hovedstaden, 1765, Danmark",
     "source": "nominatim",
     "query": "Sydhavnen København"
+  },
+  "fda22c88ccd0301e2056af1aa7f38c55812c80a0": {
+    "lat": 55.164541,
+    "lon": 8.761924,
+    "label": "Skærbæk Brandstation, Ribevej, Nørre Skærbæk, Hjemsted, Skærbæk, Tønder Kommune, Region Syddanmark, 6780, Danmark",
+    "source": "nominatim",
+    "query": "Skærbæk brandstation"
   }
 }
