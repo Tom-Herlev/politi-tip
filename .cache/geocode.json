@@ -5442,5 +5442,13 @@
     "label": "Skærbæk Brandstation, Ribevej, Nørre Skærbæk, Hjemsted, Skærbæk, Tønder Kommune, Region Syddanmark, 6780, Danmark",
     "source": "nominatim",
     "query": "Skærbæk brandstation"
+  },
+  "ec57d3df4b2e1d8b457d3c9f89986f142dbf87b6": null,
+  "9dbb266ccdec76c5724bc0baa498d121dd37daea": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation St. Herlufmagle + Fu"
   }
 }
