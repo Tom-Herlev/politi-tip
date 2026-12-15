@@ -5427,5 +5427,13 @@
     "source": "adressevaelger",
     "query": "Hvalsø brandstation"
   },
-  "5ff6b1c388753c063f8c0e0af86d6a55b39684c0": null
+  "5ff6b1c388753c063f8c0e0af86d6a55b39684c0": null,
+  "ccc1ce04d57595ae17bdc3f35ce9852e95626a4a": null,
+  "1d3ddc0107bf8d6875d875d22a5ecac2bfc4c9ce": {
+    "lat": 55.658279,
+    "lon": 12.533391,
+    "label": "Den Serbisk Ortodokse Kirke - Sankt Georg, Tranehavevej, Frederiksholm, Carlsberg Byen, København, Københavns Kommune, Region Hovedstaden, 1765, Danmark",
+    "source": "nominatim",
+    "query": "Sydhavnen København"
+  }
 }
