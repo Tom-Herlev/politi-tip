@@ -5457,5 +5457,12 @@
     "label": "Toftlundvej 1, 6760 Ribe",
     "source": "adressevaelger",
     "query": "Toftlund Plejecenter Toftegården"
+  },
+  "2e189a8c0f6284563e16f73bf6fe2d79337678ab": {
+    "lat": 55.622821,
+    "lon": 11.660986,
+    "label": "Ringstedvej 254A, Brorfelde, 4340 Tølløse",
+    "source": "adressevaelger",
+    "query": "Ringsted BV brandstation"
   }
 }
