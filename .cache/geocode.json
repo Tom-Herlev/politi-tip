@@ -5507,5 +5507,12 @@
     "label": "Ny Østergade, Nysted, Guldborgsund Kommune, Region Sjælland, 4880, Danmark",
     "source": "nominatim",
     "query": "Ny Østergade Nysted"
+  },
+  "4b3e82047d293ce7f90296427c67ad4747cdfa35": {
+    "lat": 55.251273,
+    "lon": 9.489258,
+    "label": "Teaterstien 1, 6100 Haderslev",
+    "source": "adressevaelger",
+    "query": "Teaterstien Haderslev"
   }
 }
