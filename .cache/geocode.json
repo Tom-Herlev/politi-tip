@@ -5514,5 +5514,13 @@
     "label": "Teaterstien 1, 6100 Haderslev",
     "source": "adressevaelger",
     "query": "Teaterstien Haderslev"
+  },
+  "8d3df5611694da7522306e1c8453d2e9b8291e56": null,
+  "763a1353c7b797cc335a01a90b848c4f167884a2": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Brovst"
   }
 }
