@@ -5500,5 +5500,12 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation St. Hårlev"
+  },
+  "325289d2421b3c2631eb5677e4f8fb12e989b602": {
+    "lat": 54.668683,
+    "lon": 11.730072,
+    "label": "Ny Østergade, Nysted, Guldborgsund Kommune, Region Sjælland, 4880, Danmark",
+    "source": "nominatim",
+    "query": "Ny Østergade Nysted"
   }
 }
