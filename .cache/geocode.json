@@ -5471,5 +5471,12 @@
     "label": "Københavnsvej 1, 4600 Køge",
     "source": "adressevaelger",
     "query": "Københavnsvej Greve"
+  },
+  "abecee294b09b5b8325e959b1db147f7b7a2b2e9": {
+    "lat": 56.301196,
+    "lon": 8.339534,
+    "label": "Ulfborg Kirkebyvej 1, 6990 Ulfborg",
+    "source": "adressevaelger",
+    "query": "Ulfborg brandstation"
   }
 }
