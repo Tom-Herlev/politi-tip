@@ -5478,5 +5478,12 @@
     "label": "Ulfborg Kirkebyvej 1, 6990 Ulfborg",
     "source": "adressevaelger",
     "query": "Ulfborg brandstation"
+  },
+  "61236357dd762f40ccf7435e4f48a5de81f9f258": {
+    "lat": 55.911434,
+    "lon": 8.535751,
+    "label": "Falck - Brand & Redning - station Tarm, Nørremarksvej, Sønderby, Tarm, Ringkøbing-Skjern Kommune, Region Midtjylland, 6880, Danmark",
+    "source": "nominatim",
+    "query": "Tarm brandstation"
   }
 }
