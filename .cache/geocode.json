@@ -5485,5 +5485,20 @@
     "label": "Falck - Brand & Redning - station Tarm, Nørremarksvej, Sønderby, Tarm, Ringkøbing-Skjern Kommune, Region Midtjylland, 6880, Danmark",
     "source": "nominatim",
     "query": "Tarm brandstation"
+  },
+  "87fd3e5e2ccdc6bb5d667d0ba7140456e4759f5b": {
+    "lat": 55.474342,
+    "lon": 9.131795,
+    "label": "Vejen, Vejen Kommune, Region Syddanmark, 6600, Danmark",
+    "source": "nominatim",
+    "query": "Vejen"
+  },
+  "43ab61b0ca693b516a019f8d11325d5fd9a49f85": null,
+  "dc65595178c807cc1bfcc9889fe8f2be4001e06e": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation St. Hårlev"
   }
 }
