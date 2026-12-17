@@ -5530,5 +5530,20 @@
     "source": "nominatim",
     "query": "Esbjergmotorvejen"
   },
-  "8c989539d75512df987d9024f9cc104e6ababce8": null
+  "8c989539d75512df987d9024f9cc104e6ababce8": null,
+  "c189d5884ec30e40d2bbb7daaa8e6237eaafb2d2": null,
+  "592d8f17f8e4683342daf640a6bad0d13161786b": {
+    "lat": 55.700681,
+    "lon": 12.537804,
+    "label": "Nørrebro, Nørrebrogade, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+    "source": "nominatim",
+    "query": "Nørrebro"
+  },
+  "b375e1c5a0941e9a25cb81e88a2b562f699bb5e9": {
+    "lat": 56.198838,
+    "lon": 10.677091,
+    "label": "Ebeltoft, Syddjurs Kommune, Region Midtjylland, 8400, Danmark",
+    "source": "nominatim",
+    "query": "Ebeltoft"
+  }
 }
