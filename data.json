@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T23:58:40Z",
-  "generated_at_copenhagen": "2026-12-17T00:58:40+01:00",
+  "generated_at": "2026-12-17T00:56:39Z",
+  "generated_at_copenhagen": "2026-12-17T01:56:39+01:00",
   "newest_rss": "2026-12-16T19:58:59Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 23
+      "count": 22
     },
     {
       "id": "sydsjaelland",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 30
+      "count": 33
     },
     {
       "id": "midtvestjylland",
@@ -178,25 +178,24 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 266,
-    "with_coordinates": 214,
+    "incidents": 268,
+    "with_coordinates": 216,
     "without_coordinates": 52,
     "by_type": {
-      "redning": 3,
+      "andet": 63,
       "brand": 33,
       "faerdsel": 97,
-      "andet": 60,
-      "politi": 73
+      "politi": 73,
+      "redning": 2
     },
     "by_category": {
-      "helikopter": 1,
+      "strom": 10,
       "brand": 20,
       "trafik": 50,
-      "strom": 7,
       "politi": 187,
       "vejr": 1
     },
-    "elapsed_seconds": 22.9
+    "elapsed_seconds": 19.0
   },
   "sources_status": {
     "politiupdate": {
@@ -219,7 +218,7 @@
     },
     "elnet": {
       "ok": true,
-      "count": 7,
+      "count": 10,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -232,26 +231,13 @@
     },
     "adsb": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "endpoint": "https://api.adsb.lol/v2/lat/56.0/lon/10.0/dist/250",
       "error": null,
       "cors": false
     }
   },
-  "hems": [
-    {
-      "registration": "LN-OUM",
-      "callsign": "DOC02",
-      "lat": 55.47849,
-      "lon": 11.952524,
-      "track": 237.62,
-      "altitude_ft": 1600,
-      "speed_kt": 97.1,
-      "airborne": true,
-      "type": "EC35",
-      "updated_at": "2026-12-16T23:58:40Z"
-    }
-  ],
+  "hems": [],
   "hems_bases": [
     {
       "name": "Skive",
@@ -276,35 +262,93 @@
   ],
   "incidents": [
     {
-      "id": "hems-LN-OUM",
-      "category": "helikopter",
-      "type": "redning",
-      "title": "Akutlægehelikopter LN-OUM (DOC02)",
-      "text": "I luften. Type: EC35. Højde: 1600 ft. Fart: 97.1 kt. Kurs: 237.62°.",
-      "source": "adsb",
-      "source_label": "adsb.lol",
-      "source_url": "https://adsb.lol/",
-      "url": "https://adsb.lol/",
-      "published_at": "2026-12-16T23:58:40Z",
-      "updated_at": "2026-12-16T23:58:40Z",
-      "lat": 55.47849,
-      "lon": 11.952524,
-      "location_text": "Live position",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "midtvestsjaelland",
-      "district_name": "Midt- og Vestsjællands Politi",
+      "id": "gpd-196636",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud i Odder",
+      "text": "262 kunder berørt. Elselskab: Dinel A/S. Type: Uvarslet. Der er i øjeblikket strømafbrydelse pga. kabelfejl i 10 kV forsyningsnettet. Vi er allerede i gang med at lokalisere/rette fejlen og håber snarest at kunne genetablere forsyningen.",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-12-17T00:30:00Z",
+      "updated_at": "2026-12-16T23:32:00Z",
+      "lat": 55.981659,
+      "lon": 10.148192,
+      "location_text": "Odder",
+      "geometry": "circle",
+      "radius_m": 1168.0,
+      "approximate": true,
+      "district": "sydostjylland",
+      "district_name": "Sydøstjyllands Politi",
       "official": true,
       "nationwide": false,
-      "registration": "LN-OUM",
-      "callsign": "DOC02",
-      "aircraft_type": "EC35",
-      "track": 237.62,
-      "altitude_ft": 1600,
-      "speed_kt": 97.1,
-      "airborne": true,
-      "hex": "47be9c",
+      "customers": 262,
+      "utility": "Dinel A/S",
+      "utility_phone": "(+45) 87 92 55 66",
+      "utility_web": "www.dinel.dk",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-12-17T03:30:00",
+      "ongoing": true
+    },
+    {
+      "id": "gpd-196635",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud i Børkop",
+      "text": "61 kunder berørt. Elselskab: TREFOR El-net A/S. Type: Uvarslet. Strømafbrydelse 17/12/2026 01:25 Der er en uventet strømafbrydelse på elnettet Vi forventer, at der er strøm igen kl. 03:00 De berørte område er: Børkop: Hebovænget, Høllvej, Enghavegårdsvej, Baldrianvej, Baldrianvej, Ranunkelvej, Høllvej, Ranunkelvej, Ranunkelvej, Hebovænget, Hebovænget, Enghavegårdsvej, Enghavegårdsvej, Enghavegårdsvej, Baldrianvej, Kodrivervej, Kodrivervej, Kæruldvej, Hebovænge",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-12-17T00:00:00Z",
+      "updated_at": "2026-12-16T23:25:47Z",
+      "lat": 55.637522,
+      "lon": 9.709339,
+      "location_text": "Børkop",
+      "geometry": "circle",
+      "radius_m": 239.0,
+      "approximate": true,
+      "district": "sydostjylland",
+      "district_name": "Sydøstjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "customers": 61,
+      "utility": "TREFOR El-net A/S",
+      "utility_phone": "(+45) 79 33 34 35",
+      "utility_web": "trefor.dk/elnet",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-12-17T03:00:00",
+      "ongoing": true
+    },
+    {
+      "id": "gpd-196634",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud i Børkop",
+      "text": "47 kunder berørt. Elselskab: TREFOR El-net A/S. Type: Uvarslet. Strømafbrydelse 17/12/2026 01:22 Der er en uventet strømafbrydelse på elnettet Vi forventer, at der er strøm igen kl. 03:00 De berørte område er: Børkop: S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej, S. Stubsvej,",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-12-17T00:00:00Z",
+      "updated_at": "2026-12-16T23:22:11Z",
+      "lat": 55.630055,
+      "lon": 9.657602,
+      "location_text": "Børkop",
+      "geometry": "circle",
+      "radius_m": 100,
+      "approximate": true,
+      "district": "sydostjylland",
+      "district_name": "Sydøstjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "customers": 47,
+      "utility": "TREFOR El-net A/S",
+      "utility_phone": "(+45) 79 33 34 35",
+      "utility_web": "trefor.dk/elnet",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-12-17T03:00:00",
       "ongoing": true
     },
     {
