@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T20:08:12Z",
-  "generated_at_copenhagen": "2026-12-17T21:08:12+01:00",
-  "newest_rss": "2026-12-17T20:07:05Z",
+  "generated_at": "2026-12-17T20:51:04Z",
+  "generated_at_copenhagen": "2026-12-17T21:51:04+01:00",
+  "newest_rss": "2026-12-17T20:36:17Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
   "handles": [
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 23
+      "count": 22
     },
     {
       "id": "sydsjaelland",
@@ -133,7 +133,7 @@
       "short": "Syd- og Sønderjylland",
       "handle": "SjylPoliti",
       "default_on": false,
-      "count": 15
+      "count": 16
     },
     {
       "id": "sydostjylland",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 45
+      "count": 46
     },
     {
       "id": "midtvestjylland",
@@ -157,7 +157,7 @@
       "short": "Østjylland",
       "handle": "OjylPoliti",
       "default_on": false,
-      "count": 23
+      "count": 22
     },
     {
       "id": "nordjylland",
@@ -183,25 +183,25 @@
     "without_coordinates": 56,
     "by_type": {
       "redning": 6,
-      "politi": 71,
       "faerdsel": 111,
+      "politi": 71,
       "brand": 28,
       "andet": 61
     },
     "by_category": {
       "helikopter": 1,
-      "politi": 184,
+      "trafik": 60,
+      "politi": 185,
       "brand": 20,
       "strom": 10,
-      "trafik": 61,
       "vejr": 1
     },
-    "elapsed_seconds": 12.3
+    "elapsed_seconds": 31.0
   },
   "sources_status": {
     "politiupdate": {
       "ok": true,
-      "count": 184,
+      "count": 185,
       "endpoint": "https://via.ritzau.dk/rss/short-messages/latest?publisherId={id}",
       "reused": false
     },
@@ -213,7 +213,7 @@
     },
     "vejdirektoratet": {
       "ok": true,
-      "count": 61,
+      "count": 60,
       "endpoint": "https://storage.googleapis.com/trafikkort-data/geojson/big-screen-events.json",
       "error": null
     },
@@ -242,14 +242,14 @@
     {
       "registration": "LN-OTS",
       "callsign": "DOC03",
-      "lat": 55.685927,
-      "lon": 11.619759,
-      "track": 278.41,
-      "altitude_ft": 1175,
-      "speed_kt": 116.3,
+      "lat": 55.741196,
+      "lon": 9.205544,
+      "track": 266.63,
+      "altitude_ft": 775,
+      "speed_kt": 102.2,
       "airborne": true,
       "type": "EC45",
-      "updated_at": "2026-12-17T20:08:12Z"
+      "updated_at": "2026-12-17T20:51:04Z"
     }
   ],
   "hems_bases": [
@@ -280,16 +280,48 @@
       "category": "helikopter",
       "type": "redning",
       "title": "Akutlægehelikopter LN-OTS (DOC03)",
-      "text": "I luften. Type: EC45. Højde: 1175 ft. Fart: 116.3 kt. Kurs: 278.41°.",
+      "text": "I luften. Type: EC45. Højde: 775 ft. Fart: 102.2 kt. Kurs: 266.63°.",
       "source": "adsb",
       "source_label": "adsb.lol",
       "source_url": "https://adsb.lol/",
       "url": "https://adsb.lol/",
-      "published_at": "2026-12-17T20:08:12Z",
-      "updated_at": "2026-12-17T20:08:12Z",
-      "lat": 55.685927,
-      "lon": 11.619759,
+      "published_at": "2026-12-17T20:51:04Z",
+      "updated_at": "2026-12-17T20:51:04Z",
+      "lat": 55.741196,
+      "lon": 9.205544,
       "location_text": "Live position",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "sydostjylland",
+      "district_name": "Sydøstjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "registration": "LN-OTS",
+      "callsign": "DOC03",
+      "aircraft_type": "EC45",
+      "track": 266.63,
+      "altitude_ft": 775,
+      "speed_kt": 102.2,
+      "airborne": true,
+      "hex": "478cc8",
+      "ongoing": true
+    },
+    {
+      "id": "vd-1a4ea8c1a807dd64",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Havareret køretøj - Rute 21 Odsherredvej fra Sjællands Odde mod Holbæk mellem Asnæs og Tuse",
+      "text": "Rute 21 Odsherredvej fra Sjællands Odde mod Holbæk mellem Asnæs og Tuse\n Havareret køretøj\n Vejhjælp er på stedet",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-17T20:47:00Z",
+      "updated_at": "2026-12-17T20:47:29Z",
+      "lat": 55.787632,
+      "lon": 11.58387,
+      "location_text": "Havareret køretøj - Rute 21 Odsherredvej fra Sjællands Odde mod Holbæk mellem Asnæs og Tuse",
       "geometry": "point",
       "radius_m": null,
       "approximate": false,
@@ -297,15 +329,37 @@
       "district_name": "Midt- og Vestsjællands Politi",
       "official": true,
       "nationwide": false,
-      "registration": "LN-OTS",
-      "callsign": "DOC03",
-      "aircraft_type": "EC45",
-      "track": 278.41,
-      "altitude_ft": 1175,
-      "speed_kt": 116.3,
-      "airborne": true,
-      "hex": "478cc8",
-      "ongoing": true
+      "subtype": "kø",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
+    {
+      "id": "pu-15359352",
+      "source": "politiupdate",
+      "source_label": "POLITI UPDATE",
+      "district": "sydsonderjylland",
+      "district_name": "Syd- og Sønderjyllands Politi",
+      "type": "faerdsel",
+      "title": "42 taget i fartkontrol på Høgevej i Esbjerg",
+      "text": "Fartkontrol på Høgevej i Esbjerg sidst på dagen. 42 blev taget for at køre for stærkt. 8 fik et klip i kørekortet. Højeste hastighed 82 km/tim i en 50 km zone.",
+      "location_text": "Høgevej Esbjerg",
+      "lat": 55.24706,
+      "lon": 9.318198,
+      "geocode_label": "Høgevej 1, 6500 Vojens",
+      "geocode_source": "adressevaelger",
+      "published_at": "2026-12-17T20:36:17Z",
+      "updated_at": "2026-12-17T20:36:17Z",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15359352?lang=da",
+      "update_count": 1,
+      "official": true,
+      "category": "politi",
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15359352?lang=da",
+      "geometry": "point",
+      "approximate": false,
+      "routine": false,
+      "nationwide": false
     },
     {
       "id": "pu-15359302",
@@ -3002,34 +3056,6 @@
       "layer": "current-other-traffic-announcements.point"
     },
     {
-      "id": "vd-57641234cbd10875",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Uheld - E20 Køge Bugt Motorvejen fra Avedøre mod Køge mellem <31a> Solrød S og <31b> Køge N",
-      "text": "E20 Køge Bugt Motorvejen fra Avedøre mod Køge mellem <31a> Solrød S og <31b> Køge N\n Uheld, Spor blokeret, Uheldsstedet er ikke sikret",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-16T20:18:00Z",
-      "updated_at": "2026-12-16T20:18:28Z",
-      "lat": 55.514423,
-      "lon": 12.18473,
-      "location_text": "Uheld - E20 Køge Bugt Motorvejen fra Avedøre mod Køge mellem <31a> Solrød S og <31b> Køge N",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "midtvestsjaelland",
-      "district_name": "Midt- og Vestsjællands Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "kø",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
-    },
-    {
       "id": "pu-15356002",
       "source": "politiupdate",
       "source_label": "POLITI UPDATE",
@@ -3054,34 +3080,6 @@
       "approximate": false,
       "routine": false,
       "nationwide": false
-    },
-    {
-      "id": "vd-f2f732deb229d8b6",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Tabt gods - E45 Nordjyske Motorvej fra Hobro mod Randers mellem <38> Purhus og <39> Randers N",
-      "text": "E45 Nordjyske Motorvej fra Hobro mod Randers mellem <38> Purhus og <39> Randers N\n Tabt gods, Pas på, Spor spærret\n Metaldel, \nVejhjælp er på stedet, \nHøjre spor",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-16T18:53:00Z",
-      "updated_at": "2026-12-16T19:24:58Z",
-      "lat": 56.541523,
-      "lon": 9.900201,
-      "location_text": "Tabt gods - E45 Nordjyske Motorvej fra Hobro mod Randers mellem <38> Purhus og <39> Randers N",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "ostjylland",
-      "district_name": "Østjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "tabt gods",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
     },
     {
       "id": "pu-15355849",

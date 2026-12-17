@@ -5590,5 +5590,12 @@
     "label": "Læsøvej 14, Tofthøj, 7323 Give",
     "source": "adressevaelger",
     "query": "Læsø brandstation"
+  },
+  "6c88632e3f0948060195629d46a006f03263193b": {
+    "lat": 55.24706,
+    "lon": 9.318198,
+    "label": "Høgevej 1, 6500 Vojens",
+    "source": "adressevaelger",
+    "query": "Høgevej Esbjerg"
   }
 }
