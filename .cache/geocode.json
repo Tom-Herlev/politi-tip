@@ -5576,5 +5576,19 @@
     "label": "Silkeborgvej 1A, 8000 Aarhus C",
     "source": "adressevaelger",
     "query": "Silkeborgvej Åbyhøj"
+  },
+  "dd8df644d2dacaf527d2e0654ed9f6987c354918": {
+    "lat": 55.508466,
+    "lon": 11.292761,
+    "label": "Høng, Kalundborg Kommune, Region Sjælland, 4270, Danmark",
+    "source": "nominatim",
+    "query": "Høng"
+  },
+  "2b45ad3eda7f796166e29001069b5d9c5f908f37": {
+    "lat": 55.787467,
+    "lon": 9.367694,
+    "label": "Læsøvej 14, Tofthøj, 7323 Give",
+    "source": "adressevaelger",
+    "query": "Læsø brandstation"
   }
 }
