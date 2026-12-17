@@ -5569,5 +5569,12 @@
     "source": "adressevaelger",
     "query": "Nørrebrogade"
   },
-  "e9849a8564a5bcdfb40e23a4cb4ff4c0726541e7": null
+  "e9849a8564a5bcdfb40e23a4cb4ff4c0726541e7": null,
+  "9f90e512308e6e173f9945093483f4957e1fbe97": {
+    "lat": 56.157174,
+    "lon": 10.193905,
+    "label": "Silkeborgvej 1A, 8000 Aarhus C",
+    "source": "adressevaelger",
+    "query": "Silkeborgvej Åbyhøj"
+  }
 }
