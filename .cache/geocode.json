@@ -5561,5 +5561,12 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation Nr.Nebel"
+  },
+  "6f87bab1f2742e104bbb4e6e435d4b4f5d47fd46": {
+    "lat": 55.687207,
+    "lon": 12.562081,
+    "label": "Nørrebrogade 1, 2200 København N",
+    "source": "adressevaelger",
+    "query": "Nørrebrogade"
   }
 }
