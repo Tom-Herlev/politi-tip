@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T22:44:48Z",
-  "generated_at_copenhagen": "2026-12-17T23:44:48+01:00",
+  "generated_at": "2026-12-17T23:16:30Z",
+  "generated_at_copenhagen": "2026-12-18T00:16:30+01:00",
   "newest_rss": "2026-12-17T20:36:17Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 45
+      "count": 43
     },
     {
       "id": "midtvestjylland",
@@ -178,24 +178,24 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 274,
-    "with_coordinates": 221,
+    "incidents": 272,
+    "with_coordinates": 219,
     "without_coordinates": 53,
     "by_type": {
       "brand": 28,
-      "faerdsel": 109,
+      "faerdsel": 108,
       "politi": 71,
       "redning": 5,
-      "andet": 61
+      "andet": 60
     },
     "by_category": {
       "brand": 20,
-      "trafik": 58,
+      "trafik": 57,
       "politi": 185,
-      "strom": 10,
+      "strom": 9,
       "vejr": 1
     },
-    "elapsed_seconds": 8.8
+    "elapsed_seconds": 14.4
   },
   "sources_status": {
     "politiupdate": {
@@ -212,13 +212,13 @@
     },
     "vejdirektoratet": {
       "ok": true,
-      "count": 58,
+      "count": 57,
       "endpoint": "https://storage.googleapis.com/trafikkort-data/geojson/big-screen-events.json",
       "error": null
     },
     "elnet": {
       "ok": true,
-      "count": 10,
+      "count": 9,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -2726,36 +2726,6 @@
       "layer": "current-other-traffic-announcements.point"
     },
     {
-      "id": "gpd-196649",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Kolding",
-      "text": "58 kunder berørt. Elselskab: TREFOR El-net A/S. Type: Uvarslet. Strømafbrydelse 17/12/2026 06:27 Der er en uventet strømafbrydelse på elnettet Vi forventer, at der er strøm igen kl. 10:00 De berørte område er: Kolding: Bygmarken, Bygmarken, Degnevænget, Degnevænget, Degnevænget, Degnevænget, Degnevænget, Bygmarken, Bygmarken, Bygmarken, Degnevænget, Degnevænget, Degnevænget, Degnevænget, Degnevænget, Degnevænget, Bygmarken, Bygmarken, Degnevænget, Degnevænget,",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-17T05:00:00Z",
-      "updated_at": "2026-12-17T04:27:34Z",
-      "lat": 55.512222,
-      "lon": 9.526743,
-      "location_text": "Kolding",
-      "geometry": "circle",
-      "radius_m": 133.0,
-      "approximate": true,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 58,
-      "utility": "TREFOR El-net A/S",
-      "utility_phone": "(+45) 79 33 34 35",
-      "utility_web": "trefor.dk/elnet",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-17T10:00:00",
-      "ongoing": true
-    },
-    {
       "id": "gpd-196648",
       "category": "strom",
       "type": "andet",
@@ -2922,34 +2892,6 @@
       "subtype": "tabt gods",
       "reopening": null,
       "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "vd-c634740d45171b2e",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Redningsarbejde - E20ø Østjyske Motorvej fra Fredericia mod Skærup mellem <60b> Taulov N og Skærup",
-      "text": "E20ø Østjyske Motorvej fra Fredericia mod Skærup mellem <60b> Taulov N og Skærup\n Redningsarbejde, Oprydningsarbejde, Havareret køretøj, Spor spærret\n Højre spor, \nVejhjælp er på stedet\n Forventes at vare indtil 16. dec. 2026 kl. 23:45.",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-16T21:17:00Z",
-      "updated_at": "2026-12-16T22:46:00Z",
-      "lat": 55.547733,
-      "lon": 9.641914,
-      "location_text": "Redningsarbejde - E20ø Østjyske Motorvej fra Fredericia mod Skærup mellem <60b> Taulov N og Skærup",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "kø",
-      "reopening": "16-12-2026 kl. 23:45",
-      "reopening_at": "2026-12-16T22:45:00Z",
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
     },
