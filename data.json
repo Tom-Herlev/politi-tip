@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T17:21:38Z",
-  "generated_at_copenhagen": "2026-12-17T18:21:38+01:00",
+  "generated_at": "2026-12-17T17:59:43Z",
+  "generated_at_copenhagen": "2026-12-17T18:59:43+01:00",
   "newest_rss": "2026-12-17T14:43:46Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 30
+      "count": 32
     },
     {
       "id": "vestegnen",
@@ -101,7 +101,7 @@
       "short": "Nordsjælland",
       "handle": "NSJPoliti",
       "default_on": true,
-      "count": 26
+      "count": 24
     },
     {
       "id": "midtvestsjaelland",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 21
+      "count": 20
     },
     {
       "id": "sydsjaelland",
@@ -117,7 +117,7 @@
       "short": "Sydsjælland og Lolland-Falster",
       "handle": "SSJ_LFPoliti",
       "default_on": false,
-      "count": 17
+      "count": 18
     },
     {
       "id": "fyn",
@@ -133,7 +133,7 @@
       "short": "Syd- og Sønderjylland",
       "handle": "SjylPoliti",
       "default_on": false,
-      "count": 15
+      "count": 16
     },
     {
       "id": "sydostjylland",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 49
+      "count": 48
     },
     {
       "id": "midtvestjylland",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 15
+      "count": 16
     },
     {
       "id": "ostjylland",
@@ -178,25 +178,24 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 283,
-    "with_coordinates": 226,
+    "incidents": 284,
+    "with_coordinates": 227,
     "without_coordinates": 57,
     "by_type": {
-      "redning": 4,
-      "faerdsel": 113,
-      "brand": 30,
-      "andet": 64,
+      "faerdsel": 114,
+      "redning": 5,
+      "andet": 65,
+      "brand": 28,
       "politi": 72
     },
     "by_category": {
-      "helikopter": 1,
-      "trafik": 64,
+      "trafik": 65,
       "brand": 20,
-      "strom": 13,
+      "strom": 14,
       "politi": 184,
       "vejr": 1
     },
-    "elapsed_seconds": 7.7
+    "elapsed_seconds": 12.1
   },
   "sources_status": {
     "politiupdate": {
@@ -213,13 +212,13 @@
     },
     "vejdirektoratet": {
       "ok": true,
-      "count": 64,
+      "count": 65,
       "endpoint": "https://storage.googleapis.com/trafikkort-data/geojson/big-screen-events.json",
       "error": null
     },
     "elnet": {
       "ok": true,
-      "count": 13,
+      "count": 14,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -232,26 +231,13 @@
     },
     "adsb": {
       "ok": true,
-      "count": 1,
+      "count": 0,
       "endpoint": "https://api.adsb.lol/v2/lat/56.0/lon/10.0/dist/250",
       "error": null,
       "cors": false
     }
   },
-  "hems": [
-    {
-      "registration": "LN-OTS",
-      "callsign": "DOC03",
-      "lat": 55.498088,
-      "lon": 11.57032,
-      "track": 100.57,
-      "altitude_ft": 3050,
-      "speed_kt": 136.3,
-      "airborne": true,
-      "type": "EC45",
-      "updated_at": "2026-12-17T17:21:38Z"
-    }
-  ],
+  "hems": [],
   "hems_bases": [
     {
       "name": "Skive",
@@ -276,36 +262,60 @@
   ],
   "incidents": [
     {
-      "id": "hems-LN-OTS",
-      "category": "helikopter",
-      "type": "redning",
-      "title": "Akutlægehelikopter LN-OTS (DOC03)",
-      "text": "I luften. Type: EC45. Højde: 3050 ft. Fart: 136.3 kt. Kurs: 100.57°.",
-      "source": "adsb",
-      "source_label": "adsb.lol",
-      "source_url": "https://adsb.lol/",
-      "url": "https://adsb.lol/",
-      "published_at": "2026-12-17T17:21:38Z",
-      "updated_at": "2026-12-17T17:21:38Z",
-      "lat": 55.498088,
-      "lon": 11.57032,
-      "location_text": "Live position",
+      "id": "vd-ef895d3a7bf25bb7",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Uheld - E47 Sydmotorvejen fra Farø mod Sakskøbing mellem Dronninghave og Guldborgsundtunnelen",
+      "text": "E47 Sydmotorvejen fra Farø mod Sakskøbing mellem Dronninghave og Guldborgsundtunnelen\n Uheld, Spor spærret\n Vejhjælp er på stedet, \nVenstre spor spærret\n Forventes at vare indtil 17. dec. 2026 kl. 18:45.",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-17T17:06:00Z",
+      "updated_at": "2026-12-17T17:22:48Z",
+      "lat": 54.839493,
+      "lon": 11.815808,
+      "location_text": "Uheld - E47 Sydmotorvejen fra Farø mod Sakskøbing mellem Dronninghave og Guldborgsundtunnelen",
       "geometry": "point",
       "radius_m": null,
       "approximate": false,
-      "district": "midtvestsjaelland",
-      "district_name": "Midt- og Vestsjællands Politi",
+      "district": "sydsjaelland",
+      "district_name": "Sydsjællands og Lolland-Falsters Politi",
       "official": true,
       "nationwide": false,
-      "registration": "LN-OTS",
-      "callsign": "DOC03",
-      "aircraft_type": "EC45",
-      "track": 100.57,
-      "altitude_ft": 3050,
-      "speed_kt": 136.3,
-      "airborne": true,
-      "hex": "478cc8",
-      "ongoing": true
+      "subtype": "kø",
+      "reopening": "17-12-2026 kl. 18:45",
+      "reopening_at": "2026-12-17T17:45:00Z",
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
+    {
+      "id": "vd-2f3bf0009289a0cd",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Kør forsigtigt - Rute 13 fra Viborg mod Støvring mellem Binderup og Aars (Roldvej)",
+      "text": "Rute 13 fra Viborg mod Støvring mellem Binderup og Aars (Roldvej)\n Havareret køretøj, Pas på",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-17T17:21:00Z",
+      "updated_at": "2026-12-17T17:21:40Z",
+      "lat": 56.787346,
+      "lon": 9.598365,
+      "location_text": "Kør forsigtigt - Rute 13 fra Viborg mod Støvring mellem Binderup og Aars (Roldvej)",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "midtvestjylland",
+      "district_name": "Midt- og Vestjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "kø",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
     },
     {
       "id": "vd-ceaa1c500fa88770",
@@ -336,6 +346,34 @@
       "layer": "current-roadblocks.point"
     },
     {
+      "id": "odin-9baf703f44df3b83",
+      "category": "brand",
+      "type": "redning",
+      "title": "Min. forurening-v/FUH – Gladsaxe",
+      "text": "Beredskab: Beredskab Øst. Station: Gladsaxe. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Min. forurening-v/FUH.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-17T16:56:49Z",
+      "updated_at": "2026-12-17T16:56:49Z",
+      "lat": 55.735351,
+      "lon": 12.493668,
+      "location_text": "Gladsaxe (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Gladsaxe",
+      "beredskab": "Beredskab Øst",
+      "first_message": "Min. forurening-v/FUH",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
+    {
       "id": "vd-ad955094f46aa61f",
       "category": "trafik",
       "type": "faerdsel",
@@ -364,6 +402,36 @@
       "layer": "current-other-traffic-announcements.point"
     },
     {
+      "id": "gpd-196696",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud i Vojens",
+      "text": "13 kunder berørt. Elselskab: Elnetselskabet N1. Type: Uvarslet. ID 1116",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-12-17T17:30:00Z",
+      "updated_at": "2026-12-17T16:30:28Z",
+      "lat": 55.196705,
+      "lon": 9.328536,
+      "location_text": "Vojens",
+      "geometry": "circle",
+      "radius_m": 458.0,
+      "approximate": true,
+      "district": "sydsonderjylland",
+      "district_name": "Syd- og Sønderjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "customers": 13,
+      "utility": "Elnetselskabet N1",
+      "utility_phone": "(+45) 70 23 00 43",
+      "utility_web": "www.n1.dk",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-12-17T19:00:00",
+      "ongoing": true
+    },
+    {
       "id": "vd-b164a0abaae3d0ea",
       "category": "trafik",
       "type": "faerdsel",
@@ -390,6 +458,34 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
+    },
+    {
+      "id": "odin-dbb36667ca4be1f3",
+      "category": "brand",
+      "type": "redning",
+      "title": "Min. forurening-v/FUH – Christianshavn",
+      "text": "Beredskab: Hovedstadens Beredskab. Station: Christianshavn. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Min. forurening-v/FUH.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-17T16:27:56Z",
+      "updated_at": "2026-12-17T16:27:56Z",
+      "lat": 55.67543,
+      "lon": 12.592625,
+      "location_text": "Christianshavn (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Christianshavn",
+      "beredskab": "Hovedstadens Beredskab",
+      "first_message": "Min. forurening-v/FUH",
+      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "vd-49865386887905fa",
@@ -954,34 +1050,6 @@
       "layer": "current-other-traffic-announcements.point"
     },
     {
-      "id": "odin-6ce60c3c4d4ddf44",
-      "category": "brand",
-      "type": "brand",
-      "title": "Min. forurening-Mindre spild – Fredensborg",
-      "text": "Beredskab: Nordsjællands Brandvæsen. Station: Fredensborg. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Min. forurening-Mindre spild.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-17T13:08:39Z",
-      "updated_at": "2026-12-17T13:08:39Z",
-      "lat": 55.985302,
-      "lon": 12.421212,
-      "location_text": "Fredensborg (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "nordsjaelland",
-      "district_name": "Nordsjællands Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Fredensborg",
-      "beredskab": "Nordsjællands Brandvæsen",
-      "first_message": "Min. forurening-Mindre spild",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
       "id": "odin-3b5964fadba02942",
       "category": "brand",
       "type": "brand",
@@ -1063,34 +1131,6 @@
       "station": "Østerbro",
       "beredskab": "Hovedstadens Beredskab",
       "first_message": "Skraldespand i det fri-Brand",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "odin-3c3e11cac96931b8",
-      "category": "brand",
-      "type": "brand",
-      "title": "Bygn.brand-Institution – Horsens",
-      "text": "Beredskab: Sydøstjyllands Brandvæsen. Station: Horsens. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Bygn.brand-Institution.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-17T12:55:01Z",
-      "updated_at": "2026-12-17T12:55:01Z",
-      "lat": 55.852979,
-      "lon": 9.854561,
-      "location_text": "Horsens (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Horsens",
-      "beredskab": "Sydøstjyllands Brandvæsen",
-      "first_message": "Bygn.brand-Institution",
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
@@ -3165,34 +3205,6 @@
       "approximate": false,
       "district": "ostjylland",
       "district_name": "Østjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "kø",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "vd-25caf020d8c57fdf",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Kør forsigtigt - Rute 16 Hillerødmotorvejen mod København, frakørsel 8 Værløse",
-      "text": "Rute 16 Hillerødmotorvejen mod København, frakørsel 8 Værløse\n Havareret køretøj, Pas på",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-16T17:15:00Z",
-      "updated_at": "2026-12-16T17:15:06Z",
-      "lat": 55.781456,
-      "lon": 12.394667,
-      "location_text": "Kør forsigtigt - Rute 16 Hillerødmotorvejen mod København, frakørsel 8 Værløse",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "nordsjaelland",
-      "district_name": "Nordsjællands Politi",
       "official": true,
       "nationwide": false,
       "subtype": "kø",
