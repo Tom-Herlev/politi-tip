@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T23:16:30Z",
-  "generated_at_copenhagen": "2026-12-18T00:16:30+01:00",
+  "generated_at": "2026-12-17T23:50:41Z",
+  "generated_at_copenhagen": "2026-12-18T00:50:41+01:00",
   "newest_rss": "2026-12-17T20:36:17Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 32
+      "count": 31
     },
     {
       "id": "vestegnen",
@@ -125,7 +125,7 @@
       "short": "Fyn",
       "handle": "FynsPoliti",
       "default_on": false,
-      "count": 17
+      "count": 18
     },
     {
       "id": "sydsonderjylland",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 16
+      "count": 15
     },
     {
       "id": "ostjylland",
@@ -178,24 +178,24 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 272,
-    "with_coordinates": 219,
+    "incidents": 271,
+    "with_coordinates": 218,
     "without_coordinates": 53,
     "by_type": {
       "brand": 28,
       "faerdsel": 108,
       "politi": 71,
       "redning": 5,
-      "andet": 60
+      "andet": 59
     },
     "by_category": {
       "brand": 20,
       "trafik": 57,
       "politi": 185,
-      "strom": 9,
+      "strom": 8,
       "vejr": 1
     },
-    "elapsed_seconds": 14.4
+    "elapsed_seconds": 11.2
   },
   "sources_status": {
     "politiupdate": {
@@ -218,7 +218,7 @@
     },
     "elnet": {
       "ok": true,
-      "count": 9,
+      "count": 8,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -261,6 +261,62 @@
     }
   ],
   "incidents": [
+    {
+      "id": "odin-ea35d396b14ab10f",
+      "category": "brand",
+      "type": "brand",
+      "title": "Eftersyn – Åsum - Odense",
+      "text": "Beredskab: Beredskab Fyn. Station: Åsum - Odense. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Eftersyn.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-17T23:09:09Z",
+      "updated_at": "2026-12-17T23:09:09Z",
+      "lat": 55.40013,
+      "lon": 10.417761,
+      "location_text": "Åsum - Odense (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "fyn",
+      "district_name": "Fyns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": true,
+      "station": "Åsum - Odense",
+      "beredskab": "Beredskab Fyn",
+      "first_message": "Eftersyn",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
+    {
+      "id": "odin-94015c8537d1ff46",
+      "category": "brand",
+      "type": "brand",
+      "title": "Bygn.brand-Lejlighed – Vesterbro",
+      "text": "Beredskab: Hovedstadens Beredskab. Station: Vesterbro. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Bygn.brand-Lejlighed.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-17T23:00:52Z",
+      "updated_at": "2026-12-17T23:00:52Z",
+      "lat": 55.657183,
+      "lon": 12.538031,
+      "location_text": "Vesterbro (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Vesterbro",
+      "beredskab": "Hovedstadens Beredskab",
+      "first_message": "Bygn.brand-Lejlighed",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
     {
       "id": "odin-e32e96aad9280fe7",
       "category": "brand",
@@ -1128,62 +1184,6 @@
       "outage_type": "Uvarslet",
       "expected_back": "2026-12-17T21:30:00",
       "ongoing": true
-    },
-    {
-      "id": "odin-d4749f2e26bea444",
-      "category": "brand",
-      "type": "brand",
-      "title": "Brandalarm – Hovedbrandstationen",
-      "text": "Beredskab: Hovedstadens Beredskab. Station: Hovedbrandstationen. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Brandalarm.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-17T15:38:13Z",
-      "updated_at": "2026-12-17T15:38:13Z",
-      "lat": 55.674664,
-      "lon": 12.571536,
-      "location_text": "Hovedbrandstationen (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Hovedbrandstationen",
-      "beredskab": "Hovedstadens Beredskab",
-      "first_message": "Brandalarm",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "odin-12b817cf050ea5ca",
-      "category": "brand",
-      "type": "brand",
-      "title": "Brandalarm – Tårnby",
-      "text": "Beredskab: Tårnby Brandvæsen. Station: Tårnby. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Brandalarm.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-17T15:22:31Z",
-      "updated_at": "2026-12-17T15:22:31Z",
-      "lat": 55.631588,
-      "lon": 12.621963,
-      "location_text": "Tårnby (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Tårnby",
-      "beredskab": "Tårnby Brandvæsen",
-      "first_message": "Brandalarm",
-      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "vd-8c2272a5cace656f",
@@ -2724,36 +2724,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "gpd-196648",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Holstebro",
-      "text": "57 kunder berørt. Elselskab: NOE Net A/S. Type: Uvarslet. Vi beklager ulejligheden. Venlig hilsen NOE NET A/S",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-17T05:20:00Z",
-      "updated_at": "2026-12-17T04:23:20Z",
-      "lat": 56.363258,
-      "lon": 8.696494,
-      "location_text": "Holstebro",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "midtvestjylland",
-      "district_name": "Midt- og Vestjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 57,
-      "utility": "NOE Net A/S",
-      "utility_phone": "(+45) 96 11 10 00",
-      "utility_web": "www.noe.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-17T10:00:00",
-      "ongoing": true
     },
     {
       "id": "vd-660bd4a248262136",
