@@ -5545,5 +5545,21 @@
     "label": "Ebeltoft, Syddjurs Kommune, Region Midtjylland, 8400, Danmark",
     "source": "nominatim",
     "query": "Ebeltoft"
+  },
+  "b2a9a1fc91230f0b03d6c38558289df4b72b4e39": null,
+  "0747adba7d4f6c93bfb15d4a5c07696755097426": {
+    "lat": 55.67791,
+    "lon": 12.572812,
+    "label": "Nytorv 1F, 1450 København K",
+    "source": "adressevaelger",
+    "query": "Nyt om røveri på Nørrebrogade"
+  },
+  "2299a4f82dcb084c7d386c756d5b79a606659c42": null,
+  "10f476d2d584bab62f11bba5e14e7db8c9914c0d": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Nr.Nebel"
   }
 }
