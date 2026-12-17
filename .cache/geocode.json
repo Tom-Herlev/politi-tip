@@ -5522,5 +5522,12 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation Brovst"
+  },
+  "80197e62d9231780fa4913a95c443db41807c8a9": {
+    "lat": 55.50705,
+    "lon": 9.301674,
+    "label": "Esbjergmotorvejen, Lejrskov, Kolding, Kolding Kommune, Region Syddanmark, 6640, Danmark",
+    "source": "nominatim",
+    "query": "Esbjergmotorvejen"
   }
 }
