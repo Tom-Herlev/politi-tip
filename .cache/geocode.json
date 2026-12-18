@@ -5634,5 +5634,12 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation St. Endelave"
+  },
+  "70ebd943dd2e28837971aa97be738d14dbf75a73": {
+    "lat": 55.732686,
+    "lon": 9.596111,
+    "label": "Haderslevvej 1, 7100 Vejle",
+    "source": "adressevaelger",
+    "query": "Haderslevvej Skodborg"
   }
 }
