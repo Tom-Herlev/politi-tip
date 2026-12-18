@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T23:50:41Z",
-  "generated_at_copenhagen": "2026-12-18T00:50:41+01:00",
+  "generated_at": "2026-12-18T00:34:08Z",
+  "generated_at_copenhagen": "2026-12-18T01:34:08+01:00",
   "newest_rss": "2026-12-17T20:36:17Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -195,7 +195,7 @@
       "strom": 8,
       "vejr": 1
     },
-    "elapsed_seconds": 11.2
+    "elapsed_seconds": 12.4
   },
   "sources_status": {
     "politiupdate": {
