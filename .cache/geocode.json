@@ -5604,5 +5604,35 @@
     "label": "Københavnervej 2, 7171 Uldum",
     "source": "adressevaelger",
     "query": "København Esbjerg"
+  },
+  "5f0d2aebc59f3be0c483e7768265b31fb681a03c": {
+    "lat": 56.150727,
+    "lon": 10.044506,
+    "label": "Aarhus Vest, Østjyske Motorvej, Årslev Mark, Aarhus, Aarhus Kommune, Region Midtjylland, 8462, Danmark",
+    "source": "nominatim",
+    "query": "Aarhus Vest"
+  },
+  "c351091b5ec924c375cfd78aad7aa319a5ad5003": {
+    "lat": 55.870053,
+    "lon": 9.850719,
+    "label": "FGU Sydøstjylland, Ane Staunings Vej, Hammersholm, Horsens, Horsens Kommune, Region Midtjylland, 8700, Danmark",
+    "source": "nominatim",
+    "query": "Sydøstjylland"
+  },
+  "c8a226d6c51326acc1d97b722f804bfcca584edd": null,
+  "f890fb9517a2f307f6e25ea748618b7191c69ab6": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Mou"
+  },
+  "a731bedbfe75e630f10a92998c591b70d5505688": null,
+  "e31db5b2349e81a6fd0829c5b1c5c2956c088b7e": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation St. Endelave"
   }
 }
