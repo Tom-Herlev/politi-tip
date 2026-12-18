@@ -5641,5 +5641,13 @@
     "label": "Haderslevvej 1, 7100 Vejle",
     "source": "adressevaelger",
     "query": "Haderslevvej Skodborg"
+  },
+  "2c63a77bbca0b07928c845d26df7d09b2c816b17": null,
+  "dcbd719d5a540b6aa48903135d4db1593c511588": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Ørnhøj/Aulum"
   }
 }
