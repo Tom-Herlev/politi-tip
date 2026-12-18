@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T23:09:13Z",
-  "generated_at_copenhagen": "2026-12-19T00:09:13+01:00",
+  "generated_at": "2026-12-18T23:43:39Z",
+  "generated_at_copenhagen": "2026-12-19T00:43:39+01:00",
   "newest_rss": "2026-12-18T21:07:25Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -133,7 +133,7 @@
       "short": "Syd- og Sønderjylland",
       "handle": "SjylPoliti",
       "default_on": false,
-      "count": 19
+      "count": 20
     },
     {
       "id": "sydostjylland",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 40
+      "count": 41
     },
     {
       "id": "midtvestjylland",
@@ -178,24 +178,25 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 270,
-    "with_coordinates": 220,
+    "incidents": 272,
+    "with_coordinates": 222,
     "without_coordinates": 50,
     "by_type": {
+      "redning": 4,
       "brand": 29,
+      "andet": 71,
       "faerdsel": 95,
-      "redning": 3,
-      "andet": 70,
       "politi": 73
     },
     "by_category": {
+      "helikopter": 1,
       "brand": 20,
+      "strom": 7,
       "politi": 185,
       "trafik": 44,
-      "strom": 6,
       "vejr": 15
     },
-    "elapsed_seconds": 15.2
+    "elapsed_seconds": 12.8
   },
   "sources_status": {
     "politiupdate": {
@@ -218,7 +219,7 @@
     },
     "elnet": {
       "ok": true,
-      "count": 6,
+      "count": 7,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -231,13 +232,26 @@
     },
     "adsb": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "endpoint": "https://api.adsb.lol/v2/lat/56.0/lon/10.0/dist/250",
       "error": null,
       "cors": false
     }
   },
-  "hems": [],
+  "hems": [
+    {
+      "registration": "LN-OTS",
+      "callsign": "DOC03",
+      "lat": 55.705478,
+      "lon": 9.182253,
+      "track": 170.82,
+      "altitude_ft": 1900,
+      "speed_kt": 100.3,
+      "airborne": true,
+      "type": "EC45",
+      "updated_at": "2026-12-18T23:43:39Z"
+    }
+  ],
   "hems_bases": [
     {
       "name": "Skive",
@@ -261,6 +275,38 @@
     }
   ],
   "incidents": [
+    {
+      "id": "hems-LN-OTS",
+      "category": "helikopter",
+      "type": "redning",
+      "title": "Akutlægehelikopter LN-OTS (DOC03)",
+      "text": "I luften. Type: EC45. Højde: 1900 ft. Fart: 100.3 kt. Kurs: 170.82°.",
+      "source": "adsb",
+      "source_label": "adsb.lol",
+      "source_url": "https://adsb.lol/",
+      "url": "https://adsb.lol/",
+      "published_at": "2026-12-18T23:43:39Z",
+      "updated_at": "2026-12-18T23:43:39Z",
+      "lat": 55.705478,
+      "lon": 9.182253,
+      "location_text": "Live position",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "sydostjylland",
+      "district_name": "Sydøstjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "registration": "LN-OTS",
+      "callsign": "DOC03",
+      "aircraft_type": "EC45",
+      "track": 170.82,
+      "altitude_ft": 1900,
+      "speed_kt": 100.3,
+      "airborne": true,
+      "hex": "478cc8",
+      "ongoing": true
+    },
     {
       "id": "odin-baf781a0521156d3",
       "category": "brand",
@@ -288,6 +334,36 @@
       "beredskab": "Østjyllands Brandvæsen",
       "first_message": "ISL-Forespørgsel",
       "attribution": "Kilde: www.odin.dk/112puls"
+    },
+    {
+      "id": "gpd-196789",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud i Rødekro",
+      "text": "6 kunder berørt. Elselskab: Elnetselskabet N1. Type: Uvarslet. Vi er på vej for at lokalisere fejlen. ID 638",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-12-18T23:30:00Z",
+      "updated_at": "2026-12-18T22:32:50Z",
+      "lat": 55.03031,
+      "lon": 9.229675,
+      "location_text": "Rødekro",
+      "geometry": "circle",
+      "radius_m": 1248.0,
+      "approximate": true,
+      "district": "sydsonderjylland",
+      "district_name": "Syd- og Sønderjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "customers": 6,
+      "utility": "Elnetselskabet N1",
+      "utility_phone": "(+45) 70 23 00 43",
+      "utility_web": "www.n1.dk",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-12-19T03:00:00",
+      "ongoing": true
     },
     {
       "id": "odin-4364888120f47ec5",
