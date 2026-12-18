@@ -5597,5 +5597,12 @@
     "label": "Høgevej 1, 6500 Vojens",
     "source": "adressevaelger",
     "query": "Høgevej Esbjerg"
+  },
+  "9dfd219c69fb874bc0d197b9e4edd542de4c908f": {
+    "lat": 55.825662,
+    "lon": 9.552892,
+    "label": "Københavnervej 2, 7171 Uldum",
+    "source": "adressevaelger",
+    "query": "København Esbjerg"
   }
 }
