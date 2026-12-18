@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T00:34:08Z",
-  "generated_at_copenhagen": "2026-12-18T01:34:08+01:00",
+  "generated_at": "2026-12-18T01:38:53Z",
+  "generated_at_copenhagen": "2026-12-18T02:38:53+01:00",
   "newest_rss": "2026-12-17T20:36:17Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -182,10 +182,10 @@
     "with_coordinates": 218,
     "without_coordinates": 53,
     "by_type": {
-      "brand": 28,
+      "brand": 29,
       "faerdsel": 108,
       "politi": 71,
-      "redning": 5,
+      "redning": 4,
       "andet": 59
     },
     "by_category": {
@@ -195,7 +195,7 @@
       "strom": 8,
       "vejr": 1
     },
-    "elapsed_seconds": 12.4
+    "elapsed_seconds": 12.0
   },
   "sources_status": {
     "politiupdate": {
@@ -261,6 +261,34 @@
     }
   ],
   "incidents": [
+    {
+      "id": "odin-fa821ef046b8029d",
+      "category": "brand",
+      "type": "brand",
+      "title": "ISL-Forespørgsel – Holstebro",
+      "text": "Beredskab: Nordvestjyllands Brandvæsen. Station: Holstebro. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: ISL-Forespørgsel.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-18T00:25:27Z",
+      "updated_at": "2026-12-18T00:25:27Z",
+      "lat": 55.708522,
+      "lon": 12.587481,
+      "location_text": "Holstebro (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": true,
+      "station": "Holstebro",
+      "beredskab": "Nordvestjyllands Brandvæsen",
+      "first_message": "ISL-Forespørgsel",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
     {
       "id": "odin-ea35d396b14ab10f",
       "category": "brand",
@@ -1098,34 +1126,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "odin-dbb36667ca4be1f3",
-      "category": "brand",
-      "type": "redning",
-      "title": "Min. forurening-v/FUH – Christianshavn",
-      "text": "Beredskab: Hovedstadens Beredskab. Station: Christianshavn. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Min. forurening-v/FUH.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-17T16:27:56Z",
-      "updated_at": "2026-12-17T16:27:56Z",
-      "lat": 55.67543,
-      "lon": 12.592625,
-      "location_text": "Christianshavn (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Christianshavn",
-      "beredskab": "Hovedstadens Beredskab",
-      "first_message": "Min. forurening-v/FUH",
-      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "vd-49865386887905fa",
@@ -7468,11 +7468,11 @@
       "nationwide": false
     },
     {
-      "id": "dmi-370755bcdc70b73f",
+      "id": "dmi-6e3df63be584e2ee",
       "category": "vejr",
       "type": "andet",
-      "title": "DMI-varsel",
-      "text": "DMI-varsel",
+      "title": "Tæt tåge på Sjælland",
+      "text": "Tæt tåge på Sjælland",
       "source": "dmi",
       "source_label": "DMI",
       "source_url": "https://www.dmi.dk/varsler",
