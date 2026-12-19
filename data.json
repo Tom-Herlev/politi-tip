@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T15:39:44Z",
-  "generated_at_copenhagen": "2026-12-19T16:39:44+01:00",
+  "generated_at": "2026-12-19T16:15:50Z",
+  "generated_at_copenhagen": "2026-12-19T17:15:50+01:00",
   "newest_rss": "2026-12-19T15:06:37Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 27
+      "count": 28
     },
     {
       "id": "vestegnen",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 28
+      "count": 27
     },
     {
       "id": "midtvestjylland",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 18
+      "count": 19
     },
     {
       "id": "ostjylland",
@@ -157,7 +157,7 @@
       "short": "Østjylland",
       "handle": "OjylPoliti",
       "default_on": false,
-      "count": 24
+      "count": 23
     },
     {
       "id": "nordjylland",
@@ -182,27 +182,27 @@
     "with_coordinates": 198,
     "without_coordinates": 49,
     "by_type": {
+      "brand": 27,
       "faerdsel": 77,
       "politi": 72,
-      "brand": 27,
       "andet": 67,
       "redning": 4
     },
     "by_category": {
+      "brand": 20,
       "trafik": 26,
       "politi": 181,
-      "brand": 20,
       "strom": 5,
       "vejr": 15
     },
-    "elapsed_seconds": 11.1
+    "elapsed_seconds": 10.2
   },
   "sources_status": {
     "politiupdate": {
       "ok": true,
       "count": 181,
       "endpoint": "https://via.ritzau.dk/rss/short-messages/latest?publisherId={id}",
-      "reused": false
+      "reused": true
     },
     "odin": {
       "ok": true,
@@ -261,6 +261,34 @@
     }
   ],
   "incidents": [
+    {
+      "id": "odin-248de57a07c5795c",
+      "category": "brand",
+      "type": "brand",
+      "title": "Eftersyn – Silkeborg",
+      "text": "Beredskab: Midtjysk Brand & Redning. Station: Silkeborg. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Eftersyn.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-19T15:38:21Z",
+      "updated_at": "2026-12-19T15:38:21Z",
+      "lat": 55.704779,
+      "lon": 12.585411,
+      "location_text": "Silkeborg (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": true,
+      "station": "Silkeborg",
+      "beredskab": "Midtjysk Brand & Redning",
+      "first_message": "Eftersyn",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
     {
       "id": "vd-e17d214e7782b6df",
       "category": "trafik",
@@ -368,6 +396,34 @@
       "approximate": false,
       "routine": false,
       "nationwide": false
+    },
+    {
+      "id": "odin-e186e66e70006ecf",
+      "category": "brand",
+      "type": "brand",
+      "title": "Bygn.brand-Villa/Rækkehus – Bjerringbro",
+      "text": "Beredskab: Midtjysk Brand & Redning. Station: Bjerringbro. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Bygn.brand-Villa/Rækkehus.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-19T14:38:05Z",
+      "updated_at": "2026-12-19T14:38:05Z",
+      "lat": 56.370869,
+      "lon": 9.630254,
+      "location_text": "Bjerringbro (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "midtvestjylland",
+      "district_name": "Midt- og Vestjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Bjerringbro",
+      "beredskab": "Midtjysk Brand & Redning",
+      "first_message": "Bygn.brand-Villa/Rækkehus",
+      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "odin-3c1fe81beaf4bddb",
@@ -1347,62 +1403,6 @@
       "station": "Hovedbrandstationen",
       "beredskab": "Hovedstadens Beredskab",
       "first_message": "Brandalarm",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "odin-08dae9e3ac66833c",
-      "category": "brand",
-      "type": "brand",
-      "title": "EL-instal.-Brand-Anlæg i det f – Grenaa",
-      "text": "Beredskab: Beredskab & Sikkerhed. Station: Grenaa. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: EL-instal.-Brand-Anlæg i det f.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-19T08:19:12Z",
-      "updated_at": "2026-12-19T08:19:12Z",
-      "lat": 56.413389,
-      "lon": 10.887615,
-      "location_text": "Grenaa (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "ostjylland",
-      "district_name": "Østjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Grenaa",
-      "beredskab": "Beredskab & Sikkerhed",
-      "first_message": "EL-instal.-Brand-Anlæg i det f",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "odin-803a33a8698bcf8a",
-      "category": "brand",
-      "type": "brand",
-      "title": "ISL-Forespørgsel – Horsens",
-      "text": "Beredskab: Sydøstjyllands Brandvæsen. Station: Horsens. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: ISL-Forespørgsel.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-19T08:02:09Z",
-      "updated_at": "2026-12-19T08:02:09Z",
-      "lat": 55.852979,
-      "lon": 9.854561,
-      "location_text": "Horsens (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": true,
-      "station": "Horsens",
-      "beredskab": "Sydøstjyllands Brandvæsen",
-      "first_message": "ISL-Forespørgsel",
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
