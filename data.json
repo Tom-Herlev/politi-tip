@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T10:41:31Z",
-  "generated_at_copenhagen": "2026-12-19T11:41:31+01:00",
+  "generated_at": "2026-12-19T11:13:40Z",
+  "generated_at_copenhagen": "2026-12-19T12:13:40+01:00",
   "newest_rss": "2026-12-19T10:06:51Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -101,7 +101,7 @@
       "short": "Nordsjælland",
       "handle": "NSJPoliti",
       "default_on": true,
-      "count": 23
+      "count": 24
     },
     {
       "id": "midtvestsjaelland",
@@ -178,31 +178,31 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 268,
-    "with_coordinates": 219,
+    "incidents": 269,
+    "with_coordinates": 220,
     "without_coordinates": 49,
     "by_type": {
-      "faerdsel": 93,
+      "faerdsel": 94,
       "brand": 29,
       "politi": 72,
       "andet": 71,
       "redning": 3
     },
     "by_category": {
-      "trafik": 42,
+      "trafik": 43,
       "politi": 183,
       "brand": 20,
       "strom": 8,
       "vejr": 15
     },
-    "elapsed_seconds": 10.5
+    "elapsed_seconds": 9.6
   },
   "sources_status": {
     "politiupdate": {
       "ok": true,
       "count": 183,
       "endpoint": "https://via.ritzau.dk/rss/short-messages/latest?publisherId={id}",
-      "reused": false
+      "reused": true
     },
     "odin": {
       "ok": true,
@@ -212,7 +212,7 @@
     },
     "vejdirektoratet": {
       "ok": true,
-      "count": 42,
+      "count": 43,
       "endpoint": "https://storage.googleapis.com/trafikkort-data/geojson/big-screen-events.json",
       "error": null
     },
@@ -261,6 +261,34 @@
     }
   ],
   "incidents": [
+    {
+      "id": "vd-be109248b137aee7",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Tabt gods - Rute 53 mellem Marbækvej og Ny Landerslevvej",
+      "text": "Rute 53 mellem Marbækvej og Ny Landerslevvej\n Tabt gods, Spor blokeret, Pas på",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-19T11:08:00Z",
+      "updated_at": "2026-12-19T11:08:30Z",
+      "lat": 55.81209,
+      "lon": 12.053947,
+      "location_text": "Tabt gods - Rute 53 mellem Marbækvej og Ny Landerslevvej",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "nordsjaelland",
+      "district_name": "Nordsjællands Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "tabt gods",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
     {
       "id": "vd-c3db324f050a695c",
       "category": "trafik",
@@ -2366,6 +2394,34 @@
       "layer": "current-other-traffic-announcements.point"
     },
     {
+      "id": "vd-f743500d121d0e3a",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Advarsel - E45 Sønderjyske Motorvej fra Kolding mod Skærup mellem <63> Bramdrupdam og <62> Kolding Ø",
+      "text": "E45 Sønderjyske Motorvej fra Kolding mod Skærup mellem <63> Bramdrupdam og <62> Kolding Ø\n Skader på vejbelægning, Hul i vejen, Spor spærret",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-18T09:59:00Z",
+      "updated_at": "2026-12-18T11:20:52Z",
+      "lat": 55.51818,
+      "lon": 9.439709,
+      "location_text": "Advarsel - E45 Sønderjyske Motorvej fra Kolding mod Skærup mellem <63> Bramdrupdam og <62> Kolding Ø",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "sydostjylland",
+      "district_name": "Sydøstjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "spærring",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
+    {
       "id": "pu-15359670",
       "source": "politiupdate",
       "source_label": "POLITI UPDATE",
@@ -2390,34 +2446,6 @@
       "approximate": false,
       "routine": false,
       "nationwide": false
-    },
-    {
-      "id": "vd-f743500d121d0e3a",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Advarsel - E45 Sønderjyske Motorvej fra Kolding mod Skærup mellem <63> Bramdrupdam og <62> Kolding Ø",
-      "text": "E45 Sønderjyske Motorvej fra Kolding mod Skærup mellem <63> Bramdrupdam og <62> Kolding Ø\n Skader på vejbelægning, Hul i vejen, Spor spærret",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-18T09:59:00Z",
-      "updated_at": "2026-12-18T11:04:17Z",
-      "lat": 55.531395,
-      "lon": 9.487143,
-      "location_text": "Advarsel - E45 Sønderjyske Motorvej fra Kolding mod Skærup mellem <63> Bramdrupdam og <62> Kolding Ø",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "spærring",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
     },
     {
       "id": "pu-15360426",
