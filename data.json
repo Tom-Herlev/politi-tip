@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T03:42:40Z",
-  "generated_at_copenhagen": "2026-12-19T04:42:40+01:00",
+  "generated_at": "2026-12-19T04:24:59Z",
+  "generated_at_copenhagen": "2026-12-19T05:24:59+01:00",
   "newest_rss": "2026-12-18T21:07:25Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 27
+      "count": 28
     },
     {
       "id": "sydsjaelland",
@@ -178,24 +178,24 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 272,
-    "with_coordinates": 222,
+    "incidents": 273,
+    "with_coordinates": 223,
     "without_coordinates": 50,
     "by_type": {
+      "andet": 71,
       "faerdsel": 97,
-      "andet": 70,
       "brand": 30,
       "politi": 73,
       "redning": 2
     },
     "by_category": {
+      "strom": 7,
       "trafik": 46,
-      "strom": 6,
       "brand": 20,
       "politi": 185,
       "vejr": 15
     },
-    "elapsed_seconds": 11.2
+    "elapsed_seconds": 11.8
   },
   "sources_status": {
     "politiupdate": {
@@ -218,7 +218,7 @@
     },
     "elnet": {
       "ok": true,
-      "count": 6,
+      "count": 7,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -261,6 +261,36 @@
     }
   ],
   "incidents": [
+    {
+      "id": "gpd-196809",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud Slagelse",
+      "text": "28 kunder berørt. Elselskab: Cerius A/S. Type: Uvarslet. Årsag endnu ukendt",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-12-19T04:23:19Z",
+      "updated_at": "2026-12-19T03:23:41Z",
+      "lat": 55.391123,
+      "lon": 11.326179,
+      "location_text": "Slagelse",
+      "geometry": "circle",
+      "radius_m": 100,
+      "approximate": true,
+      "district": "midtvestsjaelland",
+      "district_name": "Midt- og Vestsjællands Politi",
+      "official": true,
+      "nationwide": false,
+      "customers": 28,
+      "utility": "Cerius A/S",
+      "utility_phone": "(+45) 70 29 20 24",
+      "utility_web": "www.cerius.dk",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-12-19T07:23:19.947",
+      "ongoing": true
+    },
     {
       "id": "vd-8be715fe4041475e",
       "category": "trafik",
