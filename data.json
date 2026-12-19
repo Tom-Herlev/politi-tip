@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T06:21:27Z",
-  "generated_at_copenhagen": "2026-12-19T07:21:27+01:00",
+  "generated_at": "2026-12-19T07:22:46Z",
+  "generated_at_copenhagen": "2026-12-19T08:22:46+01:00",
   "newest_rss": "2026-12-19T06:07:44Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 35
+      "count": 34
     },
     {
       "id": "vestegnen",
@@ -93,7 +93,7 @@
       "short": "Vestegnen",
       "handle": "VestegnsPoliti",
       "default_on": true,
-      "count": 18
+      "count": 17
     },
     {
       "id": "nordsjaelland",
@@ -133,7 +133,7 @@
       "short": "Syd- og Sønderjylland",
       "handle": "SjylPoliti",
       "default_on": false,
-      "count": 20
+      "count": 19
     },
     {
       "id": "sydostjylland",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 39
+      "count": 38
     },
     {
       "id": "midtvestjylland",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 20
+      "count": 21
     },
     {
       "id": "ostjylland",
@@ -178,31 +178,32 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 274,
-    "with_coordinates": 225,
+    "incidents": 271,
+    "with_coordinates": 222,
     "without_coordinates": 49,
     "by_type": {
-      "faerdsel": 98,
-      "brand": 30,
-      "andet": 72,
-      "politi": 72,
-      "redning": 2
+      "redning": 4,
+      "faerdsel": 96,
+      "brand": 29,
+      "andet": 70,
+      "politi": 72
     },
     "by_category": {
-      "politi": 184,
+      "helikopter": 1,
       "brand": 20,
-      "strom": 9,
-      "trafik": 46,
+      "politi": 184,
+      "strom": 7,
+      "trafik": 44,
       "vejr": 15
     },
-    "elapsed_seconds": 9.9
+    "elapsed_seconds": 8.9
   },
   "sources_status": {
     "politiupdate": {
       "ok": true,
       "count": 184,
       "endpoint": "https://via.ritzau.dk/rss/short-messages/latest?publisherId={id}",
-      "reused": false
+      "reused": true
     },
     "odin": {
       "ok": true,
@@ -212,13 +213,13 @@
     },
     "vejdirektoratet": {
       "ok": true,
-      "count": 46,
+      "count": 44,
       "endpoint": "https://storage.googleapis.com/trafikkort-data/geojson/big-screen-events.json",
       "error": null
     },
     "elnet": {
       "ok": true,
-      "count": 9,
+      "count": 7,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -231,13 +232,26 @@
     },
     "adsb": {
       "ok": true,
-      "count": 0,
+      "count": 1,
       "endpoint": "https://api.adsb.lol/v2/lat/56.0/lon/10.0/dist/250",
       "error": null,
       "cors": false
     }
   },
-  "hems": [],
+  "hems": [
+    {
+      "registration": "LN-OUL",
+      "callsign": null,
+      "lat": 57.028493,
+      "lon": 9.238527,
+      "track": 92.6,
+      "altitude_ft": 1425,
+      "speed_kt": 110.1,
+      "airborne": true,
+      "type": "EC35",
+      "updated_at": "2026-12-19T07:22:46Z"
+    }
+  ],
   "hems_bases": [
     {
       "name": "Skive",
@@ -261,6 +275,66 @@
     }
   ],
   "incidents": [
+    {
+      "id": "hems-LN-OUL",
+      "category": "helikopter",
+      "type": "redning",
+      "title": "Akutlægehelikopter LN-OUL",
+      "text": "I luften. Type: EC35. Højde: 1425 ft. Fart: 110.1 kt. Kurs: 92.6°.",
+      "source": "adsb",
+      "source_label": "adsb.lol",
+      "source_url": "https://adsb.lol/",
+      "url": "https://adsb.lol/",
+      "published_at": "2026-12-19T07:22:46Z",
+      "updated_at": "2026-12-19T07:22:46Z",
+      "lat": 57.028493,
+      "lon": 9.238527,
+      "location_text": "Live position",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "midtvestjylland",
+      "district_name": "Midt- og Vestjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "registration": "LN-OUL",
+      "callsign": null,
+      "aircraft_type": "EC35",
+      "track": 92.6,
+      "altitude_ft": 1425,
+      "speed_kt": 110.1,
+      "airborne": true,
+      "hex": "47becb",
+      "ongoing": true
+    },
+    {
+      "id": "odin-6965cc45474c4a9e",
+      "category": "brand",
+      "type": "redning",
+      "title": "Min. forurening-v/FUH – Aarhus C",
+      "text": "Beredskab: Østjyllands Brandvæsen. Station: Aarhus C. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Min. forurening-v/FUH.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-19T06:42:49Z",
+      "updated_at": "2026-12-19T06:42:49Z",
+      "lat": 55.733041,
+      "lon": 9.600019,
+      "location_text": "Aarhus C (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "sydostjylland",
+      "district_name": "Sydøstjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Aarhus C",
+      "beredskab": "Østjyllands Brandvæsen",
+      "first_message": "Min. forurening-v/FUH",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
     {
       "id": "pu-15361843",
       "source": "politiupdate",
@@ -372,36 +446,6 @@
       "beredskab": "Hovedstadens Beredskab",
       "first_message": "Brandalarm",
       "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "gpd-196812",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Glostrup, Brøndby",
-      "text": "2019 kunder berørt. Elselskab: Radius Elnet A/S. Type: Uvarslet. Driftsfejl",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-19T05:30:02Z",
-      "updated_at": "2026-12-19T04:31:01Z",
-      "lat": 55.660719,
-      "lon": 12.398192,
-      "location_text": "Glostrup, Brøndby",
-      "geometry": "circle",
-      "radius_m": 349.0,
-      "approximate": true,
-      "district": "vestegnen",
-      "district_name": "Københavns Vestegns Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 2019,
-      "utility": "Radius Elnet A/S",
-      "utility_phone": "(+45) 70 20 58 00",
-      "utility_web": "www.radiuselnet.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-19T09:30:00",
-      "ongoing": true
     },
     {
       "id": "gpd-196810",
@@ -998,34 +1042,6 @@
       "approximate": false,
       "routine": false,
       "nationwide": false
-    },
-    {
-      "id": "odin-c90737db5393d92e",
-      "category": "brand",
-      "type": "brand",
-      "title": "ISL-Forespørgsel – Tønder",
-      "text": "Beredskab: Brand & Redning Sønderjylland. Station: Tønder. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: ISL-Forespørgsel.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-18T21:02:29Z",
-      "updated_at": "2026-12-18T21:02:29Z",
-      "lat": 54.947869,
-      "lon": 8.869344,
-      "location_text": "Tønder (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "sydsonderjylland",
-      "district_name": "Syd- og Sønderjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": true,
-      "station": "Tønder",
-      "beredskab": "Brand & Redning Sønderjylland",
-      "first_message": "ISL-Forespørgsel",
-      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "odin-8a552c2f0349a7f4",
@@ -2172,36 +2188,6 @@
       "layer": "current-other-traffic-announcements.point"
     },
     {
-      "id": "gpd-196751",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i København K",
-      "text": "183 kunder berørt. Elselskab: Radius Elnet A/S. Type: Uvarslet. Driftsfejl",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-18T12:24:57Z",
-      "updated_at": "2026-12-18T11:25:01Z",
-      "lat": 55.675543,
-      "lon": 12.598561,
-      "location_text": "København K",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 183,
-      "utility": "Radius Elnet A/S",
-      "utility_phone": "(+45) 70 20 58 00",
-      "utility_web": "www.radiuselnet.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-19T01:00:00",
-      "ongoing": true
-    },
-    {
       "id": "pu-15359670",
       "source": "politiupdate",
       "source_label": "POLITI UPDATE",
@@ -2660,62 +2646,6 @@
       "warning_category": "2; yellow; Moderate",
       "valid_to": "2026-12-18T06:23:03Z",
       "ongoing": true
-    },
-    {
-      "id": "vd-63d47ac23445c12a",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Advarsel - Rute 13 fra Viborg mod Vejle mellem Nørre Snede Ø og Tørring",
-      "text": "Rute 13 fra Viborg mod Vejle mellem Nørre Snede Ø og Tørring\n Havareret køretøj, Nedsæt hastigheden, Kan passeres med forsigtighed\n Havareret bil står på striben mod vejen.",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-18T05:41:00Z",
-      "updated_at": "2026-12-18T06:00:36Z",
-      "lat": 55.848972,
-      "lon": 9.474747,
-      "location_text": "Advarsel - Rute 13 fra Viborg mod Vejle mellem Nørre Snede Ø og Tørring",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "kø",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "vd-5f291b699847ec34",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Advarsel - Rute 13 fra Viborg mod Vejle mellem Nørre Snede Ø og Tørring",
-      "text": "Rute 13 fra Viborg mod Vejle mellem Nørre Snede Ø og Tørring\n Havareret køretøj, Nedsæt hastigheden\n Havareret bil står på striben mod vejen.",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-18T05:41:00Z",
-      "updated_at": "2026-12-18T05:41:30Z",
-      "lat": 55.848972,
-      "lon": 9.474747,
-      "location_text": "Advarsel - Rute 13 fra Viborg mod Vejle mellem Nørre Snede Ø og Tørring",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "kø",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
     },
     {
       "id": "meteo-0f62d94bc58759b6",
