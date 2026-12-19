@@ -5651,5 +5651,12 @@
     "query": "brandstation Ørnhøj/Aulum"
   },
   "6da4e6927a669d2c43b0cd542a37e05cfdaa9514": null,
-  "b92bd86bd339b1e1310e45e342bab890606709ea": null
+  "b92bd86bd339b1e1310e45e342bab890606709ea": null,
+  "7945c3376197185991f298e0e1c3816bb95d58a6": {
+    "lat": 56.141059,
+    "lon": 10.19615,
+    "label": "Marselis Boulevard, Langenæs, Frederiksbjerg, Aarhus, Aarhus Kommune, Region Midtjylland, 8000, Danmark",
+    "source": "nominatim",
+    "query": "Marselis Boulevard"
+  }
 }
