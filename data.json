@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T09:27:03Z",
-  "generated_at_copenhagen": "2026-12-19T10:27:03+01:00",
+  "generated_at": "2026-12-19T10:06:37Z",
+  "generated_at_copenhagen": "2026-12-19T11:06:37+01:00",
   "newest_rss": "2026-12-19T08:37:35Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 31
+      "count": 30
     },
     {
       "id": "vestegnen",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 29
+      "count": 30
     },
     {
       "id": "sydsjaelland",
@@ -183,19 +183,19 @@
     "without_coordinates": 49,
     "by_type": {
       "faerdsel": 93,
-      "politi": 73,
       "brand": 29,
+      "politi": 73,
       "andet": 71,
       "redning": 3
     },
     "by_category": {
       "trafik": 42,
-      "politi": 184,
       "brand": 20,
+      "politi": 184,
       "strom": 8,
       "vejr": 15
     },
-    "elapsed_seconds": 14.3
+    "elapsed_seconds": 13.5
   },
   "sources_status": {
     "politiupdate": {
@@ -288,6 +288,34 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
+    },
+    {
+      "id": "odin-5c0f4b94af508312",
+      "category": "brand",
+      "type": "brand",
+      "title": "Brand-Bil i det fri – Slagelse BV",
+      "text": "Beredskab: Slagelse Brand og Redning. Station: Slagelse BV. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Brand-Bil i det fri.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-19T09:13:47Z",
+      "updated_at": "2026-12-19T09:13:47Z",
+      "lat": 55.374455,
+      "lon": 11.388269,
+      "location_text": "Slagelse BV (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "midtvestsjaelland",
+      "district_name": "Midt- og Vestsjællands Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Slagelse BV",
+      "beredskab": "Slagelse Brand og Redning",
+      "first_message": "Brand-Bil i det fri",
+      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "vd-6a46a3d6b26810dd",
@@ -624,7 +652,7 @@
       "utility_phone": "(+45) 70 29 20 24",
       "utility_web": "www.cerius.dk",
       "outage_type": "Uvarslet",
-      "expected_back": "2026-12-19T10:00:00",
+      "expected_back": "2026-12-19T12:30:00",
       "ongoing": true
     },
     {
@@ -712,7 +740,7 @@
       "utility_phone": "(+45) 70 29 20 24",
       "utility_web": "www.cerius.dk",
       "outage_type": "Uvarslet",
-      "expected_back": "2026-12-19T09:00:00",
+      "expected_back": "2026-12-19T11:45:00",
       "ongoing": true
     },
     {
@@ -1167,34 +1195,6 @@
       "station": "Randers",
       "beredskab": "Beredskab & Sikkerhed",
       "first_message": "Bygn.brand-Villa/Rækkehus",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "odin-c5b49ccd95ac3db1",
-      "category": "brand",
-      "type": "brand",
-      "title": "Skraldespand i det fri-Brand – Tomsgården",
-      "text": "Beredskab: Hovedstadens Beredskab. Station: Tomsgården. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Skraldespand i det fri-Brand.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-18T21:37:25Z",
-      "updated_at": "2026-12-18T21:37:25Z",
-      "lat": 55.607152,
-      "lon": 12.621821,
-      "location_text": "Tomsgården (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Tomsgården",
-      "beredskab": "Hovedstadens Beredskab",
-      "first_message": "Skraldespand i det fri-Brand",
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
