@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T03:00:39Z",
-  "generated_at_copenhagen": "2026-12-19T04:00:39+01:00",
+  "generated_at": "2026-12-19T03:42:40Z",
+  "generated_at_copenhagen": "2026-12-19T04:42:40+01:00",
   "newest_rss": "2026-12-18T21:07:25Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 26
+      "count": 27
     },
     {
       "id": "sydsjaelland",
@@ -178,24 +178,24 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 271,
-    "with_coordinates": 221,
+    "incidents": 272,
+    "with_coordinates": 222,
     "without_coordinates": 50,
     "by_type": {
       "faerdsel": 97,
+      "andet": 70,
       "brand": 30,
-      "andet": 69,
       "politi": 73,
       "redning": 2
     },
     "by_category": {
       "trafik": 46,
+      "strom": 6,
       "brand": 20,
-      "strom": 5,
       "politi": 185,
       "vejr": 15
     },
-    "elapsed_seconds": 13.3
+    "elapsed_seconds": 11.2
   },
   "sources_status": {
     "politiupdate": {
@@ -218,7 +218,7 @@
     },
     "elnet": {
       "ok": true,
-      "count": 5,
+      "count": 6,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -288,6 +288,36 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
+    },
+    {
+      "id": "gpd-196808",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud Roskilde",
+      "text": "62 kunder berørt. Elselskab: Cerius A/S. Type: Uvarslet. Årsag endnu ukendt",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-12-19T03:39:08Z",
+      "updated_at": "2026-12-19T02:39:33Z",
+      "lat": 55.64518,
+      "lon": 12.065961,
+      "location_text": "Roskilde",
+      "geometry": "circle",
+      "radius_m": 100,
+      "approximate": true,
+      "district": "midtvestsjaelland",
+      "district_name": "Midt- og Vestsjællands Politi",
+      "official": true,
+      "nationwide": false,
+      "customers": 62,
+      "utility": "Cerius A/S",
+      "utility_phone": "(+45) 70 29 20 24",
+      "utility_web": "www.cerius.dk",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-12-19T06:39:08.357",
+      "ongoing": true
     },
     {
       "id": "odin-c6d334f0adcf6a7e",
