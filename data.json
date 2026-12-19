@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T08:50:27Z",
-  "generated_at_copenhagen": "2026-12-19T09:50:27+01:00",
+  "generated_at": "2026-12-19T09:27:03Z",
+  "generated_at_copenhagen": "2026-12-19T10:27:03+01:00",
   "newest_rss": "2026-12-19T08:37:35Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -133,7 +133,7 @@
       "short": "Syd- og Sønderjylland",
       "handle": "SjylPoliti",
       "default_on": false,
-      "count": 19
+      "count": 20
     },
     {
       "id": "sydostjylland",
@@ -157,7 +157,7 @@
       "short": "Østjylland",
       "handle": "OjylPoliti",
       "default_on": false,
-      "count": 25
+      "count": 26
     },
     {
       "id": "nordjylland",
@@ -165,7 +165,7 @@
       "short": "Nordjylland",
       "handle": "NjylPoliti",
       "default_on": false,
-      "count": 18
+      "count": 17
     },
     {
       "id": "bornholm",
@@ -178,31 +178,31 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 268,
-    "with_coordinates": 219,
+    "incidents": 269,
+    "with_coordinates": 220,
     "without_coordinates": 49,
     "by_type": {
       "faerdsel": 93,
       "politi": 73,
       "brand": 29,
-      "redning": 3,
-      "andet": 70
+      "andet": 71,
+      "redning": 3
     },
     "by_category": {
       "trafik": 42,
       "politi": 184,
       "brand": 20,
-      "strom": 7,
+      "strom": 8,
       "vejr": 15
     },
-    "elapsed_seconds": 13.0
+    "elapsed_seconds": 14.3
   },
   "sources_status": {
     "politiupdate": {
       "ok": true,
       "count": 184,
       "endpoint": "https://via.ritzau.dk/rss/short-messages/latest?publisherId={id}",
-      "reused": false
+      "reused": true
     },
     "odin": {
       "ok": true,
@@ -218,7 +218,7 @@
     },
     "elnet": {
       "ok": true,
-      "count": 7,
+      "count": 8,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -261,6 +261,34 @@
     }
   ],
   "incidents": [
+    {
+      "id": "vd-f048e3ae0ddfaadd",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Dødt dyr på vejen - Rute 501 Aarhus Syd Motorvejen fra Østjyske Motorvej (E45) mod Aarhus C mellem <2> Hasselager Ø og <3> Viby",
+      "text": "Rute 501 Aarhus Syd Motorvejen fra Østjyske Motorvej (E45) mod Aarhus C mellem <2> Hasselager Ø og <3> Viby\n Dødt dyr på vejen, Spor spærret\n Venstre spor, \nVejhjælp er på stedet",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-19T09:06:00Z",
+      "updated_at": "2026-12-19T09:25:15Z",
+      "lat": 56.12509,
+      "lon": 10.120227,
+      "location_text": "Dødt dyr på vejen - Rute 501 Aarhus Syd Motorvejen fra Østjyske Motorvej (E45) mod Aarhus C mellem <2> Hasselager Ø og <3> Viby",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "ostjylland",
+      "district_name": "Østjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "spærring",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
     {
       "id": "vd-6a46a3d6b26810dd",
       "category": "trafik",
@@ -316,6 +344,34 @@
       "nationwide": false
     },
     {
+      "id": "odin-af82b85aa3b781f6",
+      "category": "brand",
+      "type": "brand",
+      "title": "Brandalarm – Hovedbrandstationen",
+      "text": "Beredskab: Hovedstadens Beredskab. Station: Hovedbrandstationen. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Brandalarm.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-19T08:30:35Z",
+      "updated_at": "2026-12-19T08:30:35Z",
+      "lat": 55.674664,
+      "lon": 12.571536,
+      "location_text": "Hovedbrandstationen (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Hovedbrandstationen",
+      "beredskab": "Hovedstadens Beredskab",
+      "first_message": "Brandalarm",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
+    {
       "id": "odin-08dae9e3ac66833c",
       "category": "brand",
       "type": "brand",
@@ -342,6 +398,36 @@
       "beredskab": "Beredskab & Sikkerhed",
       "first_message": "EL-instal.-Brand-Anlæg i det f",
       "attribution": "Kilde: www.odin.dk/112puls"
+    },
+    {
+      "id": "gpd-196815",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud i Fanø",
+      "text": "6 kunder berørt. Elselskab: Elnetselskabet N1. Type: Uvarslet. Vi er på vej for at lokalisere fejlen. ID1349",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-12-19T09:00:00Z",
+      "updated_at": "2026-12-19T08:02:23Z",
+      "lat": 55.441254,
+      "lon": 8.396412,
+      "location_text": "Fanø",
+      "geometry": "circle",
+      "radius_m": 100,
+      "approximate": true,
+      "district": "sydsonderjylland",
+      "district_name": "Syd- og Sønderjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "customers": 6,
+      "utility": "Elnetselskabet N1",
+      "utility_phone": "(+45) 70 23 00 43",
+      "utility_web": "www.n1.dk",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-12-19T13:00:00",
+      "ongoing": true
     },
     {
       "id": "odin-803a33a8698bcf8a",
@@ -684,7 +770,7 @@
       "utility_phone": "(+45) 70 29 20 24",
       "utility_web": "www.cerius.dk",
       "outage_type": "Uvarslet",
-      "expected_back": "2026-12-19T10:00:00",
+      "expected_back": "2026-12-19T11:45:00",
       "ongoing": true
     },
     {
@@ -781,7 +867,7 @@
       "source_label": "Green Power Denmark / Elnet",
       "source_url": "https://elnet.dk/",
       "url": "https://elnet.dk/",
-      "published_at": "2026-12-19T02:49:58Z",
+      "published_at": "2026-12-19T02:49:00Z",
       "updated_at": "2026-12-19T01:50:02Z",
       "lat": 55.690771,
       "lon": 12.544036,
@@ -798,7 +884,7 @@
       "utility_phone": "(+45) 70 20 58 00",
       "utility_web": "www.radiuselnet.dk",
       "outage_type": "Uvarslet",
-      "expected_back": "2026-12-19T09:00:00",
+      "expected_back": "2026-12-19T11:30:00",
       "ongoing": true
     },
     {
@@ -1192,34 +1278,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "odin-12e9a5b2bc8c085e",
-      "category": "brand",
-      "type": "brand",
-      "title": "Brandalarm – Østerbro",
-      "text": "Beredskab: Hovedstadens Beredskab. Station: Østerbro. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Brandalarm.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-18T19:59:28Z",
-      "updated_at": "2026-12-18T19:59:28Z",
-      "lat": 55.70155,
-      "lon": 12.590904,
-      "location_text": "Østerbro (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Østerbro",
-      "beredskab": "Hovedstadens Beredskab",
-      "first_message": "Brandalarm",
-      "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
       "id": "vd-bdd772d5a47bb849",
@@ -2405,34 +2463,6 @@
       "approximate": false,
       "district": "midtvestsjaelland",
       "district_name": "Midt- og Vestsjællands Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "tabt gods",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "vd-b2f222bc490ba9e6",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Tabt gods - E45 Frederikshavnmotorvejen fra Nørresundby mod Sæby mellem <20> Bouet og <19> Vodskov",
-      "text": "E45 Frederikshavnmotorvejen fra Nørresundby mod Sæby mellem <20> Bouet og <19> Vodskov\n Tabt gods, Pas på, Spor spærret\n Vejhjælp er på stedet, \nHøjre spor",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-18T08:13:00Z",
-      "updated_at": "2026-12-18T08:53:23Z",
-      "lat": 57.089706,
-      "lon": 9.985777,
-      "location_text": "Tabt gods - E45 Frederikshavnmotorvejen fra Nørresundby mod Sæby mellem <20> Bouet og <19> Vodskov",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "nordjylland",
-      "district_name": "Nordjyllands Politi",
       "official": true,
       "nationwide": false,
       "subtype": "tabt gods",
