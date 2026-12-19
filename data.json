@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T05:07:37Z",
-  "generated_at_copenhagen": "2026-12-19T06:07:37+01:00",
+  "generated_at": "2026-12-19T05:46:55Z",
+  "generated_at_copenhagen": "2026-12-19T06:46:55+01:00",
   "newest_rss": "2026-12-19T04:34:18Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -93,7 +93,7 @@
       "short": "Vestegnen",
       "handle": "VestegnsPoliti",
       "default_on": true,
-      "count": 17
+      "count": 18
     },
     {
       "id": "nordsjaelland",
@@ -178,31 +178,31 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 275,
-    "with_coordinates": 225,
+    "incidents": 276,
+    "with_coordinates": 226,
     "without_coordinates": 50,
     "by_type": {
-      "faerdsel": 98,
-      "andet": 73,
       "brand": 30,
+      "faerdsel": 98,
+      "andet": 74,
       "politi": 72,
       "redning": 2
     },
     "by_category": {
-      "politi": 185,
-      "strom": 9,
-      "trafik": 46,
       "brand": 20,
+      "politi": 185,
+      "strom": 10,
+      "trafik": 46,
       "vejr": 15
     },
-    "elapsed_seconds": 11.5
+    "elapsed_seconds": 14.4
   },
   "sources_status": {
     "politiupdate": {
       "ok": true,
       "count": 185,
       "endpoint": "https://via.ritzau.dk/rss/short-messages/latest?publisherId={id}",
-      "reused": false
+      "reused": true
     },
     "odin": {
       "ok": true,
@@ -218,7 +218,7 @@
     },
     "elnet": {
       "ok": true,
-      "count": 9,
+      "count": 10,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -262,6 +262,34 @@
   ],
   "incidents": [
     {
+      "id": "odin-2c45bbd3fc2c9668",
+      "category": "brand",
+      "type": "brand",
+      "title": "Brandalarm – Hvidovre",
+      "text": "Beredskab: Hovedstadens Beredskab. Station: Hvidovre. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Brandalarm.",
+      "source": "odin",
+      "source_label": "ODIN 112-puls",
+      "source_url": "http://www.odin.dk/112puls/",
+      "url": "http://www.odin.dk/112puls/",
+      "published_at": "2026-12-19T04:45:50Z",
+      "updated_at": "2026-12-19T04:45:50Z",
+      "lat": 55.654317,
+      "lon": 12.456437,
+      "location_text": "Hvidovre (omtrentligt område omkring stationen)",
+      "geometry": "circle",
+      "radius_m": 2000,
+      "approximate": true,
+      "district": "koebenhavn",
+      "district_name": "Københavns Politi",
+      "official": true,
+      "nationwide": false,
+      "routine": false,
+      "station": "Hvidovre",
+      "beredskab": "Hovedstadens Beredskab",
+      "first_message": "Brandalarm",
+      "attribution": "Kilde: www.odin.dk/112puls"
+    },
+    {
       "id": "pu-15361843",
       "source": "politiupdate",
       "source_label": "POLITI UPDATE",
@@ -286,6 +314,36 @@
       "approximate": false,
       "routine": false,
       "nationwide": false
+    },
+    {
+      "id": "gpd-196812",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud i Glostrup, Brøndby",
+      "text": "2019 kunder berørt. Elselskab: Radius Elnet A/S. Type: Uvarslet. Driftsfejl",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-12-19T05:30:02Z",
+      "updated_at": "2026-12-19T04:31:01Z",
+      "lat": 55.660719,
+      "lon": 12.398192,
+      "location_text": "Glostrup, Brøndby",
+      "geometry": "circle",
+      "radius_m": 349.0,
+      "approximate": true,
+      "district": "vestegnen",
+      "district_name": "Københavns Vestegns Politi",
+      "official": true,
+      "nationwide": false,
+      "customers": 2019,
+      "utility": "Radius Elnet A/S",
+      "utility_phone": "(+45) 70 20 58 00",
+      "utility_web": "www.radiuselnet.dk",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-12-19T09:30:00",
+      "ongoing": true
     },
     {
       "id": "gpd-196811",
@@ -1137,34 +1195,6 @@
       "station": "Christianshavn",
       "beredskab": "Hovedstadens Beredskab",
       "first_message": "Brandalarm",
-      "attribution": "Kilde: www.odin.dk/112puls"
-    },
-    {
-      "id": "odin-8cc461e48d96a817",
-      "category": "brand",
-      "type": "brand",
-      "title": "Skraldespand i det fri-Brand – Tomsgården",
-      "text": "Beredskab: Hovedstadens Beredskab. Station: Tomsgården. ODIN angiver kun brandstationen, ikke en præcis adresse. Første melding: Skraldespand i det fri-Brand.",
-      "source": "odin",
-      "source_label": "ODIN 112-puls",
-      "source_url": "http://www.odin.dk/112puls/",
-      "url": "http://www.odin.dk/112puls/",
-      "published_at": "2026-12-18T19:37:05Z",
-      "updated_at": "2026-12-18T19:37:05Z",
-      "lat": 55.607152,
-      "lon": 12.621821,
-      "location_text": "Tomsgården (omtrentligt område omkring stationen)",
-      "geometry": "circle",
-      "radius_m": 2000,
-      "approximate": true,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "routine": false,
-      "station": "Tomsgården",
-      "beredskab": "Hovedstadens Beredskab",
-      "first_message": "Skraldespand i det fri-Brand",
       "attribution": "Kilde: www.odin.dk/112puls"
     },
     {
