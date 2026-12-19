@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T01:26:43Z",
-  "generated_at_copenhagen": "2026-12-19T02:26:43+01:00",
+  "generated_at": "2026-12-19T02:15:00Z",
+  "generated_at_copenhagen": "2026-12-19T03:15:00+01:00",
   "newest_rss": "2026-12-18T21:07:25Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 33
+      "count": 32
     },
     {
       "id": "vestegnen",
@@ -133,7 +133,7 @@
       "short": "Syd- og Sønderjylland",
       "handle": "SjylPoliti",
       "default_on": false,
-      "count": 19
+      "count": 20
     },
     {
       "id": "sydostjylland",
@@ -182,20 +182,20 @@
     "with_coordinates": 218,
     "without_coordinates": 50,
     "by_type": {
+      "faerdsel": 96,
       "brand": 30,
-      "andet": 68,
-      "faerdsel": 95,
+      "andet": 67,
       "politi": 73,
       "redning": 2
     },
     "by_category": {
+      "trafik": 45,
       "brand": 20,
-      "strom": 4,
+      "strom": 3,
       "politi": 185,
-      "trafik": 44,
       "vejr": 15
     },
-    "elapsed_seconds": 14.4
+    "elapsed_seconds": 9.5
   },
   "sources_status": {
     "politiupdate": {
@@ -212,13 +212,13 @@
     },
     "vejdirektoratet": {
       "ok": true,
-      "count": 44,
+      "count": 45,
       "endpoint": "https://storage.googleapis.com/trafikkort-data/geojson/big-screen-events.json",
       "error": null
     },
     "elnet": {
       "ok": true,
-      "count": 4,
+      "count": 3,
       "endpoint": "https://api.elnet.greenpowerdenmark.dk/api/incidents",
       "error": null
     },
@@ -261,6 +261,34 @@
     }
   ],
   "incidents": [
+    {
+      "id": "vd-36fe80eed22b8b48",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Dødt dyr på vejen - E45 Sønderjyske Motorvej fra Haderslev mod Frøslev mellem Oksekær og <74> Kruså",
+      "text": "E45 Sønderjyske Motorvej fra Haderslev mod Frøslev mellem Oksekær og <74> Kruså\n Dødt dyr på vejen, Spor spærret, Kun 1 farbart spor\n Højre spor spærret, \nVejhjælp er på stedet",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-19T01:20:00Z",
+      "updated_at": "2026-12-19T02:01:05Z",
+      "lat": 54.884148,
+      "lon": 9.378399,
+      "location_text": "Dødt dyr på vejen - E45 Sønderjyske Motorvej fra Haderslev mod Frøslev mellem Oksekær og <74> Kruså",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "sydsonderjylland",
+      "district_name": "Syd- og Sønderjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "spærring",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
     {
       "id": "odin-560b729118716a51",
       "category": "brand",
@@ -2346,36 +2374,6 @@
       "reopening_at": null,
       "ongoing": true,
       "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "gpd-196714",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Rødovre",
-      "text": "99 kunder berørt. Elselskab: Radius Elnet A/S. Type: Uvarslet. Driftsfejl",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-18T07:52:28Z",
-      "updated_at": "2026-12-18T06:53:02Z",
-      "lat": 55.695765,
-      "lon": 12.45211,
-      "location_text": "Rødovre",
-      "geometry": "circle",
-      "radius_m": 100,
-      "approximate": true,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 99,
-      "utility": "Radius Elnet A/S",
-      "utility_phone": "(+45) 70 20 58 00",
-      "utility_web": "www.radiuselnet.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-18T13:00:00",
-      "ongoing": true
     },
     {
       "id": "meteo-abaac2b56dbd04d8",
