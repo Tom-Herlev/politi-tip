@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:28:52Z",
-  "generated_at_copenhagen": "2026-12-19T18:28:52+01:00",
+  "generated_at": "2026-12-19T17:59:28Z",
+  "generated_at_copenhagen": "2026-12-19T18:59:28+01:00",
   "newest_rss": "2026-12-19T17:27:51Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 21
+      "count": 22
     },
     {
       "id": "sydsjaelland",
@@ -178,31 +178,31 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 243,
-    "with_coordinates": 194,
+    "incidents": 244,
+    "with_coordinates": 195,
     "without_coordinates": 49,
     "by_type": {
+      "faerdsel": 74,
       "politi": 72,
       "brand": 27,
-      "faerdsel": 73,
       "andet": 67,
       "redning": 4
     },
     "by_category": {
+      "trafik": 23,
       "politi": 181,
       "brand": 20,
-      "trafik": 22,
       "strom": 5,
       "vejr": 15
     },
-    "elapsed_seconds": 11.7
+    "elapsed_seconds": 14.4
   },
   "sources_status": {
     "politiupdate": {
       "ok": true,
       "count": 181,
       "endpoint": "https://via.ritzau.dk/rss/short-messages/latest?publisherId={id}",
-      "reused": false
+      "reused": true
     },
     "odin": {
       "ok": true,
@@ -212,7 +212,7 @@
     },
     "vejdirektoratet": {
       "ok": true,
-      "count": 22,
+      "count": 23,
       "endpoint": "https://storage.googleapis.com/trafikkort-data/geojson/big-screen-events.json",
       "error": null
     },
@@ -261,6 +261,34 @@
     }
   ],
   "incidents": [
+    {
+      "id": "vd-ec73e4bc797e32d9",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Levende dyr på vejen - E47 Sydmotorvejen fra Køge mod Farø mellem <33> Lellinge og Ålshøje/Søllerup",
+      "text": "E47 Sydmotorvejen fra Køge mod Farø mellem <33> Lellinge og Ålshøje/Søllerup\n Levende dyr på vejen, Spor spærret\n Venstre spor, \nVejhjælp er på stedet",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-19T17:00:00Z",
+      "updated_at": "2026-12-19T17:34:57Z",
+      "lat": 55.4086,
+      "lon": 12.100435,
+      "location_text": "Levende dyr på vejen - E47 Sydmotorvejen fra Køge mod Farø mellem <33> Lellinge og Ålshøje/Søllerup",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "midtvestsjaelland",
+      "district_name": "Midt- og Vestsjællands Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "kø",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
     {
       "id": "pu-15362437",
       "source": "politiupdate",
