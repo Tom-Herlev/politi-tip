@@ -5658,5 +5658,12 @@
     "label": "Marselis Boulevard, Langenæs, Frederiksbjerg, Aarhus, Aarhus Kommune, Region Midtjylland, 8000, Danmark",
     "source": "nominatim",
     "query": "Marselis Boulevard"
+  },
+  "94cf2252a1253d5bf16eb426a85c8859ae23de38": {
+    "lat": 55.689916,
+    "lon": 11.0541,
+    "label": "Røsnæsvej 58A, 4400 Kalundborg",
+    "source": "adressevaelger",
+    "query": "Røsnæsvej Kalundborg"
   }
 }
