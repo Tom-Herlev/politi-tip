@@ -5681,5 +5681,12 @@
     "label": "Koldinghus, Søndervang, Kolding, Kolding Kommune, Region Syddanmark, 6000, Danmark",
     "source": "nominatim",
     "query": "Koldinghus"
+  },
+  "bbff053e93817027b7c938ffb63344aa1d4a5f00": {
+    "lat": 56.195862,
+    "lon": 10.249649,
+    "label": "Themsvej 1, 8240 Risskov",
+    "source": "adressevaelger",
+    "query": "Them brandstation"
   }
 }
