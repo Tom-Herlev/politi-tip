@@ -5665,5 +5665,21 @@
     "label": "Røsnæsvej 58A, 4400 Kalundborg",
     "source": "adressevaelger",
     "query": "Røsnæsvej Kalundborg"
+  },
+  "98d62bf51917d7de8ca28545b1bb00f2baf19ae2": null,
+  "a038c5f12ed147183522aa6c6bd8e96da070ab70": null,
+  "c6d39103627bbb8edf3b87d999e9ca2eb6ad4ae0": {
+    "lat": 55.495283,
+    "lon": 9.132926,
+    "label": "Asbovej 7, 6600 Vejen",
+    "source": "adressevaelger",
+    "query": "Asbovej"
+  },
+  "3e77f46a7eced97cc271e2509ec611daa85f7a20": {
+    "lat": 55.491439,
+    "lon": 9.474745,
+    "label": "Koldinghus, Søndervang, Kolding, Kolding Kommune, Region Syddanmark, 6000, Danmark",
+    "source": "nominatim",
+    "query": "Koldinghus"
   }
 }
