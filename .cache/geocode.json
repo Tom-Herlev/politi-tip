@@ -5704,5 +5704,19 @@
     "label": "Hanstholmvej 1, 2720 Vanløse",
     "source": "adressevaelger",
     "query": "Hanstholm brandstation"
+  },
+  "8153ed439f3214e9f7af3f63bcaf95c32715d58b": {
+    "lat": 55.76802,
+    "lon": 11.945645,
+    "label": "Skibby Old 2, 4050 Skibby",
+    "source": "adressevaelger",
+    "query": "Skibby brandstation"
+  },
+  "c2c3384fadde677b014015b9920a004b60e4fb57": {
+    "lat": 55.00986,
+    "lon": 9.127023,
+    "label": "Ravsted Frivillig Brandværn, Ravsted Skolegade, Ravsted, Aabenraa Kommune, Region Syddanmark, Danmark",
+    "source": "nominatim",
+    "query": "Ravsted brandstation"
   }
 }
