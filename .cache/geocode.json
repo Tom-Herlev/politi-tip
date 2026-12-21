@@ -5690,5 +5690,19 @@
     "query": "Them brandstation"
   },
   "36a38366e19c86e8fc66374f6b49fe9bb9ae0524": null,
-  "07c07e008b1a1249743ad9dea95fd93cd19b9487": null
+  "07c07e008b1a1249743ad9dea95fd93cd19b9487": null,
+  "a09f35039ced625311667fd2b7b7b191e52cf0d7": {
+    "lat": 55.838255,
+    "lon": 8.91922,
+    "label": "Brande Landevej 1, Østerby, 7260 Sønder Omme",
+    "source": "adressevaelger",
+    "query": "Brande brandstation"
+  },
+  "617f05512305a6e9fe31778919e751e93306305a": {
+    "lat": 55.684681,
+    "lon": 12.482816,
+    "label": "Hanstholmvej 1, 2720 Vanløse",
+    "source": "adressevaelger",
+    "query": "Hanstholm brandstation"
+  }
 }
