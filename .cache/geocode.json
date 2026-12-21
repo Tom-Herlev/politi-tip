@@ -5718,5 +5718,12 @@
     "label": "Ravsted Frivillig Brandværn, Ravsted Skolegade, Ravsted, Aabenraa Kommune, Region Syddanmark, Danmark",
     "source": "nominatim",
     "query": "Ravsted brandstation"
+  },
+  "3bfc6134a72f0f2794a8eb00e751015ba441ecb8": {
+    "lat": 55.504695,
+    "lon": 8.402633,
+    "label": "Sædding, Esbjerg, Esbjerg Kommune, Region Syddanmark, 6710, Danmark",
+    "source": "nominatim",
+    "query": "Sædding"
   }
 }
