@@ -5746,5 +5746,40 @@
     "label": "Reersø 5, 4990 Sakskøbing",
     "source": "adressevaelger",
     "query": "Reersø og Gørlev brandstation"
+  },
+  "532f0f93b20ca47dcf58f4e3c0d4db85009edbbb": {
+    "lat": 55.710882,
+    "lon": 12.534079,
+    "label": "Grønningen Nordvest, Bispebjerg, København, Københavns Kommune, Region Hovedstaden, Danmark",
+    "source": "nominatim",
+    "query": "Nordvest"
+  },
+  "d8d3488fa51e62bb538644d84a96226fbd94aca3": {
+    "lat": 56.532207,
+    "lon": 10.052715,
+    "label": "Lindevej, Jennum, Spentrup, Randers Kommune, Region Midtjylland, 8981, Danmark",
+    "source": "nominatim",
+    "query": "Lindevej Spentrup"
+  },
+  "da6f01369b39941ddca41ff7256c8b0f78dddce3": {
+    "lat": 57.060725,
+    "lon": 9.924132,
+    "label": "Nørresundby, Aalborg Kommune, Region Nordjylland, 9400, Danmark",
+    "source": "nominatim",
+    "query": "Nørresundby"
+  },
+  "67420c89e6f9470e37d1f061f3a5f5dba45c42bc": {
+    "lat": 55.207269,
+    "lon": 14.975308,
+    "label": "Gudhjem Feriepark 1, 3760 Gudhjem",
+    "source": "adressevaelger",
+    "query": "Gudhjem brandstation"
+  },
+  "977efe9dadf2d4c2e6f7a3eed127f104fd9efff3": {
+    "lat": 55.111251,
+    "lon": 8.542073,
+    "label": "Den Gamle Redningsstation, Havnebyvej, Rømø Kirkeby, Tønder Kommune, Region Syddanmark, 6792, Danmark",
+    "source": "nominatim",
+    "query": "Rømø brandstation"
   }
 }
