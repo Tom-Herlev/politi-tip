@@ -5732,5 +5732,19 @@
     "label": "Hjarnøgade 1, 8000 Aarhus C",
     "source": "adressevaelger",
     "query": "Hjarnø brandstation"
+  },
+  "38e01b5d435b17bdc2b5c840e6697b91875ea709": {
+    "lat": 56.535911,
+    "lon": 10.034689,
+    "label": "Spentrup, Randers Kommune, Region Midtjylland, 8981, Danmark",
+    "source": "nominatim",
+    "query": "Spentrup"
+  },
+  "2d551a0b3b560038597a98ba89bf10b6baf1269f": {
+    "lat": 54.786825,
+    "lon": 11.642194,
+    "label": "Reersø 5, 4990 Sakskøbing",
+    "source": "adressevaelger",
+    "query": "Reersø og Gørlev brandstation"
   }
 }
