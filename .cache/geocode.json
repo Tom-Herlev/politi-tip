@@ -5725,5 +5725,12 @@
     "label": "Sædding, Esbjerg, Esbjerg Kommune, Region Syddanmark, 6710, Danmark",
     "source": "nominatim",
     "query": "Sædding"
+  },
+  "4389b5d2653e3a9983443285bd5acf1570fd805f": {
+    "lat": 56.161033,
+    "lon": 10.202137,
+    "label": "Hjarnøgade 1, 8000 Aarhus C",
+    "source": "adressevaelger",
+    "query": "Hjarnø brandstation"
   }
 }
