@@ -5781,5 +5781,13 @@
     "label": "Den Gamle Redningsstation, Havnebyvej, Rømø Kirkeby, Tønder Kommune, Region Syddanmark, 6792, Danmark",
     "source": "nominatim",
     "query": "Rømø brandstation"
+  },
+  "5c3cf2635978e689666cea86afc8f0c90db7600b": null,
+  "3adc30597723ed89c65a06158e7d4232769e97e1": {
+    "lat": 55.607152,
+    "lon": 12.621821,
+    "label": "Brandstation Vestvej 50, 2770 Kastrup",
+    "source": "adressevaelger",
+    "query": "brandstation Gudhjem+Nexø"
   }
 }
