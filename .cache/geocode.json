@@ -5817,5 +5817,19 @@
     "label": "Risskov, Aarhus, Aarhus Kommune, Region Midtjylland, 8240, Danmark",
     "source": "nominatim",
     "query": "Risskov"
+  },
+  "10a009c6a5a56590a45c47f5084294905fe83e14": {
+    "lat": 54.936833,
+    "lon": 8.871618,
+    "label": "Nørregade 10D, 6270 Tønder",
+    "source": "adressevaelger",
+    "query": "Nørregade Esbjerg"
+  },
+  "a26c57f307f15adba23c4e66f77618a3c71c6d71": {
+    "lat": 55.157032,
+    "lon": 8.765738,
+    "label": "Skærbæk, Tønder Kommune, Region Syddanmark, 6780, Danmark",
+    "source": "nominatim",
+    "query": "Skærbæk"
   }
 }
