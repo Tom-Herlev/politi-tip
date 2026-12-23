@@ -5789,5 +5789,12 @@
     "label": "Brandstation Vestvej 50, 2770 Kastrup",
     "source": "adressevaelger",
     "query": "brandstation Gudhjem+Nexø"
+  },
+  "f90ec49f10ee9a4066ae18217796631d1ce4e615": {
+    "lat": 56.121785,
+    "lon": 8.950089,
+    "label": "Vardevej 1, 7400 Herning",
+    "source": "adressevaelger",
+    "query": "Vardevej"
   }
 }
