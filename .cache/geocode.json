@@ -5796,5 +5796,26 @@
     "label": "Vardevej 1, 7400 Herning",
     "source": "adressevaelger",
     "query": "Vardevej"
+  },
+  "d21e7716d7915895adbe418f30ef65f30e260771": {
+    "lat": 55.676938,
+    "lon": 12.579055,
+    "label": "Vindebrogade 3, 1212 København K",
+    "source": "adressevaelger",
+    "query": "Vindebrogade Indre By"
+  },
+  "a154b7e985900d7790d96f4366b583113e6ca14e": {
+    "lat": 55.389157,
+    "lon": 10.424841,
+    "label": "Ørbækvej 11, 5220 Odense SØ",
+    "source": "adressevaelger",
+    "query": "Ørbækvej Odense"
+  },
+  "4a10380aa5e2fbe8826f4f2f5d00f0df53e9a0f7": {
+    "lat": 56.201768,
+    "lon": 10.241958,
+    "label": "Risskov, Aarhus, Aarhus Kommune, Region Midtjylland, 8240, Danmark",
+    "source": "nominatim",
+    "query": "Risskov"
   }
 }
