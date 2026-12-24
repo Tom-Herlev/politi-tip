@@ -5838,5 +5838,12 @@
     "label": "Hasle Ringvej 84A, 8200 Aarhus N",
     "source": "adressevaelger",
     "query": "Hasle Ringvej Aarhus"
+  },
+  "537267289211f6e4b0f94a18c5d53730c6a5377d": {
+    "lat": 55.231065,
+    "lon": 11.743154,
+    "label": "Holbergsvej 20, 4700 Næstved",
+    "source": "adressevaelger",
+    "query": "Holbergsvej Sorø"
   }
 }
