@@ -5831,5 +5831,12 @@
     "label": "Skærbæk, Tønder Kommune, Region Syddanmark, 6780, Danmark",
     "source": "nominatim",
     "query": "Skærbæk"
+  },
+  "205f3cd919c855a84d0bac8357d6020aa14a4d6b": {
+    "lat": 56.178137,
+    "lon": 10.184017,
+    "label": "Hasle Ringvej 84A, 8200 Aarhus N",
+    "source": "adressevaelger",
+    "query": "Hasle Ringvej Aarhus"
   }
 }
