@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T00:45:57Z",
-  "generated_at_copenhagen": "2026-12-25T01:45:57+01:00",
+  "generated_at": "2026-12-25T07:07:42Z",
+  "generated_at_copenhagen": "2026-12-25T08:07:42+01:00",
   "newest_rss": "2026-12-24T22:33:16Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
@@ -85,7 +85,7 @@
       "short": "Storkøbenhavn",
       "handle": "KobenhavnPoliti",
       "default_on": true,
-      "count": 22
+      "count": 20
     },
     {
       "id": "vestegnen",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 15
+      "count": 16
     },
     {
       "id": "sydsjaelland",
@@ -117,7 +117,7 @@
       "short": "Sydsjælland og Lolland-Falster",
       "handle": "SSJ_LFPoliti",
       "default_on": false,
-      "count": 15
+      "count": 14
     },
     {
       "id": "fyn",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 19
+      "count": 20
     },
     {
       "id": "midtvestjylland",
@@ -149,7 +149,7 @@
       "short": "Midt- og Vestjylland",
       "handle": "MVJPoliti",
       "default_on": false,
-      "count": 15
+      "count": 14
     },
     {
       "id": "ostjylland",
@@ -178,30 +178,30 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 205,
-    "with_coordinates": 153,
+    "incidents": 203,
+    "with_coordinates": 151,
     "without_coordinates": 52,
     "by_type": {
-      "faerdsel": 71,
       "andet": 53,
+      "faerdsel": 69,
       "politi": 68,
       "brand": 12,
       "redning": 1
     },
     "by_category": {
-      "trafik": 21,
-      "politi": 182,
       "strom": 1,
+      "trafik": 19,
+      "politi": 182,
       "vejr": 1
     },
-    "elapsed_seconds": 59.1
+    "elapsed_seconds": 59.6
   },
   "sources_status": {
     "politiupdate": {
       "ok": true,
       "count": 182,
       "endpoint": "https://via.ritzau.dk/rss/short-messages/latest?publisherId={id}",
-      "reused": false
+      "reused": true
     },
     "odin": {
       "ok": false,
@@ -211,7 +211,7 @@
     },
     "vejdirektoratet": {
       "ok": true,
-      "count": 21,
+      "count": 19,
       "endpoint": "https://storage.googleapis.com/trafikkort-data/geojson/big-screen-events.json",
       "error": null
     },
@@ -260,6 +260,64 @@
     }
   ],
   "incidents": [
+    {
+      "id": "gpd-197177",
+      "category": "strom",
+      "type": "andet",
+      "title": "Afbrud i Horsens",
+      "text": "18 kunder berørt. Elselskab: Elnetselskabet N1. Type: Uvarslet. Vi er på vej for at lokalisere fejlen. ID 1577",
+      "source": "elnet",
+      "source_label": "Green Power Denmark / Elnet",
+      "source_url": "https://elnet.dk/",
+      "url": "https://elnet.dk/",
+      "published_at": "2026-12-25T05:20:00Z",
+      "updated_at": "2026-12-25T04:24:16Z",
+      "lat": 55.915316,
+      "lon": 9.924976,
+      "location_text": "Horsens",
+      "geometry": "circle",
+      "radius_m": 175.0,
+      "approximate": true,
+      "district": "sydostjylland",
+      "district_name": "Sydøstjyllands Politi",
+      "official": true,
+      "nationwide": false,
+      "customers": 18,
+      "utility": "Elnetselskabet N1",
+      "utility_phone": "(+45) 70 23 00 43",
+      "utility_web": "www.n1.dk",
+      "outage_type": "Uvarslet",
+      "expected_back": "2026-12-25T09:20:00",
+      "ongoing": true
+    },
+    {
+      "id": "vd-674838a322c00959",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Redningsarbejde - E20 Køge Bugt Motorvejen fra Køge mod Avedøre mellem Karlslunde og <29> Greve S",
+      "text": "E20 Køge Bugt Motorvejen fra Køge mod Avedøre mellem Karlslunde og <29> Greve S\n Redningsarbejde, Havareret køretøj, Spor spærret\n Vejhjælp er på stedet, \nHøjre spor spærret",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-25T02:07:00Z",
+      "updated_at": "2026-12-25T02:07:30Z",
+      "lat": 55.57445,
+      "lon": 12.247902,
+      "location_text": "Redningsarbejde - E20 Køge Bugt Motorvejen fra Køge mod Avedøre mellem Karlslunde og <29> Greve S",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "midtvestsjaelland",
+      "district_name": "Midt- og Vestsjællands Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "kø",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
     {
       "id": "vd-f36819bb8763402d",
       "category": "trafik",
@@ -621,36 +679,6 @@
       "layer": "current-other-traffic-announcements.point"
     },
     {
-      "id": "gpd-197175",
-      "category": "strom",
-      "type": "andet",
-      "title": "Afbrud i Ulfborg",
-      "text": "104 kunder berørt. Elselskab: RAH Net A/S. Type: Uvarslet. Der er i øjeblikket strømafbrydelse pga. fejl i forsyningsnettet. Omkring Ulfborg: Holmegade, Holmegade, Markedspladsen, Markedspladsen, Markedspladsen, Markedspladsen, Pindborgvej, Pindborgvej, Reberbanen, Reberbanen, Reberbanen, Reberbanen, Sønderkærvej, Holmegade, Holmegade, Holmegade, Markedspladsen, Markedspladsen, Markedspladsen, Nørredige, Pindborgvej, Pindborgvej, Reberbanen, Holmegade, Ho",
-      "source": "elnet",
-      "source_label": "Green Power Denmark / Elnet",
-      "source_url": "https://elnet.dk/",
-      "url": "https://elnet.dk/",
-      "published_at": "2026-12-24T16:00:00Z",
-      "updated_at": "2026-12-24T15:07:34Z",
-      "lat": 56.271561,
-      "lon": 8.330408,
-      "location_text": "Ulfborg",
-      "geometry": "circle",
-      "radius_m": 1652.0,
-      "approximate": true,
-      "district": "midtvestjylland",
-      "district_name": "Midt- og Vestjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "customers": 104,
-      "utility": "RAH Net A/S",
-      "utility_phone": "(+45) 44 22 77 77",
-      "utility_web": "www.rahnet.dk",
-      "outage_type": "Uvarslet",
-      "expected_back": "2026-12-24T19:00:00",
-      "ongoing": true
-    },
-    {
       "id": "pu-15369637",
       "source": "politiupdate",
       "source_label": "POLITI UPDATE",
@@ -867,90 +895,6 @@
       "official": true,
       "nationwide": false,
       "subtype": "kø",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "vd-7da3099f1beedfaf",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Vand på vejen - E20 Amagermotorvejen fra Ørestad mod Avedøre mellem <20> København C og Kalvebodbroerne",
-      "text": "E20 Amagermotorvejen fra Ørestad mod Avedøre mellem <20> København C og Kalvebodbroerne\n Vand på vejen, Pas på, Spor spærret\n I højre spor, \nVejhjælp er på stedet",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-24T04:53:00Z",
-      "updated_at": "2026-12-24T06:14:13Z",
-      "lat": 55.61988,
-      "lon": 12.528711,
-      "location_text": "Vand på vejen - E20 Amagermotorvejen fra Ørestad mod Avedøre mellem <20> København C og Kalvebodbroerne",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "kø",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-slippery-road.point"
-    },
-    {
-      "id": "vd-2d88e2b1458d493c",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Advarsel - E20 Amagermotorvejen fra Avedøre mod Ørestad mellem Kalvebodbroerne og <20> København C",
-      "text": "E20 Amagermotorvejen fra Avedøre mod Ørestad mellem Kalvebodbroerne og <20> København C\n Havareret køretøj, Spor spærret\n Højre spor spærret. Vejhjælp er på stedet.",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-24T01:43:00Z",
-      "updated_at": "2026-12-24T01:43:04Z",
-      "lat": 55.614063,
-      "lon": 12.515659,
-      "location_text": "Advarsel - E20 Amagermotorvejen fra Avedøre mod Ørestad mellem Kalvebodbroerne og <20> København C",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "koebenhavn",
-      "district_name": "Københavns Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "kø",
-      "reopening": null,
-      "reopening_at": null,
-      "ongoing": true,
-      "layer": "current-other-traffic-announcements.point"
-    },
-    {
-      "id": "vd-1deeadd410ca82a2",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Tabt gods - Dronning Margrethe II's Bro fra Vordingborg mod Falster",
-      "text": "Dronning Margrethe II's Bro fra Vordingborg mod Falster\n Tabt gods, Pas på\n Plader på kørebanen., \nVejhjælp er på stedet",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-23T23:15:00Z",
-      "updated_at": "2026-12-24T00:03:15Z",
-      "lat": 54.973595,
-      "lon": 11.867515,
-      "location_text": "Tabt gods - Dronning Margrethe II's Bro fra Vordingborg mod Falster",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "sydsjaelland",
-      "district_name": "Sydsjællands og Lolland-Falsters Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "tabt gods",
       "reopening": null,
       "reopening_at": null,
       "ongoing": true,
