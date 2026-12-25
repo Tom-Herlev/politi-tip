@@ -5845,5 +5845,12 @@
     "label": "Holbergsvej 20, 4700 Næstved",
     "source": "adressevaelger",
     "query": "Holbergsvej Sorø"
+  },
+  "fca024c1be4d8fbfeaba282b9797002195372ea6": {
+    "lat": 55.436582,
+    "lon": 11.562936,
+    "label": "Sorø, Sorø Kommune, Region Sjælland, 4180, Danmark",
+    "source": "nominatim",
+    "query": "Sorø"
   }
 }
