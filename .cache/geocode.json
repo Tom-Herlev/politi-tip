@@ -5860,5 +5860,12 @@
     "source": "nominatim",
     "query": "Nykøbing"
   },
-  "60ef830cac65facafa8a6987ba12e0a253624b9c": null
+  "60ef830cac65facafa8a6987ba12e0a253624b9c": null,
+  "e2e0640af8db2886ce97869d0aa94c20b62792f6": {
+    "lat": 55.52434,
+    "lon": 8.591726,
+    "label": "Tingvejen, Esbjerg, Esbjerg Kommune, Region Syddanmark, Danmark",
+    "source": "nominatim",
+    "query": "Tingvejen"
+  }
 }
