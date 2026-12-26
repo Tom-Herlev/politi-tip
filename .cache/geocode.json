@@ -5852,5 +5852,12 @@
     "label": "Sorø, Sorø Kommune, Region Sjælland, 4180, Danmark",
     "source": "nominatim",
     "query": "Sorø"
+  },
+  "4fe58458356ddf74471b8e34c1ad0bd40b4fce4e": {
+    "lat": 55.923349,
+    "lon": 11.668953,
+    "label": "Nykøbing Sjælland, Odsherred Kommune, Region Sjælland, 4500, Danmark",
+    "source": "nominatim",
+    "query": "Nykøbing"
   }
 }

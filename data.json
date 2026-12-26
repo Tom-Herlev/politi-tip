@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T20:17:50Z",
-  "generated_at_copenhagen": "2026-12-25T21:17:50+01:00",
-  "newest_rss": "2026-12-25T09:19:33Z",
+  "generated_at": "2026-12-26T00:19:45Z",
+  "generated_at_copenhagen": "2026-12-26T01:19:45+01:00",
+  "newest_rss": "2026-12-25T23:36:04Z",
   "source": "POLITI UPDATE, ODIN 112-puls, Vejdirektoratet, Green Power Denmark, DMI/MeteoAlarm, adsb.lol",
   "note": "De 12 politikredses officielle X-konti er ikke længere aktive og er sat til beskyttet. Operative politimeddelelser hentes fra POLITI UPDATE. Brand- og redningsalarmer kommer fra ODIN (kun station, ikke præcis adresse). Facebook og Instagram skrames ikke.",
   "handles": [
@@ -101,7 +101,7 @@
       "short": "Nordsjælland",
       "handle": "NSJPoliti",
       "default_on": true,
-      "count": 17
+      "count": 18
     },
     {
       "id": "midtvestsjaelland",
@@ -109,7 +109,7 @@
       "short": "Midt- og Vestsjælland",
       "handle": "MVSJPoliti",
       "default_on": false,
-      "count": 15
+      "count": 14
     },
     {
       "id": "sydsjaelland",
@@ -141,7 +141,7 @@
       "short": "Sydøstjylland",
       "handle": "SydOjylPoliti",
       "default_on": false,
-      "count": 19
+      "count": 18
     },
     {
       "id": "midtvestjylland",
@@ -178,30 +178,30 @@
   ],
   "stats": {
     "rss_items": 300,
-    "incidents": 193,
-    "with_coordinates": 141,
+    "incidents": 192,
+    "with_coordinates": 140,
     "without_coordinates": 52,
     "by_type": {
-      "faerdsel": 58,
-      "andet": 54,
       "politi": 68,
+      "faerdsel": 58,
+      "andet": 53,
       "brand": 12,
       "redning": 1
     },
     "by_category": {
+      "politi": 181,
       "trafik": 8,
       "strom": 2,
-      "politi": 182,
       "vejr": 1
     },
-    "elapsed_seconds": 58.7
+    "elapsed_seconds": 79.4
   },
   "sources_status": {
     "politiupdate": {
       "ok": true,
-      "count": 182,
+      "count": 181,
       "endpoint": "https://via.ritzau.dk/rss/short-messages/latest?publisherId={id}",
-      "reused": true
+      "reused": false
     },
     "odin": {
       "ok": false,
@@ -260,6 +260,60 @@
     }
   ],
   "incidents": [
+    {
+      "id": "pu-15370204",
+      "source": "politiupdate",
+      "source_label": "POLITI UPDATE",
+      "district": "midtvestsjaelland",
+      "district_name": "Midt- og Vestsjællands Politi",
+      "type": "politi",
+      "title": "Efterlysning fra Nykøbing. Sjælland",
+      "text": "Lisbeth er fundet  og vil blive forenet med familien efter hun ar været en tur på sygehuset. Vi takker for hjælpen og anmoder om at foto af Lisbeth fjerns. M.v.h. Vagtcentralen",
+      "location_text": "Nykøbing",
+      "lat": 55.923349,
+      "lon": 11.668953,
+      "geocode_label": "Nykøbing Sjælland, Odsherred Kommune, Region Sjælland, 4500, Danmark",
+      "geocode_source": "nominatim",
+      "published_at": "2026-12-25T21:27:31Z",
+      "updated_at": "2026-12-25T23:36:04Z",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15370273?lang=da",
+      "update_count": 2,
+      "official": true,
+      "category": "politi",
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15370273?lang=da",
+      "geometry": "point",
+      "approximate": false,
+      "routine": false,
+      "nationwide": false
+    },
+    {
+      "id": "vd-109737d8b82e6783",
+      "category": "trafik",
+      "type": "faerdsel",
+      "title": "Levende dyr på vejen - Rute 53 fra Holbæk mod Hillerød mellem Ny Landerslevvej og Marbækvej",
+      "text": "Rute 53 fra Holbæk mod Hillerød mellem Ny Landerslevvej og Marbækvej\n Levende dyr på vejen, Spor spærret\n Højre spor spærret",
+      "source": "vejdirektoratet",
+      "source_label": "Vejdirektoratet",
+      "source_url": "https://trafikkort.vejdirektoratet.dk/",
+      "url": "https://trafikkort.vejdirektoratet.dk/",
+      "published_at": "2026-12-25T20:24:00Z",
+      "updated_at": "2026-12-25T20:50:17Z",
+      "lat": 55.80879,
+      "lon": 12.026056,
+      "location_text": "Levende dyr på vejen - Rute 53 fra Holbæk mod Hillerød mellem Ny Landerslevvej og Marbækvej",
+      "geometry": "point",
+      "radius_m": null,
+      "approximate": false,
+      "district": "nordsjaelland",
+      "district_name": "Nordsjællands Politi",
+      "official": true,
+      "nationwide": false,
+      "subtype": "spærring",
+      "reopening": null,
+      "reopening_at": null,
+      "ongoing": true,
+      "layer": "current-other-traffic-announcements.point"
+    },
     {
       "id": "vd-b70306b02e9bef01",
       "category": "trafik",
@@ -567,34 +621,6 @@
       "approximate": false,
       "routine": false,
       "nationwide": false
-    },
-    {
-      "id": "vd-c22b2275fa2ab27c",
-      "category": "trafik",
-      "type": "faerdsel",
-      "title": "Spærret vej/område - Rute 18 Midtjyske Motorvej mod Herning, frakørsel 2 Grejs",
-      "text": "Rute 18 Midtjyske Motorvej mod Herning, frakørsel 2 Grejs\n Redningsarbejde, Havareret køretøj, Vejen er spærret\n Frakørsel er spærret, \nVejhjælp er på stedet\n Forventes at vare indtil 24. dec. 2026 kl. 22:45.",
-      "source": "vejdirektoratet",
-      "source_label": "Vejdirektoratet",
-      "source_url": "https://trafikkort.vejdirektoratet.dk/",
-      "url": "https://trafikkort.vejdirektoratet.dk/",
-      "published_at": "2026-12-24T21:02:00Z",
-      "updated_at": "2026-12-24T21:02:39Z",
-      "lat": 55.7657,
-      "lon": 9.567995,
-      "location_text": "Spærret vej/område - Rute 18 Midtjyske Motorvej mod Herning, frakørsel 2 Grejs",
-      "geometry": "point",
-      "radius_m": null,
-      "approximate": false,
-      "district": "sydostjylland",
-      "district_name": "Sydøstjyllands Politi",
-      "official": true,
-      "nationwide": false,
-      "subtype": "kø",
-      "reopening": "24-12-2026 kl. 22:45",
-      "reopening_at": "2026-12-24T21:45:00Z",
-      "ongoing": true,
-      "layer": "current-roadblocks.point"
     },
     {
       "id": "pu-15369637",
@@ -2781,32 +2807,6 @@
       "nationwide": false
     },
     {
-      "id": "pu-15339516",
-      "source": "politiupdate",
-      "source_label": "POLITI UPDATE",
-      "district": "midtvestsjaelland",
-      "district_name": "Midt- og Vestsjællands Politi",
-      "type": "politi",
-      "title": "To mænd med tilknytning til LTF sigtet for salg af narkotika",
-      "text": "Midt- og Vestsjællands Politi har her til morgen anholdt og sigtet to mænd på henholdsvis 20 og 23 år fra Greve. Begge mænd er kendt med tilknytning til LTF. \n\n I forbindelse med anholdelserne er begge mænd blevet sigtet for salg af narkotika og overtrædelse af våbenloven, mens den 23-årige desuden er sigtet for tre tilfælde af fornærmelig tiltale mod en polititjenestemand. \n\n Ingen af de to mænd forventes fremstillet i grundlovsforhør.",
-      "location_text": "Greve",
-      "lat": 55.583375,
-      "lon": 12.299929,
-      "geocode_label": "Greve Strand, Greve Kommune, Region Sjælland, 2670, Danmark",
-      "geocode_source": "nominatim",
-      "published_at": "2026-12-09T12:30:35Z",
-      "updated_at": "2026-12-09T12:30:35Z",
-      "url": "https://via.ritzau.dk/pressemeddelelse/15339516?lang=da",
-      "update_count": 1,
-      "official": true,
-      "category": "politi",
-      "source_url": "https://via.ritzau.dk/pressemeddelelse/15339516?lang=da",
-      "geometry": "point",
-      "approximate": false,
-      "routine": false,
-      "nationwide": false
-    },
-    {
       "id": "pu-15339017",
       "source": "politiupdate",
       "source_label": "POLITI UPDATE",
@@ -2957,32 +2957,6 @@
       "official": true,
       "category": "politi",
       "source_url": "https://via.ritzau.dk/pressemeddelelse/15337436?lang=da",
-      "geometry": "point",
-      "approximate": false,
-      "routine": false,
-      "nationwide": false
-    },
-    {
-      "id": "pu-15337615",
-      "source": "politiupdate",
-      "source_label": "POLITI UPDATE",
-      "district": "midtvestsjaelland",
-      "district_name": "Midt- og Vestsjællands Politi",
-      "type": "andet",
-      "title": "Tre adresser ransaget og en sigtet i NSK-aktion",
-      "text": "På foranledning af NSK har Midt- og Vestsjællands Politi i dag ransaget tre adresser i Ringsted. Her er der blevet fundet over 100.000 kr, som formodes at stamme fra salg af omkring to kg hash. En 35-årig mand er på den baggrund sigtet efter lov om euforiserende stoffer.",
-      "location_text": "Ringsted",
-      "lat": 55.446817,
-      "lon": 11.797522,
-      "geocode_label": "Ringsted, Ringsted Kommune, Region Sjælland, 4100, Danmark",
-      "geocode_source": "nominatim",
-      "published_at": "2026-12-08T14:43:06Z",
-      "updated_at": "2026-12-08T14:43:06Z",
-      "url": "https://via.ritzau.dk/pressemeddelelse/15337615?lang=da",
-      "update_count": 1,
-      "official": true,
-      "category": "politi",
-      "source_url": "https://via.ritzau.dk/pressemeddelelse/15337615?lang=da",
       "geometry": "point",
       "approximate": false,
       "routine": false,
