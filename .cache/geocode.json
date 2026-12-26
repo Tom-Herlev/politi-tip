@@ -5867,5 +5867,12 @@
     "label": "Tingvejen, Esbjerg, Esbjerg Kommune, Region Syddanmark, Danmark",
     "source": "nominatim",
     "query": "Tingvejen"
+  },
+  "937c51057697b8b654c39881c873a3fba3faf561": {
+    "lat": 56.271922,
+    "lon": 10.308283,
+    "label": "Skødstrup Skole, Grenåvej, Skødstrup, Aarhus Kommune, Region Midtjylland, 8541, Danmark",
+    "source": "nominatim",
+    "query": "Skødstrup Skole Aarhus"
   }
 }
