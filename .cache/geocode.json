@@ -5882,5 +5882,12 @@
     "label": "Ringstedvej 254A, Brorfelde, 4340 Tølløse",
     "source": "adressevaelger",
     "query": "Ringstedvej"
+  },
+  "f3b4250d6ad289ba1c3f9a236d9513a0d7503bf8": {
+    "lat": 55.258418,
+    "lon": 12.120124,
+    "label": "Smedegade 2, 4640 Faxe",
+    "source": "adressevaelger",
+    "query": "Smedegade Slagelse"
   }
 }
