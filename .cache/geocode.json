@@ -5874,5 +5874,13 @@
     "label": "Skødstrup Skole, Grenåvej, Skødstrup, Aarhus Kommune, Region Midtjylland, 8541, Danmark",
     "source": "nominatim",
     "query": "Skødstrup Skole Aarhus"
+  },
+  "7f548e7b0a186a59209c4209d4c16bafce4de5bf": null,
+  "61b062836dc634a72dc8fbaa97a4c0944a99f385": {
+    "lat": 55.622821,
+    "lon": 11.660986,
+    "label": "Ringstedvej 254A, Brorfelde, 4340 Tølløse",
+    "source": "adressevaelger",
+    "query": "Ringstedvej"
   }
 }
