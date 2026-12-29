@@ -5891,5 +5891,12 @@
     "query": "Smedegade Slagelse"
   },
   "cc6a19ca10b058c18c0547388f3dccdd11368820": null,
-  "dff0caf8b5ea5f7b584ae9d085bd07bd0552e378": null
+  "dff0caf8b5ea5f7b584ae9d085bd07bd0552e378": null,
+  "e16d6e54e7b53e93932e767563b4702484a94a49": {
+    "lat": 56.44921,
+    "lon": 10.001569,
+    "label": "Nordjyske Motorvej 401, 8940 Randers SV",
+    "source": "adressevaelger",
+    "query": "Nordjyske Motorvej"
+  }
 }
