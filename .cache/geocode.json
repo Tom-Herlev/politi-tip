@@ -5898,5 +5898,26 @@
     "label": "Nordjyske Motorvej 401, 8940 Randers SV",
     "source": "adressevaelger",
     "query": "Nordjyske Motorvej"
+  },
+  "fe1e28c892159dd37cfcfa4960dbc69c96f03b73": {
+    "lat": 55.507976,
+    "lon": 11.259145,
+    "label": "Gørlev Landevej 15, 4270 Høng",
+    "source": "adressevaelger",
+    "query": "Gørlev Landevej"
+  },
+  "1246029a337a95f582557e2a7ea7aa8dfa5011b9": {
+    "lat": 55.383738,
+    "lon": 10.051135,
+    "label": "Erholmvej 1, 5560 Aarup",
+    "source": "adressevaelger",
+    "query": "Erholmvej"
+  },
+  "e52c1bbef06b6e438ff12968f2f3c66744bf11b0": {
+    "lat": 56.098395,
+    "lon": 10.030581,
+    "label": "Aarhus Syd, Østjyske Motorvej, Dørup, Hørning, Skanderborg Kommune, Region Midtjylland, 8362, Danmark",
+    "source": "nominatim",
+    "query": "Aarhus Syd"
   }
 }
