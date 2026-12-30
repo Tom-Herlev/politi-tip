@@ -5940,5 +5940,14 @@
     "label": "Nymindegabvej 290, 6830 Nørre Nebel",
     "source": "adressevaelger",
     "query": "Nymindegabvej Jernbaneoverskæringen"
+  },
+  "a5945f550c4f2826ac41256cde8293fbb327f019": null,
+  "6aee784bf2640e99f657b863fa52c4c7731073b5": null,
+  "2d0e8c5cbc1d7971e8d914f4f71fd17d974c4438": {
+    "lat": 55.64731,
+    "lon": 12.290096,
+    "label": "Rugvænget 1, 2630 Taastrup",
+    "source": "adressevaelger",
+    "query": "Rugvænget"
   }
 }
