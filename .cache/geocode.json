@@ -5919,5 +5919,12 @@
     "label": "Aarhus Syd, Østjyske Motorvej, Dørup, Hørning, Skanderborg Kommune, Region Midtjylland, 8362, Danmark",
     "source": "nominatim",
     "query": "Aarhus Syd"
+  },
+  "9a3ad76c44e220f8ccf6613e184ad05d5b161ff2": {
+    "lat": 55.507976,
+    "lon": 11.259145,
+    "label": "Gørlev Landevej 15, 4270 Høng",
+    "source": "adressevaelger",
+    "query": "Gørlev Landevej Samsø"
   }
 }
