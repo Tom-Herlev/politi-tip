@@ -5926,5 +5926,19 @@
     "label": "Gørlev Landevej 15, 4270 Høng",
     "source": "adressevaelger",
     "query": "Gørlev Landevej Samsø"
+  },
+  "3582565b26edf81ad0c84f0a72678698fefbec2e": {
+    "lat": 55.278326,
+    "lon": 10.108743,
+    "label": "Glamsbjerg, Assens Kommune, Region Syddanmark, 5620, Danmark",
+    "source": "nominatim",
+    "query": "Glamsbjerg"
+  },
+  "2c6a9677cefc48ddbe7559aacc251a0f0ce846f7": {
+    "lat": 55.754744,
+    "lon": 8.322159,
+    "label": "Nymindegabvej 290, 6830 Nørre Nebel",
+    "source": "adressevaelger",
+    "query": "Nymindegabvej Jernbaneoverskæringen"
   }
 }
