@@ -5949,5 +5949,12 @@
     "label": "Rugvænget 1, 2630 Taastrup",
     "source": "adressevaelger",
     "query": "Rugvænget"
+  },
+  "adbd1526b6f06b611db6832011fc10f42b9e56e8": {
+    "lat": 54.830498,
+    "lon": 11.149352,
+    "label": "Nakskov, Lolland Kommune, Region Østdanmark, 4900, Danmark",
+    "source": "nominatim",
+    "query": "Nakskov"
   }
 }
