@@ -5956,5 +5956,12 @@
     "label": "Nakskov, Lolland Kommune, Region Østdanmark, 4900, Danmark",
     "source": "nominatim",
     "query": "Nakskov"
+  },
+  "41d6803aff15bf15449a8825c1c6ff5d86fbd071": {
+    "lat": 55.730359,
+    "lon": 12.361231,
+    "label": "Ballerup, Ballerup Kommune, Region Østdanmark, 2750, Danmark",
+    "source": "nominatim",
+    "query": "Ballerup"
   }
 }
