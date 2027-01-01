@@ -5963,5 +5963,21 @@
     "label": "Ballerup, Ballerup Kommune, Region Østdanmark, 2750, Danmark",
     "source": "nominatim",
     "query": "Ballerup"
+  },
+  "5ad5503d687a8c471cbf1a14ab7118fad6594ffe": {
+    "lat": 55.406478,
+    "lon": 8.4246,
+    "label": "Fanø, Rindby Strand, Fanø Kommune, Region Syddanmark, 6720, Danmark",
+    "source": "nominatim",
+    "query": "Fanø"
+  },
+  "0515e289537f19f5e6150e029eb9603e06872107": null,
+  "a030cdc648b40b836f222208b880317127fc5636": null,
+  "2bef29cc1feefd5367e6a176bc393e07655a0519": {
+    "lat": 57.457183,
+    "lon": 9.9856,
+    "label": "Hjørring, Hjørring Kommune, Region Nordjylland, 9800, Danmark",
+    "source": "nominatim",
+    "query": "Hjørring"
   }
 }
