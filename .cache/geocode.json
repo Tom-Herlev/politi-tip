@@ -5987,5 +5987,12 @@
     "source": "nominatim",
     "query": "Rådhuspladsen"
   },
-  "d464aafa804b4674e52b70e78c6d3869e678d60f": null
+  "d464aafa804b4674e52b70e78c6d3869e678d60f": null,
+  "84bc903fec74e405111330514fc74ac7876b6f25": {
+    "lat": 56.035187,
+    "lon": 9.931788,
+    "label": "Skanderborg, Skanderborg Kommune, Region Midtjylland, 8660, Danmark",
+    "source": "nominatim",
+    "query": "Skanderborg"
+  }
 }
