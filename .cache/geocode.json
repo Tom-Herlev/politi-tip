@@ -5979,5 +5979,13 @@
     "label": "Hjørring, Hjørring Kommune, Region Nordjylland, 9800, Danmark",
     "source": "nominatim",
     "query": "Hjørring"
-  }
+  },
+  "9025ad87d733739d203223c48472f0d9166ccb78": {
+    "lat": 55.676062,
+    "lon": 12.568909,
+    "label": "Rådhuspladsen, Vestervold, Kødbyen, København, Københavns Kommune, Region Østdanmark, 1550, Danmark",
+    "source": "nominatim",
+    "query": "Rådhuspladsen"
+  },
+  "d464aafa804b4674e52b70e78c6d3869e678d60f": null
 }
