@@ -5994,5 +5994,20 @@
     "label": "Skanderborg, Skanderborg Kommune, Region Midtjylland, 8660, Danmark",
     "source": "nominatim",
     "query": "Skanderborg"
+  },
+  "587a8ebf5cc219ba4d361fb6a633d57321648b4c": null,
+  "9f66ce4195b5e2a756d278134ae8f981a1dc8450": {
+    "lat": 55.399631,
+    "lon": 10.380575,
+    "label": "Sparekassen Danmark, Østre Stationsvej, City Campus, Odense, Odense Kommune, Region Syddanmark, 5000, Danmark",
+    "source": "nominatim",
+    "query": "Østre Stationsvej Odense"
+  },
+  "6c5177fe9fb71ef3973e8e1b4e66668e4b6d9386": {
+    "lat": 55.493356,
+    "lon": 9.467125,
+    "label": "Låsbygade, Sydvestkvarteret, Kolding, Kolding Kommune, Region Syddanmark, 6000, Danmark",
+    "source": "nominatim",
+    "query": "Låsbygade Kolding"
   }
 }
